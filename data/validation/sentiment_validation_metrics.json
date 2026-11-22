@@ -1,0 +1,57 @@
+{
+ "xlmr_label": {
+  "accuracy": 0.635,
+  "macro_f1": 0.583287717068769,
+  "per_class_f1": {
+   "negative": 0.792,
+   "neutral": 0.567,
+   "positive": 0.391
+  },
+  "confusion": [
+   [
+    137,
+    25,
+    6
+   ],
+   [
+    40,
+    91,
+    73
+   ],
+   [
+    1,
+    1,
+    26
+   ]
+  ],
+  "accuracy_weighted": 0.6513259369144582
+ },
+ "bertic_label": {
+  "accuracy": 0.64,
+  "macro_f1": 0.5747065929175409,
+  "per_class_f1": {
+   "negative": 0.735,
+   "neutral": 0.634,
+   "positive": 0.355
+  },
+  "confusion": [
+   [
+    126,
+    31,
+    11
+   ],
+   [
+    44,
+    111,
+    49
+   ],
+   [
+    5,
+    4,
+    19
+   ]
+  ],
+  "accuracy_weighted": 0.656950452142477
+ },
+ "chosen": "xlmr_label"
+}

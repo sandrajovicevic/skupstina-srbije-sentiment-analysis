@@ -1,0 +1,2125 @@
+seg_id,cap_seg,cap_seg_conf,cap_seg_final
+g00000,Other,0.9768474,Other
+g00001,Other,0.94508785,Other
+g00002,Other,0.86665833,Other
+g00003,Government Operations,0.9034679,Government Operations
+g00004,Government Operations,0.9855904,Government Operations
+g00005,Government Operations,0.9493881,Government Operations
+g00006,Other,0.99334574,Other
+g00007,Government Operations,0.57733434,Mix
+g00008,Other,0.99708277,Other
+g00009,Government Operations,0.9187443,Government Operations
+g00010,Government Operations,0.691984,Government Operations
+g00011,Other,0.6756612,Other
+g00012,Other,0.99439573,Other
+g00013,Other,0.9968387,Other
+g00014,Other,0.99616504,Other
+g00015,Other,0.9956988,Other
+g00016,Government Operations,0.79909843,Government Operations
+g00017,Other,0.94467443,Other
+g00018,Other,0.9966248,Other
+g00019,Other,0.9932342,Other
+g00020,Other,0.99777573,Other
+g00021,Government Operations,0.5940037,Mix
+g00022,Other,0.9972287,Other
+g00023,Other,0.9976653,Other
+g00024,Other,0.9884644,Other
+g00025,Other,0.9966248,Other
+g00026,Other,0.9963277,Other
+g00027,Other,0.9966248,Other
+g00028,Other,0.9975313,Other
+g00029,Other,0.8994231,Other
+g00030,Other,0.9433484,Other
+g00031,Other,0.7674239,Other
+g00032,Other,0.9977064,Other
+g00033,Other,0.8957981,Other
+g00034,Education,0.9937742,Education
+g00035,Other,0.99072284,Other
+g00036,Other,0.9018539,Other
+g00037,Other,0.8092412,Other
+g00038,International Affairs,0.451383,Mix
+g00039,Technology,0.82683414,Technology
+g00040,Other,0.9766054,Other
+g00041,Other,0.9923929,Other
+g00042,Immigration,0.5499247,Mix
+g00043,International Affairs,0.4667863,Mix
+g00044,Law and Crime,0.97250766,Law and Crime
+g00045,Other,0.9188372,Other
+g00046,Other,0.79512244,Other
+g00047,Civil Rights,0.90912014,Civil Rights
+g00048,Civil Rights,0.89316106,Civil Rights
+g00049,Other,0.5194165,Mix
+g00050,Other,0.9083773,Other
+g00051,Other,0.66081965,Other
+g00052,Other,0.8580075,Other
+g00053,Law and Crime,0.5145855,Mix
+g00054,Other,0.6128105,Other
+g00055,Other,0.9655245,Other
+g00056,Other,0.99371535,Other
+g00057,Other,0.92360556,Other
+g00058,Civil Rights,0.5814116,Mix
+g00059,Law and Crime,0.49011722,Mix
+g00060,Law and Crime,0.9895107,Law and Crime
+g00061,Law and Crime,0.98318464,Law and Crime
+g00062,Law and Crime,0.99214655,Law and Crime
+g00063,Law and Crime,0.9373098,Law and Crime
+g00064,Other,0.67675906,Other
+g00065,Law and Crime,0.7954902,Law and Crime
+g00066,Law and Crime,0.98326683,Law and Crime
+g00067,Civil Rights,0.5125633,Mix
+g00068,Civil Rights,0.55327827,Mix
+g00069,Labor,0.5071561,Mix
+g00070,Other,0.90624726,Other
+g00071,Other,0.9899822,Other
+g00072,Other,0.39316803,Mix
+g00073,Civil Rights,0.52092683,Mix
+g00074,Other,0.9851643,Other
+g00075,Technology,0.9293317,Technology
+g00076,Law and Crime,0.947895,Law and Crime
+g00077,Law and Crime,0.978374,Law and Crime
+g00078,Other,0.97178507,Other
+g00079,Civil Rights,0.8901415,Civil Rights
+g00080,Law and Crime,0.98777896,Law and Crime
+g00081,Government Operations,0.9582888,Government Operations
+g00082,Law and Crime,0.98572725,Law and Crime
+g00083,Government Operations,0.4154652,Mix
+g00084,Law and Crime,0.9926167,Law and Crime
+g00085,International Affairs,0.5706551,Mix
+g00086,Law and Crime,0.9900879,Law and Crime
+g00087,Civil Rights,0.47555524,Mix
+g00088,Civil Rights,0.9493672,Civil Rights
+g00089,Other,0.95278144,Other
+g00090,Other,0.99741507,Other
+g00091,Civil Rights,0.8259718,Civil Rights
+g00092,Other,0.99088717,Other
+g00093,Other,0.9874743,Other
+g00094,Other,0.77847064,Other
+g00095,Law and Crime,0.57683784,Mix
+g00096,Other,0.48270673,Mix
+g00097,Government Operations,0.642683,Government Operations
+g00098,Law and Crime,0.7915705,Law and Crime
+g00099,Law and Crime,0.7276808,Law and Crime
+g00100,Government Operations,0.96712166,Government Operations
+g00101,Law and Crime,0.9216773,Law and Crime
+g00102,Law and Crime,0.6096475,Law and Crime
+g00103,Law and Crime,0.6458128,Law and Crime
+g00104,Law and Crime,0.97991943,Law and Crime
+g00105,Law and Crime,0.9654177,Law and Crime
+g00106,Law and Crime,0.98879683,Law and Crime
+g00107,Law and Crime,0.8626704,Law and Crime
+g00108,Civil Rights,0.971705,Civil Rights
+g00109,Other,0.9628187,Other
+g00110,Law and Crime,0.6377335,Law and Crime
+g00111,Law and Crime,0.98985016,Law and Crime
+g00112,Other,0.98879904,Other
+g00113,Law and Crime,0.70766073,Law and Crime
+g00114,Other,0.9924764,Other
+g00115,Other,0.4851887,Mix
+g00116,Housing,0.8204749,Housing
+g00117,Law and Crime,0.9306124,Law and Crime
+g00118,Law and Crime,0.9881494,Law and Crime
+g00119,Labor,0.6196523,Labor
+g00120,Education,0.9888574,Education
+g00121,Law and Crime,0.6209562,Law and Crime
+g00122,Law and Crime,0.8638031,Law and Crime
+g00123,Law and Crime,0.98147774,Law and Crime
+g00124,Civil Rights,0.9428057,Civil Rights
+g00125,Health,0.5905886,Mix
+g00126,Law and Crime,0.86758935,Law and Crime
+g00127,Law and Crime,0.9533607,Law and Crime
+g00128,Law and Crime,0.92691994,Law and Crime
+g00129,Education,0.60457414,Education
+g00130,Other,0.98818946,Other
+g00131,Education,0.99436086,Education
+g00132,Government Operations,0.85629284,Government Operations
+g00133,Law and Crime,0.9916152,Law and Crime
+g00134,Law and Crime,0.9907161,Law and Crime
+g00135,Law and Crime,0.9895281,Law and Crime
+g00136,Law and Crime,0.96648806,Law and Crime
+g00137,Law and Crime,0.9917454,Law and Crime
+g00138,Law and Crime,0.99323297,Law and Crime
+g00139,Law and Crime,0.9910686,Law and Crime
+g00140,Law and Crime,0.7746296,Law and Crime
+g00141,Other,0.9591717,Other
+g00142,Health,0.59384,Mix
+g00143,Law and Crime,0.84773505,Law and Crime
+g00144,Law and Crime,0.9219584,Law and Crime
+g00145,Law and Crime,0.7368898,Law and Crime
+g00146,Other,0.5944541,Mix
+g00147,Other,0.99625,Other
+g00148,Other,0.9966259,Other
+g00149,Other,0.99668103,Other
+g00150,Other,0.99675363,Other
+g00151,Other,0.9784147,Other
+g00152,Other,0.9968047,Other
+g00153,Civil Rights,0.7445333,Civil Rights
+g00154,Technology,0.58958685,Mix
+g00155,Other,0.5506788,Mix
+g00156,Other,0.9971916,Other
+g00157,Civil Rights,0.73247695,Civil Rights
+g00158,Civil Rights,0.655003,Civil Rights
+g00159,Other,0.9911145,Other
+g00160,Other,0.9868733,Other
+g00161,Other,0.70454854,Other
+g00162,Technology,0.5172093,Mix
+g00163,Other,0.8578927,Other
+g00164,Civil Rights,0.8396573,Civil Rights
+g00165,Civil Rights,0.9935423,Civil Rights
+g00166,Law and Crime,0.9924735,Law and Crime
+g00167,Government Operations,0.49456152,Mix
+g00168,Law and Crime,0.9891594,Law and Crime
+g00169,Law and Crime,0.7921542,Law and Crime
+g00170,Civil Rights,0.98528636,Civil Rights
+g00171,Civil Rights,0.9892184,Civil Rights
+g00172,Civil Rights,0.4936615,Mix
+g00173,Macroeconomics,0.39416337,Mix
+g00174,Government Operations,0.95524615,Government Operations
+g00175,Other,0.9975909,Other
+g00176,Macroeconomics,0.7960799,Macroeconomics
+g00177,Other,0.99596304,Other
+g00178,Other,0.93807286,Other
+g00179,Other,0.9971052,Other
+g00180,Civil Rights,0.86903507,Civil Rights
+g00181,Other,0.99407345,Other
+g00182,Other,0.9975344,Other
+g00183,Other,0.99700755,Other
+g00184,Other,0.99715877,Other
+g00185,Other,0.9972783,Other
+g00186,Other,0.99690324,Other
+g00187,Other,0.99698097,Other
+g00188,Other,0.99698645,Other
+g00189,Other,0.9972187,Other
+g00190,Other,0.81297594,Other
+g00191,Other,0.98867995,Other
+g00192,Other,0.99579537,Other
+g00193,Other,0.9632541,Other
+g00194,Other,0.9461574,Other
+g00195,Other,0.69001335,Other
+g00196,Other,0.987271,Other
+g00197,Other,0.99671775,Other
+g00198,Other,0.99539655,Other
+g00199,Other,0.9975005,Other
+g00200,Other,0.9971379,Other
+g00201,Other,0.9954058,Other
+g00202,Other,0.99738437,Other
+g00203,Education,0.89308155,Education
+g00204,Other,0.9955741,Other
+g00205,Health,0.7722704,Health
+g00206,Civil Rights,0.831348,Civil Rights
+g00207,Other,0.99731284,Other
+g00208,Other,0.84844726,Other
+g00209,Other,0.99716586,Other
+g00210,Other,0.99766314,Other
+g00211,Other,0.9530259,Other
+g00212,Other,0.9966085,Other
+g00213,Other,0.9949427,Other
+g00214,Other,0.9974638,Other
+g00215,Other,0.99656516,Other
+g00216,Other,0.99619883,Other
+g00217,Other,0.996594,Other
+g00218,Other,0.9973615,Other
+g00219,Macroeconomics,0.9515902,Macroeconomics
+g00220,Foreign Trade,0.83671695,Foreign Trade
+g00221,Health,0.9967332,Health
+g00222,Other,0.9492915,Other
+g00223,Transportation,0.9746873,Transportation
+g00224,Transportation,0.9873969,Transportation
+g00225,Other,0.8625364,Other
+g00226,Civil Rights,0.71822685,Civil Rights
+g00227,Other,0.45950955,Mix
+g00228,Education,0.9415566,Education
+g00229,Other,0.5791405,Mix
+g00230,Other,0.987921,Other
+g00231,Other,0.6979354,Other
+g00232,Other,0.95770043,Other
+g00233,Civil Rights,0.7097317,Civil Rights
+g00234,Civil Rights,0.4894408,Mix
+g00235,Other,0.9974704,Other
+g00236,Other,0.9976864,Other
+g00237,Other,0.9972939,Other
+g00238,Other,0.9970854,Other
+g00239,Other,0.99744236,Other
+g00240,Other,0.997491,Other
+g00241,Other,0.99697626,Other
+g00242,Other,0.9977914,Other
+g00243,Other,0.9853059,Other
+g00244,International Affairs,0.9798608,International Affairs
+g00245,Education,0.97476715,Education
+g00246,Other,0.9977483,Other
+g00247,Other,0.9977449,Other
+g00248,Other,0.9970293,Other
+g00249,Other,0.99738425,Other
+g00250,Other,0.9975096,Other
+g00251,Other,0.98707086,Other
+g00252,Other,0.9969171,Other
+g00253,Other,0.99772567,Other
+g00254,Other,0.9909565,Other
+g00255,Other,0.9973296,Other
+g00256,Other,0.99665487,Other
+g00257,Other,0.99734807,Other
+g00258,Other,0.9976011,Other
+g00259,Other,0.95616496,Other
+g00260,Other,0.99761117,Other
+g00261,Other,0.9969523,Other
+g00262,Other,0.9975412,Other
+g00263,Other,0.99704546,Other
+g00264,Other,0.5234283,Mix
+g00265,Civil Rights,0.59123135,Mix
+g00266,Civil Rights,0.94246876,Civil Rights
+g00267,Civil Rights,0.93643373,Civil Rights
+g00268,Other,0.6885145,Other
+g00269,Other,0.9973847,Other
+g00270,Other,0.9232244,Other
+g00271,Other,0.99653685,Other
+g00272,Other,0.9651155,Other
+g00273,Law and Crime,0.5393585,Mix
+g00274,Other,0.7148901,Other
+g00275,Other,0.99489164,Other
+g00276,Other,0.99105084,Other
+g00277,Government Operations,0.81662667,Government Operations
+g00278,Government Operations,0.4837185,Mix
+g00279,Education,0.9771234,Education
+g00280,Government Operations,0.978124,Government Operations
+g00281,Civil Rights,0.974258,Civil Rights
+g00282,Government Operations,0.94830847,Government Operations
+g00283,Government Operations,0.47331846,Mix
+g00284,Technology,0.7352252,Technology
+g00285,Agriculture,0.9937069,Agriculture
+g00286,Other,0.76392984,Other
+g00287,Government Operations,0.83279425,Government Operations
+g00288,Other,0.9968659,Other
+g00289,Other,0.99688596,Other
+g00290,Other,0.9455531,Other
+g00291,Other,0.9913413,Other
+g00292,Other,0.99742115,Other
+g00293,Other,0.9248486,Other
+g00294,Other,0.9972549,Other
+g00295,Other,0.9973827,Other
+g00296,Other,0.9970374,Other
+g00297,Other,0.9960984,Other
+g00298,Other,0.9970764,Other
+g00299,Other,0.9976592,Other
+g00300,Technology,0.8864838,Technology
+g00301,Other,0.95276177,Other
+g00302,Other,0.9906412,Other
+g00303,Other,0.69196874,Other
+g00304,Other,0.6525224,Other
+g00305,Other,0.99581134,Other
+g00306,Civil Rights,0.9676723,Civil Rights
+g00307,Other,0.82273245,Other
+g00308,Agriculture,0.9544049,Agriculture
+g00309,Other,0.99678975,Other
+g00310,Other,0.9681112,Other
+g00311,International Affairs,0.9060226,International Affairs
+g00312,Other,0.9970107,Other
+g00313,Other,0.9946227,Other
+g00314,Law and Crime,0.64344174,Law and Crime
+g00315,Other,0.73615074,Other
+g00316,Other,0.9842144,Other
+g00317,Law and Crime,0.9934175,Law and Crime
+g00318,Law and Crime,0.97933954,Law and Crime
+g00319,Other,0.9969989,Other
+g00320,Other,0.997018,Other
+g00321,Education,0.80897963,Education
+g00322,Other,0.98995984,Other
+g00323,Government Operations,0.77718925,Government Operations
+g00324,Other,0.9916426,Other
+g00325,Other,0.9848328,Other
+g00326,Other,0.975343,Other
+g00327,Other,0.7795904,Other
+g00328,Government Operations,0.59509706,Mix
+g00329,Macroeconomics,0.9948089,Macroeconomics
+g00330,Other,0.9879276,Other
+g00331,Other,0.43974292,Mix
+g00332,Other,0.99742496,Other
+g00333,Other,0.9968747,Other
+g00334,Other,0.99684346,Other
+g00335,Government Operations,0.6386216,Government Operations
+g00336,Other,0.9614433,Other
+g00337,Government Operations,0.9137748,Government Operations
+g00338,Civil Rights,0.5968169,Mix
+g00339,Government Operations,0.98274016,Government Operations
+g00340,Civil Rights,0.7980669,Civil Rights
+g00341,Civil Rights,0.960993,Civil Rights
+g00342,Government Operations,0.9805182,Government Operations
+g00343,Other,0.767345,Other
+g00344,Other,0.579719,Mix
+g00345,Education,0.725046,Education
+g00346,Government Operations,0.85602313,Government Operations
+g00347,Other,0.96649766,Other
+g00348,Civil Rights,0.96383846,Civil Rights
+g00349,Civil Rights,0.98745954,Civil Rights
+g00350,Civil Rights,0.944246,Civil Rights
+g00351,Other,0.9763668,Other
+g00352,Other,0.9967481,Other
+g00353,Other,0.9975036,Other
+g00354,Other,0.99265915,Other
+g00355,Government Operations,0.53653884,Mix
+g00356,International Affairs,0.5672073,Mix
+g00357,International Affairs,0.99304396,International Affairs
+g00358,Government Operations,0.36819863,Mix
+g00359,Other,0.8053374,Other
+g00360,Other,0.98841363,Other
+g00361,Other,0.99490756,Other
+g00362,International Affairs,0.96401846,International Affairs
+g00363,Law and Crime,0.98976,Law and Crime
+g00364,Other,0.56438017,Mix
+g00365,Civil Rights,0.6588089,Civil Rights
+g00366,Technology,0.72243464,Technology
+g00367,Other,0.9970477,Other
+g00368,Civil Rights,0.9296517,Civil Rights
+g00369,Government Operations,0.7512654,Government Operations
+g00370,Labor,0.85295856,Labor
+g00371,Other,0.86158943,Other
+g00372,Other,0.99500966,Other
+g00373,Other,0.9952024,Other
+g00374,Other,0.9558381,Other
+g00375,Other,0.9733749,Other
+g00376,Public Lands,0.978738,Public Lands
+g00377,Other,0.45839068,Mix
+g00378,Other,0.8148763,Other
+g00379,Other,0.8729138,Other
+g00380,Civil Rights,0.9077307,Civil Rights
+g00381,Government Operations,0.81310606,Government Operations
+g00382,Other,0.9782381,Other
+g00383,Other,0.97897536,Other
+g00384,Civil Rights,0.46519053,Mix
+g00385,Other,0.99717736,Other
+g00386,Other,0.993952,Other
+g00387,Other,0.99735665,Other
+g00388,Civil Rights,0.9887244,Civil Rights
+g00389,Other,0.99014086,Other
+g00390,Civil Rights,0.94605255,Civil Rights
+g00391,Other,0.9824501,Other
+g00392,Other,0.9950578,Other
+g00393,Other,0.9906843,Other
+g00394,Other,0.9140752,Other
+g00395,Other,0.9969849,Other
+g00396,Other,0.9975948,Other
+g00397,Other,0.98763704,Other
+g00398,Other,0.9798926,Other
+g00399,Other,0.9940011,Other
+g00400,Other,0.6790611,Other
+g00401,Other,0.83739936,Other
+g00402,Other,0.9957195,Other
+g00403,Other,0.8240736,Other
+g00404,Other,0.99148285,Other
+g00405,Defense,0.934627,Defense
+g00406,Other,0.98328835,Other
+g00407,Other,0.9967321,Other
+g00408,Government Operations,0.5218546,Mix
+g00409,Other,0.99300826,Other
+g00410,Other,0.9962024,Other
+g00411,Other,0.9957195,Other
+g00412,Other,0.99747306,Other
+g00413,Other,0.994368,Other
+g00414,Other,0.9959252,Other
+g00415,Health,0.9799191,Health
+g00416,Other,0.99743,Other
+g00417,Other,0.97932136,Other
+g00418,Other,0.9584237,Other
+g00419,Other,0.98845196,Other
+g00420,Other,0.87618613,Other
+g00421,Other,0.992826,Other
+g00422,Other,0.9674365,Other
+g00423,Other,0.98039013,Other
+g00424,Other,0.9928685,Other
+g00425,Other,0.99551904,Other
+g00426,Other,0.99233025,Other
+g00427,Other,0.99624795,Other
+g00428,Other,0.9510984,Other
+g00429,Other,0.7797168,Other
+g00430,Other,0.99557835,Other
+g00431,Other,0.94635254,Other
+g00432,Other,0.9965424,Other
+g00433,Other,0.99708694,Other
+g00434,Other,0.78138536,Other
+g00435,Other,0.9925484,Other
+g00436,Other,0.66837037,Other
+g00437,Other,0.95077664,Other
+g00438,Law and Crime,0.99063665,Law and Crime
+g00439,Law and Crime,0.98569226,Law and Crime
+g00440,Law and Crime,0.9876703,Law and Crime
+g00441,Defense,0.9564366,Defense
+g00442,Other,0.80333245,Other
+g00443,Law and Crime,0.76386404,Law and Crime
+g00444,Law and Crime,0.9206262,Law and Crime
+g00445,Law and Crime,0.9329164,Law and Crime
+g00446,Other,0.99101675,Other
+g00447,Other,0.9957931,Other
+g00448,Other,0.984688,Other
+g00449,Civil Rights,0.9934685,Civil Rights
+g00450,International Affairs,0.9902891,International Affairs
+g00451,Other,0.9522586,Other
+g00452,Civil Rights,0.9650321,Civil Rights
+g00453,Law and Crime,0.8692605,Law and Crime
+g00454,Other,0.98229206,Other
+g00455,Other,0.9365269,Other
+g00456,Civil Rights,0.8878176,Civil Rights
+g00457,Other,0.5459936,Mix
+g00458,Other,0.99732673,Other
+g00459,Other,0.95361406,Other
+g00460,Other,0.9946824,Other
+g00461,Other,0.99754035,Other
+g00462,Other,0.99355704,Other
+g00463,Other,0.99644095,Other
+g00464,Other,0.9937323,Other
+g00465,Other,0.9971023,Other
+g00466,Other,0.9970613,Other
+g00467,Other,0.9969208,Other
+g00468,Other,0.9968624,Other
+g00469,Other,0.9948895,Other
+g00470,Other,0.9975479,Other
+g00471,Other,0.9916278,Other
+g00472,Education,0.6732483,Education
+g00473,Other,0.9973442,Other
+g00474,Other,0.99002105,Other
+g00475,Other,0.99675983,Other
+g00476,Other,0.82394,Other
+g00477,Other,0.99178207,Other
+g00478,Other,0.9975867,Other
+g00479,Other,0.99743074,Other
+g00480,Other,0.9909127,Other
+g00481,Other,0.9965072,Other
+g00482,Other,0.9975514,Other
+g00483,Other,0.9956453,Other
+g00484,Other,0.99703765,Other
+g00485,Government Operations,0.88126063,Government Operations
+g00486,Government Operations,0.53909916,Mix
+g00487,Civil Rights,0.7552867,Civil Rights
+g00488,Government Operations,0.92683166,Government Operations
+g00489,Civil Rights,0.9159569,Civil Rights
+g00490,Government Operations,0.49424344,Mix
+g00491,Civil Rights,0.92709494,Civil Rights
+g00492,Civil Rights,0.91764635,Civil Rights
+g00493,Other,0.74536264,Other
+g00494,Government Operations,0.65771616,Government Operations
+g00495,Other,0.9968837,Other
+g00496,Other,0.950968,Other
+g00497,Other,0.96037996,Other
+g00498,Law and Crime,0.98999196,Law and Crime
+g00499,Civil Rights,0.9909416,Civil Rights
+g00500,Civil Rights,0.98581076,Civil Rights
+g00501,Civil Rights,0.9249888,Civil Rights
+g00502,Civil Rights,0.8686209,Civil Rights
+g00503,Civil Rights,0.9833824,Civil Rights
+g00504,Other,0.9895774,Other
+g00505,International Affairs,0.80051243,International Affairs
+g00506,Civil Rights,0.9625055,Civil Rights
+g00507,Other,0.9936312,Other
+g00508,Other,0.4282273,Mix
+g00509,Law and Crime,0.9908765,Law and Crime
+g00510,International Affairs,0.93418443,International Affairs
+g00511,Civil Rights,0.9139211,Civil Rights
+g00512,Other,0.99015677,Other
+g00513,Other,0.8708963,Other
+g00514,Other,0.9974451,Other
+g00515,Other,0.9970964,Other
+g00516,Government Operations,0.85671884,Government Operations
+g00517,Government Operations,0.9451977,Government Operations
+g00518,Government Operations,0.9434829,Government Operations
+g00519,Other,0.9970879,Other
+g00520,Technology,0.88996625,Technology
+g00521,Technology,0.52370095,Mix
+g00522,Technology,0.9321395,Technology
+g00523,Government Operations,0.8368262,Government Operations
+g00524,Other,0.99236155,Other
+g00525,Other,0.9941472,Other
+g00526,Other,0.8723174,Other
+g00527,Other,0.6135552,Other
+g00528,Government Operations,0.99136895,Government Operations
+g00529,Other,0.9943288,Other
+g00530,Other,0.99513525,Other
+g00531,Other,0.98297405,Other
+g00532,Other,0.99691665,Other
+g00533,Government Operations,0.9821859,Government Operations
+g00534,Government Operations,0.87271,Government Operations
+g00535,Other,0.997399,Other
+g00536,Other,0.94151735,Other
+g00537,Other,0.9959092,Other
+g00538,Technology,0.9583037,Technology
+g00539,Other,0.9126999,Other
+g00540,Other,0.9964121,Other
+g00541,Other,0.8615681,Other
+g00542,Government Operations,0.96962017,Government Operations
+g00543,Other,0.9973327,Other
+g00544,Education,0.98866034,Education
+g00545,Other,0.8091754,Other
+g00546,Other,0.49415305,Mix
+g00547,Other,0.82936656,Other
+g00548,Other,0.9760334,Other
+g00549,Other,0.99593496,Other
+g00550,Government Operations,0.86796844,Government Operations
+g00551,Other,0.9566518,Other
+g00552,Civil Rights,0.7146188,Civil Rights
+g00553,Other,0.9976131,Other
+g00554,Other,0.8563435,Other
+g00555,Other,0.99732345,Other
+g00556,Civil Rights,0.610254,Civil Rights
+g00557,Other,0.9934528,Other
+g00558,Other,0.989011,Other
+g00559,Other,0.99503976,Other
+g00560,Other,0.9970757,Other
+g00561,Other,0.99574536,Other
+g00562,Education,0.85403067,Education
+g00563,Other,0.90666264,Other
+g00564,Other,0.986089,Other
+g00565,Other,0.7200609,Other
+g00566,Civil Rights,0.7121763,Civil Rights
+g00567,Other,0.6668828,Other
+g00568,Other,0.9910109,Other
+g00569,Law and Crime,0.96120864,Law and Crime
+g00570,Other,0.99317294,Other
+g00571,Other,0.80751985,Other
+g00572,International Affairs,0.9838292,International Affairs
+g00573,Domestic Commerce,0.8345041,Domestic Commerce
+g00574,Other,0.99533397,Other
+g00575,Civil Rights,0.45995528,Mix
+g00576,Other,0.96026313,Other
+g00577,Civil Rights,0.76003015,Civil Rights
+g00578,Civil Rights,0.6567562,Civil Rights
+g00579,International Affairs,0.9811965,International Affairs
+g00580,Other,0.98371994,Other
+g00581,Other,0.9815352,Other
+g00582,Other,0.9715336,Other
+g00583,Other,0.917092,Other
+g00584,Other,0.98835105,Other
+g00585,Other,0.9349007,Other
+g00586,Civil Rights,0.9605224,Civil Rights
+g00587,Civil Rights,0.7844273,Civil Rights
+g00588,Other,0.9301866,Other
+g00589,Civil Rights,0.9564749,Civil Rights
+g00590,Other,0.74600357,Other
+g00591,Civil Rights,0.98009574,Civil Rights
+g00592,Other,0.76251125,Other
+g00593,Education,0.46803656,Mix
+g00594,Education,0.97345024,Education
+g00595,Education,0.9104741,Education
+g00596,Law and Crime,0.82202214,Law and Crime
+g00597,Agriculture,0.99311525,Agriculture
+g00598,Government Operations,0.9141313,Government Operations
+g00599,Civil Rights,0.98817134,Civil Rights
+g00600,Other,0.99725866,Other
+g00601,Other,0.9962627,Other
+g00602,Other,0.99512273,Other
+g00603,Education,0.48592344,Mix
+g00604,Other,0.9936511,Other
+g00605,Other,0.9969157,Other
+g00606,Labor,0.32435587,Mix
+g00607,Law and Crime,0.9845042,Law and Crime
+g00608,Other,0.99597555,Other
+g00609,Other,0.9970703,Other
+g00610,Other,0.992943,Other
+g00611,Other,0.99662673,Other
+g00612,Other,0.9614097,Other
+g00613,Other,0.59838116,Mix
+g00614,Other,0.997519,Other
+g00615,Other,0.99653614,Other
+g00616,Other,0.9890322,Other
+g00617,Other,0.99729615,Other
+g00618,Labor,0.95945245,Labor
+g00619,Labor,0.7439991,Labor
+g00620,Other,0.9969522,Other
+g00621,Other,0.97597075,Other
+g00622,Civil Rights,0.9896193,Civil Rights
+g00623,International Affairs,0.81128174,International Affairs
+g00624,Civil Rights,0.99274325,Civil Rights
+g00625,Immigration,0.6476741,Immigration
+g00626,Other,0.99731463,Other
+g00627,Law and Crime,0.45109254,Mix
+g00628,Civil Rights,0.6659746,Civil Rights
+g00629,Civil Rights,0.8932771,Civil Rights
+g00630,Other,0.64737606,Other
+g00631,Other,0.48539612,Mix
+g00632,Civil Rights,0.9161801,Civil Rights
+g00633,Civil Rights,0.97851986,Civil Rights
+g00634,Housing,0.9873713,Housing
+g00635,Other,0.9966853,Other
+g00636,Housing,0.97691876,Housing
+g00637,Housing,0.97190386,Housing
+g00638,Civil Rights,0.72001565,Civil Rights
+g00639,Other,0.97572803,Other
+g00640,Other,0.9968586,Other
+g00641,Other,0.99753124,Other
+g00642,Other,0.98451936,Other
+g00643,Other,0.9974279,Other
+g00644,Other,0.9937343,Other
+g00645,Other,0.98571277,Other
+g00646,Other,0.908829,Other
+g00647,Civil Rights,0.54333395,Mix
+g00648,Other,0.57025135,Mix
+g00649,Other,0.9209639,Other
+g00650,Other,0.9800457,Other
+g00651,Other,0.99654716,Other
+g00652,Other,0.9971009,Other
+g00653,Other,0.99673945,Other
+g00654,Other,0.9964689,Other
+g00655,Other,0.99744225,Other
+g00656,Other,0.9974936,Other
+g00657,Other,0.96045595,Other
+g00658,Housing,0.8810998,Housing
+g00659,Housing,0.9886645,Housing
+g00660,Housing,0.96936315,Housing
+g00661,Other,0.9976035,Other
+g00662,Housing,0.78283596,Housing
+g00663,Other,0.99458236,Other
+g00664,Other,0.98218876,Other
+g00665,Government Operations,0.9903812,Government Operations
+g00666,Civil Rights,0.9782873,Civil Rights
+g00667,Civil Rights,0.9908688,Civil Rights
+g00668,Other,0.99372274,Other
+g00669,Other,0.99561125,Other
+g00670,Other,0.9975383,Other
+g00671,Other,0.9949427,Other
+g00672,Other,0.92824125,Other
+g00673,Government Operations,0.9733392,Government Operations
+g00674,Other,0.9974208,Other
+g00675,Other,0.9971361,Other
+g00676,Other,0.9969867,Other
+g00677,Other,0.99662685,Other
+g00678,Other,0.99688727,Other
+g00679,Other,0.99707556,Other
+g00680,Civil Rights,0.9940891,Civil Rights
+g00681,Civil Rights,0.98684514,Civil Rights
+g00682,Other,0.9960174,Other
+g00683,Other,0.6746475,Other
+g00684,Housing,0.9882289,Housing
+g00685,Other,0.71616554,Other
+g00686,Other,0.74842453,Other
+g00687,Housing,0.9340993,Housing
+g00688,Other,0.9963444,Other
+g00689,Other,0.99545187,Other
+g00690,Other,0.9120441,Other
+g00691,Other,0.9974389,Other
+g00692,Other,0.99656063,Other
+g00693,Civil Rights,0.9936772,Civil Rights
+g00694,Government Operations,0.4872993,Mix
+g00695,Civil Rights,0.9938693,Civil Rights
+g00696,Other,0.97146285,Other
+g00697,Other,0.97780335,Other
+g00698,Other,0.9971596,Other
+g00699,Other,0.47990242,Mix
+g00700,Civil Rights,0.7745752,Civil Rights
+g00701,Civil Rights,0.88360643,Civil Rights
+g00702,Civil Rights,0.95713013,Civil Rights
+g00703,Civil Rights,0.81948936,Civil Rights
+g00704,Civil Rights,0.9753312,Civil Rights
+g00705,Civil Rights,0.9751637,Civil Rights
+g00706,Civil Rights,0.4758349,Mix
+g00707,Civil Rights,0.91871357,Civil Rights
+g00708,Other,0.7756868,Other
+g00709,Other,0.99619836,Other
+g00710,Other,0.99718887,Other
+g00711,Civil Rights,0.79289466,Civil Rights
+g00712,Civil Rights,0.92579776,Civil Rights
+g00713,Other,0.61054444,Other
+g00714,Government Operations,0.5789491,Mix
+g00715,Agriculture,0.5549154,Mix
+g00716,Civil Rights,0.922471,Civil Rights
+g00717,Civil Rights,0.4898953,Mix
+g00718,Other,0.9930635,Other
+g00719,Other,0.9673766,Other
+g00720,Other,0.9968346,Other
+g00721,Other,0.9973531,Other
+g00722,Other,0.9950873,Other
+g00723,Other,0.9921644,Other
+g00724,Other,0.9971801,Other
+g00725,Other,0.9976808,Other
+g00726,Other,0.99558806,Other
+g00727,Other,0.99724615,Other
+g00728,Government Operations,0.90500575,Government Operations
+g00729,Civil Rights,0.8115554,Civil Rights
+g00730,Government Operations,0.9725415,Government Operations
+g00731,Government Operations,0.91708976,Government Operations
+g00732,Civil Rights,0.9905246,Civil Rights
+g00733,Other,0.9939721,Other
+g00734,International Affairs,0.45502865,Mix
+g00735,Other,0.88373363,Other
+g00736,International Affairs,0.39469963,Mix
+g00737,Defense,0.4605756,Mix
+g00738,Other,0.9966511,Other
+g00739,Other,0.9966493,Other
+g00740,Education,0.98913443,Education
+g00741,Education,0.93028677,Education
+g00742,Other,0.6866899,Other
+g00743,Other,0.95004517,Other
+g00744,Education,0.34754562,Mix
+g00745,Other,0.99281365,Other
+g00746,Other,0.99703133,Other
+g00747,Other,0.99595684,Other
+g00748,Other,0.9965089,Other
+g00749,Other,0.99758637,Other
+g00750,Other,0.98476297,Other
+g00751,Other,0.9763674,Other
+g00752,Other,0.9948723,Other
+g00753,Other,0.9969484,Other
+g00754,Other,0.9969304,Other
+g00755,Other,0.9423826,Other
+g00756,Other,0.94561327,Other
+g00757,Housing,0.9880874,Housing
+g00758,Housing,0.94303536,Housing
+g00759,Other,0.8383639,Other
+g00760,Other,0.98248553,Other
+g00761,Other,0.9920665,Other
+g00762,Education,0.7744608,Education
+g00763,Other,0.9639389,Other
+g00764,Other,0.9969944,Other
+g00765,Other,0.995233,Other
+g00766,Government Operations,0.53363025,Mix
+g00767,Other,0.99708015,Other
+g00768,Other,0.9967069,Other
+g00769,Other,0.9966415,Other
+g00770,Other,0.992626,Other
+g00771,Other,0.9976071,Other
+g00772,Other,0.9976999,Other
+g00773,Other,0.997063,Other
+g00774,Other,0.9974005,Other
+g00775,Other,0.996612,Other
+g00776,Other,0.99763584,Other
+g00777,Government Operations,0.52495205,Mix
+g00778,Other,0.995581,Other
+g00779,Other,0.9976324,Other
+g00780,Other,0.9907136,Other
+g00781,Other,0.9974993,Other
+g00782,Other,0.9976525,Other
+g00783,Other,0.98436594,Other
+g00784,Other,0.9971961,Other
+g00785,Other,0.99754447,Other
+g00786,Other,0.99519914,Other
+g00787,Other,0.9973206,Other
+g00788,Government Operations,0.94548666,Government Operations
+g00789,Other,0.95349276,Other
+g00790,Other,0.99688303,Other
+g00791,Health,0.96796274,Health
+g00792,Other,0.99696606,Other
+g00793,Other,0.99736434,Other
+g00794,Other,0.9877934,Other
+g00795,Education,0.9702792,Education
+g00796,Other,0.9951792,Other
+g00797,Other,0.99489164,Other
+g00798,Other,0.9973144,Other
+g00799,Other,0.9959462,Other
+g00800,Other,0.9971564,Other
+g00801,Other,0.76618874,Other
+g00802,Other,0.97710675,Other
+g00803,Other,0.99732435,Other
+g00804,Other,0.89816326,Other
+g00805,Other,0.9836097,Other
+g00806,Other,0.97755957,Other
+g00807,Other,0.9959747,Other
+g00808,Macroeconomics,0.5114911,Mix
+g00809,Other,0.9962597,Other
+g00810,Other,0.9974993,Other
+g00811,Other,0.99708384,Other
+g00812,Other,0.8165853,Other
+g00813,Other,0.9969708,Other
+g00814,Government Operations,0.8847453,Government Operations
+g00815,Government Operations,0.7481318,Government Operations
+g00816,Education,0.9723479,Education
+g00817,Other,0.99514306,Other
+g00818,Government Operations,0.9483517,Government Operations
+g00819,Government Operations,0.9829307,Government Operations
+g00820,Transportation,0.704626,Transportation
+g00821,Other,0.7303776,Other
+g00822,Other,0.9827103,Other
+g00823,Other,0.9945464,Other
+g00824,Other,0.96455264,Other
+g00825,Other,0.8291179,Other
+g00826,Other,0.898329,Other
+g00827,Other,0.86719537,Other
+g00828,Other,0.6561676,Other
+g00829,Other,0.99702173,Other
+g00830,Law and Crime,0.835409,Law and Crime
+g00831,Civil Rights,0.60207963,Civil Rights
+g00832,Other,0.9972077,Other
+g00833,Other,0.5533685,Mix
+g00834,Culture,0.7469739,Culture
+g00835,Defense,0.63833857,Defense
+g00836,Other,0.9949427,Other
+g00837,Other,0.99732995,Other
+g00838,Other,0.9949126,Other
+g00839,Other,0.99722666,Other
+g00840,Other,0.9968923,Other
+g00841,Other,0.99766856,Other
+g00842,Other,0.9968637,Other
+g00843,Other,0.99735945,Other
+g00844,Other,0.99679416,Other
+g00845,Other,0.9864558,Other
+g00846,Other,0.9975338,Other
+g00847,Other,0.99622834,Other
+g00848,Other,0.89404976,Other
+g00849,Other,0.93607616,Other
+g00850,Technology,0.91916746,Technology
+g00851,Civil Rights,0.9834041,Civil Rights
+g00852,Other,0.92091525,Other
+g00853,Other,0.9842998,Other
+g00854,Other,0.9958112,Other
+g00855,Other,0.9965913,Other
+g00856,Civil Rights,0.8286173,Civil Rights
+g00857,Other,0.99324775,Other
+g00858,Other,0.9959979,Other
+g00859,Other,0.99380445,Other
+g00860,Other,0.99421245,Other
+g00861,Other,0.9967932,Other
+g00862,Other,0.9961985,Other
+g00863,Other,0.9468473,Other
+g00864,Health,0.81142825,Health
+g00865,Other,0.7993016,Other
+g00866,Macroeconomics,0.39237362,Mix
+g00867,Civil Rights,0.64522094,Civil Rights
+g00868,Other,0.9859477,Other
+g00869,Law and Crime,0.9382572,Law and Crime
+g00870,Other,0.4907796,Mix
+g00871,Defense,0.6065764,Defense
+g00872,Other,0.59957665,Mix
+g00873,Law and Crime,0.9849107,Law and Crime
+g00874,Other,0.7833463,Other
+g00875,Other,0.99615365,Other
+g00876,Housing,0.9660503,Housing
+g00877,Other,0.99717355,Other
+g00878,Health,0.9917235,Health
+g00879,Other,0.9933535,Other
+g00880,Other,0.9967278,Other
+g00881,Other,0.9463983,Other
+g00882,Defense,0.94753546,Defense
+g00883,Other,0.99015313,Other
+g00884,Other,0.92873627,Other
+g00885,Law and Crime,0.8476685,Law and Crime
+g00886,Other,0.98842245,Other
+g00887,Other,0.710963,Other
+g00888,Other,0.99026626,Other
+g00889,Civil Rights,0.7254236,Civil Rights
+g00890,Other,0.9413777,Other
+g00891,Civil Rights,0.66592205,Civil Rights
+g00892,Government Operations,0.52733576,Mix
+g00893,Civil Rights,0.9562215,Civil Rights
+g00894,Other,0.9940799,Other
+g00895,Other,0.7744836,Other
+g00896,Other,0.53041816,Mix
+g00897,Other,0.9882451,Other
+g00898,Other,0.9145682,Other
+g00899,Other,0.9954984,Other
+g00900,Education,0.62131053,Education
+g00901,Other,0.9067259,Other
+g00902,Other,0.8999536,Other
+g00903,International Affairs,0.8018213,International Affairs
+g00904,Education,0.94874233,Education
+g00905,Education,0.9567239,Education
+g00906,Labor,0.50224286,Mix
+g00907,International Affairs,0.94209826,International Affairs
+g00908,Education,0.91024524,Education
+g00909,Other,0.99439925,Other
+g00910,Other,0.99736965,Other
+g00911,Other,0.9971302,Other
+g00912,Other,0.9829978,Other
+g00913,Other,0.9949209,Other
+g00914,Other,0.994639,Other
+g00915,Education,0.9642025,Education
+g00916,Law and Crime,0.9824708,Law and Crime
+g00917,Other,0.97129154,Other
+g00918,Other,0.9975442,Other
+g00919,Other,0.99756145,Other
+g00920,Other,0.99570024,Other
+g00921,Other,0.99686027,Other
+g00922,Government Operations,0.8989192,Government Operations
+g00923,Other,0.99156255,Other
+g00924,Education,0.98173517,Education
+g00925,Other,0.977566,Other
+g00926,Other,0.99727875,Other
+g00927,Other,0.99656075,Other
+g00928,Macroeconomics,0.7300303,Macroeconomics
+g00929,Other,0.9969248,Other
+g00930,Civil Rights,0.99393725,Civil Rights
+g00931,Other,0.99692506,Other
+g00932,Other,0.9962947,Other
+g00933,Other,0.9971565,Other
+g00934,Other,0.9972486,Other
+g00935,Other,0.99761,Other
+g00936,Other,0.99012786,Other
+g00937,Other,0.96973395,Other
+g00938,Other,0.98610294,Other
+g00939,Other,0.99699473,Other
+g00940,Other,0.9712663,Other
+g00941,Government Operations,0.7686174,Government Operations
+g00942,Other,0.9496197,Other
+g00943,Other,0.6484567,Other
+g00944,Government Operations,0.66014844,Government Operations
+g00945,Civil Rights,0.9921406,Civil Rights
+g00946,Education,0.4455565,Mix
+g00947,Macroeconomics,0.4085765,Mix
+g00948,Law and Crime,0.8519377,Law and Crime
+g00949,Government Operations,0.85418403,Government Operations
+g00950,Other,0.99475694,Other
+g00951,Other,0.9233469,Other
+g00952,Government Operations,0.6003777,Government Operations
+g00953,Other,0.9038673,Other
+g00954,Civil Rights,0.85294586,Civil Rights
+g00955,Law and Crime,0.93877393,Law and Crime
+g00956,Other,0.600266,Other
+g00957,Other,0.9808636,Other
+g00958,Other,0.9964708,Other
+g00959,Other,0.99754095,Other
+g00960,Other,0.9971949,Other
+g00961,Other,0.99755967,Other
+g00962,Other,0.99741614,Other
+g00963,Other,0.9973552,Other
+g00964,Other,0.9512851,Other
+g00965,Other,0.7842222,Other
+g00966,Other,0.99726117,Other
+g00967,Other,0.9965611,Other
+g00968,Other,0.9963638,Other
+g00969,Other,0.9963451,Other
+g00970,Other,0.9902776,Other
+g00971,Other,0.99677676,Other
+g00972,Civil Rights,0.514322,Mix
+g00973,Other,0.96745044,Other
+g00974,Other,0.9970155,Other
+g00975,Housing,0.9303853,Housing
+g00976,Other,0.99712366,Other
+g00977,Other,0.9964824,Other
+g00978,Other,0.9321672,Other
+g00979,Other,0.99706346,Other
+g00980,Civil Rights,0.98509234,Civil Rights
+g00981,Law and Crime,0.9868644,Law and Crime
+g00982,Other,0.97303355,Other
+g00983,Other,0.92978007,Other
+g00984,Civil Rights,0.98347837,Civil Rights
+g00985,Other,0.8527056,Other
+g00986,Other,0.9974446,Other
+g00987,Other,0.99628675,Other
+g00988,Other,0.9950954,Other
+g00989,Other,0.9911171,Other
+g00990,Other,0.99586856,Other
+g00991,Other,0.9958625,Other
+g00992,Macroeconomics,0.80000746,Macroeconomics
+g00993,Health,0.9760765,Health
+g00994,International Affairs,0.9842606,International Affairs
+g00995,Other,0.98568743,Other
+g00996,International Affairs,0.9803075,International Affairs
+g00997,International Affairs,0.9841854,International Affairs
+g00998,Technology,0.8996463,Technology
+g00999,Other,0.7092921,Other
+g01000,Law and Crime,0.98792785,Law and Crime
+g01001,Other,0.99720436,Other
+g01002,Other,0.5627627,Mix
+g01003,Other,0.99639845,Other
+g01004,Other,0.9961372,Other
+g01005,Other,0.99651355,Other
+g01006,Other,0.9974032,Other
+g01007,Other,0.9890293,Other
+g01008,Other,0.9965587,Other
+g01009,Other,0.9971003,Other
+g01010,Other,0.99566,Other
+g01011,Other,0.9967468,Other
+g01012,Other,0.99685585,Other
+g01013,Other,0.9901253,Other
+g01014,Other,0.9970094,Other
+g01015,Other,0.99741733,Other
+g01016,Other,0.51868016,Mix
+g01017,Other,0.41557306,Mix
+g01018,Civil Rights,0.92524916,Civil Rights
+g01019,Other,0.7015533,Other
+g01020,Other,0.9971418,Other
+g01021,Other,0.94153583,Other
+g01022,Other,0.99739623,Other
+g01023,Other,0.9973679,Other
+g01024,Other,0.99775606,Other
+g01025,Other,0.99399817,Other
+g01026,Other,0.9390085,Other
+g01027,Other,0.9964451,Other
+g01028,Other,0.9977448,Other
+g01029,Other,0.9972606,Other
+g01030,Other,0.99702674,Other
+g01031,Other,0.9973929,Other
+g01032,Other,0.99723023,Other
+g01033,Other,0.99466914,Other
+g01034,Law and Crime,0.83377343,Law and Crime
+g01035,Transportation,0.9452996,Transportation
+g01036,Transportation,0.97912014,Transportation
+g01037,Civil Rights,0.85149115,Civil Rights
+g01038,Law and Crime,0.9757781,Law and Crime
+g01039,Law and Crime,0.9831283,Law and Crime
+g01040,Other,0.79055804,Other
+g01041,Other,0.94524574,Other
+g01042,Other,0.9965612,Other
+g01043,Other,0.98643386,Other
+g01044,Other,0.9679855,Other
+g01045,Civil Rights,0.55091816,Mix
+g01046,Civil Rights,0.5176248,Mix
+g01047,Macroeconomics,0.96563995,Macroeconomics
+g01048,Macroeconomics,0.9470423,Macroeconomics
+g01049,Agriculture,0.9939948,Agriculture
+g01050,Civil Rights,0.993022,Civil Rights
+g01051,Civil Rights,0.9638607,Civil Rights
+g01052,Civil Rights,0.97085154,Civil Rights
+g01053,Macroeconomics,0.984236,Macroeconomics
+g01054,Agriculture,0.53215325,Mix
+g01055,Defense,0.41471186,Mix
+g01056,Foreign Trade,0.7186239,Foreign Trade
+g01057,Other,0.50153834,Mix
+g01058,International Affairs,0.9533146,International Affairs
+g01059,Other,0.9965423,Other
+g01060,Law and Crime,0.95187813,Law and Crime
+g01061,Law and Crime,0.9521901,Law and Crime
+g01062,Law and Crime,0.98677164,Law and Crime
+g01063,Other,0.9760399,Other
+g01064,Other,0.94591075,Other
+g01065,Domestic Commerce,0.77390057,Domestic Commerce
+g01066,Government Operations,0.98417896,Government Operations
+g01067,Macroeconomics,0.7547937,Macroeconomics
+g01068,Macroeconomics,0.762655,Macroeconomics
+g01069,Macroeconomics,0.50102884,Mix
+g01070,Government Operations,0.51293665,Mix
+g01071,Macroeconomics,0.62117714,Macroeconomics
+g01072,Technology,0.9152869,Technology
+g01073,Macroeconomics,0.53450805,Mix
+g01074,Other,0.99551266,Other
+g01075,Technology,0.8005084,Technology
+g01076,Other,0.82392275,Other
+g01077,Government Operations,0.64299315,Government Operations
+g01078,Other,0.9924569,Other
+g01079,Government Operations,0.49798563,Mix
+g01080,Government Operations,0.5684408,Mix
+g01081,Macroeconomics,0.40801075,Mix
+g01082,Government Operations,0.50244737,Mix
+g01083,Other,0.99737954,Other
+g01084,Other,0.9093048,Other
+g01085,Other,0.44460043,Mix
+g01086,Government Operations,0.6964919,Government Operations
+g01087,Macroeconomics,0.91027516,Macroeconomics
+g01088,Law and Crime,0.8921776,Law and Crime
+g01089,Other,0.99489164,Other
+g01090,Other,0.99717015,Other
+g01091,Other,0.99652195,Other
+g01092,Other,0.9923246,Other
+g01093,Other,0.8948549,Other
+g01094,Other,0.92630655,Other
+g01095,Other,0.9429357,Other
+g01096,Civil Rights,0.5211078,Mix
+g01097,Other,0.99333173,Other
+g01098,Other,0.9970681,Other
+g01099,Civil Rights,0.97940814,Civil Rights
+g01100,Law and Crime,0.5443257,Mix
+g01101,Labor,0.9708464,Labor
+g01102,Labor,0.83483016,Labor
+g01103,Government Operations,0.87591434,Government Operations
+g01104,Civil Rights,0.97581726,Civil Rights
+g01105,Government Operations,0.6057902,Government Operations
+g01106,Other,0.97813535,Other
+g01107,Other,0.99641466,Other
+g01108,Other,0.81558317,Other
+g01109,Social Welfare,0.98271173,Social Welfare
+g01110,Macroeconomics,0.9592765,Macroeconomics
+g01111,Other,0.6408323,Other
+g01112,Other,0.40738246,Mix
+g01113,Other,0.9972988,Other
+g01114,Other,0.9481924,Other
+g01115,Government Operations,0.97282547,Government Operations
+g01116,Other,0.73639506,Other
+g01117,Other,0.6694212,Other
+g01118,Civil Rights,0.7678273,Civil Rights
+g01119,Other,0.99405,Other
+g01120,Other,0.9968425,Other
+g01121,Other,0.99650794,Other
+g01122,Other,0.997727,Other
+g01123,Other,0.952287,Other
+g01124,Civil Rights,0.6944695,Civil Rights
+g01125,Government Operations,0.88441646,Government Operations
+g01126,Civil Rights,0.7367849,Civil Rights
+g01127,Civil Rights,0.8330958,Civil Rights
+g01128,Other,0.99263316,Other
+g01129,Civil Rights,0.88101673,Civil Rights
+g01130,Civil Rights,0.78617185,Civil Rights
+g01131,Other,0.8958616,Other
+g01132,Other,0.7305275,Other
+g01133,Other,0.98672813,Other
+g01134,Health,0.98839253,Health
+g01135,Other,0.92446923,Other
+g01136,Other,0.99047905,Other
+g01137,Technology,0.93114376,Technology
+g01138,Other,0.996084,Other
+g01139,Other,0.9959269,Other
+g01140,Other,0.9960483,Other
+g01141,Other,0.6565655,Other
+g01142,Other,0.99660873,Other
+g01143,Law and Crime,0.9933589,Law and Crime
+g01144,Law and Crime,0.9902186,Law and Crime
+g01145,Other,0.98261285,Other
+g01146,Other,0.99629813,Other
+g01147,Other,0.9948008,Other
+g01148,Other,0.8564632,Other
+g01149,Civil Rights,0.9624286,Civil Rights
+g01150,Other,0.9154507,Other
+g01151,Law and Crime,0.6597687,Law and Crime
+g01152,Other,0.9958658,Other
+g01153,Law and Crime,0.9625276,Law and Crime
+g01154,Law and Crime,0.99133134,Law and Crime
+g01155,Law and Crime,0.99056375,Law and Crime
+g01156,Law and Crime,0.99181163,Law and Crime
+g01157,Civil Rights,0.8530481,Civil Rights
+g01158,International Affairs,0.9155916,International Affairs
+g01159,Law and Crime,0.99185246,Law and Crime
+g01160,Other,0.6236914,Other
+g01161,Other,0.9839489,Other
+g01162,Law and Crime,0.94266635,Law and Crime
+g01163,Other,0.56056714,Mix
+g01164,Law and Crime,0.98921007,Law and Crime
+g01165,Law and Crime,0.98904383,Law and Crime
+g01166,Other,0.9971341,Other
+g01167,Other,0.75475764,Other
+g01168,Other,0.9914268,Other
+g01169,Law and Crime,0.9898511,Law and Crime
+g01170,Other,0.7340931,Other
+g01171,Other,0.68715024,Other
+g01172,Government Operations,0.57561874,Mix
+g01173,Other,0.9969528,Other
+g01174,Other,0.99727076,Other
+g01175,Other,0.9966882,Other
+g01176,Other,0.997168,Other
+g01177,Other,0.9950878,Other
+g01178,Other,0.9965469,Other
+g01179,Law and Crime,0.9924716,Law and Crime
+g01180,Law and Crime,0.9309774,Law and Crime
+g01181,Law and Crime,0.97466075,Law and Crime
+g01182,Law and Crime,0.9419761,Law and Crime
+g01183,Technology,0.95721847,Technology
+g01184,Other,0.6754259,Other
+g01185,Other,0.9648281,Other
+g01186,Law and Crime,0.98823917,Law and Crime
+g01187,Law and Crime,0.83399355,Law and Crime
+g01188,Law and Crime,0.49565282,Mix
+g01189,Other,0.9968997,Other
+g01190,Civil Rights,0.86310107,Civil Rights
+g01191,Other,0.9412475,Other
+g01192,Other,0.95594156,Other
+g01193,Other,0.9780075,Other
+g01194,Law and Crime,0.99014497,Law and Crime
+g01195,Other,0.87752694,Other
+g01196,Other,0.8847129,Other
+g01197,Law and Crime,0.7619358,Law and Crime
+g01198,Other,0.9962931,Other
+g01199,Other,0.9965926,Other
+g01200,Other,0.9827663,Other
+g01201,Health,0.98153126,Health
+g01202,Other,0.95126545,Other
+g01203,Law and Crime,0.8923789,Law and Crime
+g01204,Government Operations,0.8858177,Government Operations
+g01205,Civil Rights,0.98335266,Civil Rights
+g01206,Other,0.64318687,Other
+g01207,Other,0.7376377,Other
+g01208,Other,0.99440306,Other
+g01209,International Affairs,0.9886458,International Affairs
+g01210,Civil Rights,0.69432217,Civil Rights
+g01211,Other,0.8700349,Other
+g01212,Other,0.43415383,Mix
+g01213,Other,0.9969158,Other
+g01214,Other,0.99589974,Other
+g01215,Government Operations,0.95532995,Government Operations
+g01216,Other,0.9100816,Other
+g01217,Other,0.90028113,Other
+g01218,Government Operations,0.6981002,Government Operations
+g01219,Macroeconomics,0.8996821,Macroeconomics
+g01220,Law and Crime,0.5824961,Mix
+g01221,Law and Crime,0.7972658,Law and Crime
+g01222,Law and Crime,0.9903805,Law and Crime
+g01223,Government Operations,0.81405324,Government Operations
+g01224,Other,0.9965731,Other
+g01225,Law and Crime,0.98194534,Law and Crime
+g01226,Law and Crime,0.9844599,Law and Crime
+g01227,Law and Crime,0.99018735,Law and Crime
+g01228,Other,0.9626808,Other
+g01229,Macroeconomics,0.9416756,Macroeconomics
+g01230,Other,0.644895,Other
+g01231,Government Operations,0.49564773,Mix
+g01232,Macroeconomics,0.4777917,Mix
+g01233,Other,0.9617903,Other
+g01234,Health,0.75855553,Health
+g01235,Law and Crime,0.9831745,Law and Crime
+g01236,Defense,0.99213564,Defense
+g01237,Other,0.9707317,Other
+g01238,Other,0.9969541,Other
+g01239,Other,0.9969112,Other
+g01240,Macroeconomics,0.9948584,Macroeconomics
+g01241,Other,0.99609524,Other
+g01242,Other,0.96487546,Other
+g01243,Other,0.9969194,Other
+g01244,Other,0.99655163,Other
+g01245,Other,0.99421847,Other
+g01246,Other,0.9934361,Other
+g01247,Macroeconomics,0.99383163,Macroeconomics
+g01248,Other,0.9963988,Other
+g01249,Other,0.98212767,Other
+g01250,Macroeconomics,0.9940929,Macroeconomics
+g01251,Other,0.9886594,Other
+g01252,Other,0.8873369,Other
+g01253,Government Operations,0.53699917,Mix
+g01254,Civil Rights,0.5300061,Mix
+g01255,Other,0.5767236,Mix
+g01256,Other,0.99328125,Other
+g01257,Other,0.57404584,Mix
+g01258,Government Operations,0.6094584,Government Operations
+g01259,Other,0.9958028,Other
+g01260,Other,0.95139945,Other
+g01261,Other,0.9970714,Other
+g01262,Other,0.99602735,Other
+g01263,Other,0.9965031,Other
+g01264,Other,0.99755645,Other
+g01265,Labor,0.96745723,Labor
+g01266,Other,0.97288966,Other
+g01267,Other,0.860279,Other
+g01268,Other,0.99641293,Other
+g01269,Civil Rights,0.89463687,Civil Rights
+g01270,Other,0.99321306,Other
+g01271,Law and Crime,0.99080384,Law and Crime
+g01272,Other,0.9968273,Other
+g01273,Law and Crime,0.99010557,Law and Crime
+g01274,Law and Crime,0.9248367,Law and Crime
+g01275,Other,0.9954725,Other
+g01276,Government Operations,0.9533455,Government Operations
+g01277,Other,0.9977437,Other
+g01278,Other,0.97698987,Other
+g01279,Other,0.99527776,Other
+g01280,Other,0.98452944,Other
+g01281,Other,0.99725133,Other
+g01282,Other,0.6721319,Other
+g01283,Other,0.82247365,Other
+g01284,Other,0.53739625,Mix
+g01285,Other,0.99744034,Other
+g01286,Other,0.9476756,Other
+g01287,Other,0.99710244,Other
+g01288,Other,0.6596019,Other
+g01289,Other,0.9969607,Other
+g01290,Government Operations,0.7018802,Government Operations
+g01291,Other,0.9963427,Other
+g01292,Other,0.8574778,Other
+g01293,Other,0.9957272,Other
+g01294,Other,0.6963017,Other
+g01295,Other,0.9479505,Other
+g01296,Other,0.99694026,Other
+g01297,Other,0.9975575,Other
+g01298,Other,0.9960484,Other
+g01299,Other,0.97579205,Other
+g01300,Other,0.99738544,Other
+g01301,Other,0.99665856,Other
+g01302,Other,0.9977189,Other
+g01303,Other,0.8823445,Other
+g01304,Other,0.99719197,Other
+g01305,Other,0.9974564,Other
+g01306,Other,0.99608636,Other
+g01307,Other,0.99718386,Other
+g01308,Other,0.9954737,Other
+g01309,Other,0.994283,Other
+g01310,Government Operations,0.6034465,Government Operations
+g01311,Other,0.9736485,Other
+g01312,Government Operations,0.5566858,Mix
+g01313,Government Operations,0.7574417,Government Operations
+g01314,Health,0.9950547,Health
+g01315,Civil Rights,0.91248053,Civil Rights
+g01316,Health,0.95963895,Health
+g01317,Health,0.8190098,Health
+g01318,International Affairs,0.9678647,International Affairs
+g01319,Other,0.9361463,Other
+g01320,Government Operations,0.9161863,Government Operations
+g01321,Other,0.99706024,Other
+g01322,Other,0.9965522,Other
+g01323,Other,0.9972345,Other
+g01324,Other,0.99702233,Other
+g01325,Other,0.99721414,Other
+g01326,Other,0.9975714,Other
+g01327,Other,0.98436594,Other
+g01328,Other,0.9968148,Other
+g01329,Other,0.9975068,Other
+g01330,Other,0.9959055,Other
+g01331,Government Operations,0.81639683,Government Operations
+g01332,Government Operations,0.89589757,Government Operations
+g01333,Other,0.99736375,Other
+g01334,Government Operations,0.88563865,Government Operations
+g01335,Civil Rights,0.9261774,Civil Rights
+g01336,Other,0.97251344,Other
+g01337,Civil Rights,0.83719236,Civil Rights
+g01338,Civil Rights,0.9535868,Civil Rights
+g01339,International Affairs,0.65354204,International Affairs
+g01340,Other,0.99740523,Other
+g01341,Other,0.9971288,Other
+g01342,Other,0.9961314,Other
+g01343,Other,0.9973303,Other
+g01344,Other,0.9971301,Other
+g01345,Other,0.9965216,Other
+g01346,Other,0.99753463,Other
+g01347,Other,0.99736243,Other
+g01348,Civil Rights,0.9650452,Civil Rights
+g01349,Other,0.88318634,Other
+g01350,Government Operations,0.84863055,Government Operations
+g01351,Other,0.9778194,Other
+g01352,Government Operations,0.38955483,Mix
+g01353,Other,0.97333544,Other
+g01354,Government Operations,0.8200807,Government Operations
+g01355,Other,0.9977018,Other
+g01356,Other,0.99715173,Other
+g01357,Other,0.98370194,Other
+g01358,Other,0.99734396,Other
+g01359,Other,0.9966049,Other
+g01360,Other,0.9967809,Other
+g01361,Other,0.9961676,Other
+g01362,Other,0.997232,Other
+g01363,Other,0.99757844,Other
+g01364,Other,0.99706763,Other
+g01365,Other,0.7206839,Other
+g01366,Other,0.9977703,Other
+g01367,Other,0.99687433,Other
+g01368,Other,0.9975999,Other
+g01369,Other,0.9970745,Other
+g01370,Other,0.9961732,Other
+g01371,Other,0.99747676,Other
+g01372,Other,0.99537694,Other
+g01373,Other,0.99570185,Other
+g01374,Other,0.9965132,Other
+g01375,Other,0.9959603,Other
+g01376,Other,0.9965314,Other
+g01377,Other,0.82750046,Other
+g01378,Other,0.99674535,Other
+g01379,Other,0.9958215,Other
+g01380,Other,0.9972888,Other
+g01381,Other,0.9933942,Other
+g01382,Other,0.9964143,Other
+g01383,Other,0.9974915,Other
+g01384,Other,0.9963064,Other
+g01385,Other,0.99692684,Other
+g01386,Other,0.9975967,Other
+g01387,Other,0.9972652,Other
+g01388,Other,0.9975216,Other
+g01389,Other,0.9975859,Other
+g01390,Other,0.99745077,Other
+g01391,Other,0.99702305,Other
+g01392,Other,0.99731195,Other
+g01393,Other,0.9962921,Other
+g01394,Other,0.99722433,Other
+g01395,Other,0.9483724,Other
+g01396,Other,0.90851325,Other
+g01397,Other,0.98411244,Other
+g01398,Other,0.9975368,Other
+g01399,Other,0.9973417,Other
+g01400,Other,0.9962218,Other
+g01401,Other,0.91925263,Other
+g01402,Other,0.9968749,Other
+g01403,Other,0.9963761,Other
+g01404,Other,0.994619,Other
+g01405,Other,0.9974401,Other
+g01406,Other,0.99611723,Other
+g01407,Other,0.99736017,Other
+g01408,Other,0.9972435,Other
+g01409,Other,0.99752766,Other
+g01410,Environment,0.40944245,Mix
+g01411,Other,0.9963871,Other
+g01412,Other,0.9969837,Other
+g01413,Other,0.9960377,Other
+g01414,Other,0.9967919,Other
+g01415,Other,0.99618906,Other
+g01416,Other,0.9959882,Other
+g01417,Other,0.9974638,Other
+g01418,Other,0.9432486,Other
+g01419,Other,0.99569654,Other
+g01420,Other,0.99722147,Other
+g01421,Other,0.99576145,Other
+g01422,Other,0.9867235,Other
+g01423,Other,0.99768496,Other
+g01424,Government Operations,0.912319,Government Operations
+g01425,Government Operations,0.79518527,Government Operations
+g01426,Government Operations,0.9365512,Government Operations
+g01427,Other,0.9973272,Other
+g01428,Other,0.995765,Other
+g01429,Other,0.73580647,Other
+g01430,Other,0.9970187,Other
+g01431,Government Operations,0.85329896,Government Operations
+g01432,Other,0.78775316,Other
+g01433,Other,0.99684095,Other
+g01434,Other,0.9973417,Other
+g01435,Other,0.9959044,Other
+g01436,Defense,0.98139626,Defense
+g01437,Other,0.9966378,Other
+g01438,Other,0.99718434,Other
+g01439,Other,0.99712425,Other
+g01440,Government Operations,0.89271015,Government Operations
+g01441,Other,0.99700963,Other
+g01442,Law and Crime,0.98914635,Law and Crime
+g01443,Law and Crime,0.7975455,Law and Crime
+g01444,Civil Rights,0.9598696,Civil Rights
+g01445,Other,0.99703217,Other
+g01446,Civil Rights,0.99121463,Civil Rights
+g01447,Civil Rights,0.9917911,Civil Rights
+g01448,Civil Rights,0.98137915,Civil Rights
+g01449,Technology,0.8963155,Technology
+g01450,Other,0.99573517,Other
+g01451,Other,0.9972709,Other
+g01452,Other,0.99734074,Other
+g01453,Other,0.99542063,Other
+g01454,Other,0.9969213,Other
+g01455,Other,0.9954058,Other
+g01456,Other,0.99751294,Other
+g01457,Other,0.99720496,Other
+g01458,Other,0.98436594,Other
+g01459,Other,0.99742126,Other
+g01460,Other,0.99709165,Other
+g01461,Other,0.9970546,Other
+g01462,Other,0.99726164,Other
+g01463,Other,0.9921205,Other
+g01464,Other,0.9968907,Other
+g01465,Other,0.9959926,Other
+g01466,Other,0.9973959,Other
+g01467,Other,0.9972209,Other
+g01468,Other,0.99689674,Other
+g01469,Other,0.9785169,Other
+g01470,Other,0.99733526,Other
+g01471,Other,0.9967661,Other
+g01472,Other,0.9971445,Other
+g01473,Other,0.9878697,Other
+g01474,Civil Rights,0.8681803,Civil Rights
+g01475,Other,0.99586177,Other
+g01476,Other,0.92433286,Other
+g01477,Other,0.9971801,Other
+g01478,Other,0.9962135,Other
+g01479,Other,0.99723417,Other
+g01480,Civil Rights,0.83055884,Civil Rights
+g01481,Other,0.9966157,Other
+g01482,Other,0.9969194,Other
+g01483,Other,0.9969799,Other
+g01484,Other,0.99543035,Other
+g01485,Other,0.995843,Other
+g01486,Other,0.9965989,Other
+g01487,Other,0.9969133,Other
+g01488,Public Lands,0.9168426,Public Lands
+g01489,Other,0.99706954,Other
+g01490,Other,0.9966157,Other
+g01491,Other,0.99701643,Other
+g01492,Other,0.71576834,Other
+g01493,Other,0.9770786,Other
+g01494,Other,0.48757443,Mix
+g01495,Other,0.99699366,Other
+g01496,Other,0.99744177,Other
+g01497,Other,0.99414414,Other
+g01498,Government Operations,0.957911,Government Operations
+g01499,Civil Rights,0.9442537,Civil Rights
+g01500,Other,0.9971487,Other
+g01501,Other,0.997097,Other
+g01502,Other,0.9964753,Other
+g01503,Other,0.99660444,Other
+g01504,Other,0.99564785,Other
+g01505,Other,0.98436594,Other
+g01506,Other,0.9969984,Other
+g01507,Other,0.9966967,Other
+g01508,Other,0.997232,Other
+g01509,Other,0.99629325,Other
+g01510,Other,0.6025886,Other
+g01511,Other,0.7311796,Other
+g01512,Government Operations,0.97282314,Government Operations
+g01513,Government Operations,0.9793452,Government Operations
+g01514,Government Operations,0.84734476,Government Operations
+g01515,Civil Rights,0.6374045,Civil Rights
+g01516,Other,0.48220655,Mix
+g01517,Government Operations,0.83486843,Government Operations
+g01518,Civil Rights,0.9805563,Civil Rights
+g01519,Other,0.99560815,Other
+g01520,Other,0.99722266,Other
+g01521,Other,0.99664885,Other
+g01522,Other,0.9970702,Other
+g01523,Other,0.99558324,Other
+g01524,Other,0.997026,Other
+g01525,Other,0.99542636,Other
+g01526,Other,0.99733585,Other
+g01527,Other,0.9975248,Other
+g01528,Other,0.9889275,Other
+g01529,Government Operations,0.89995253,Government Operations
+g01530,Other,0.93765324,Other
+g01531,Other,0.99697626,Other
+g01532,Other,0.99160624,Other
+g01533,Other,0.996786,Other
+g01534,Other,0.9124262,Other
+g01535,Other,0.99650913,Other
+g01536,Other,0.99544406,Other
+g01537,Other,0.9967187,Other
+g01538,Other,0.9967596,Other
+g01539,Other,0.99618655,Other
+g01540,Other,0.99693066,Other
+g01541,Other,0.995867,Other
+g01542,Other,0.99389017,Other
+g01543,Other,0.9964289,Other
+g01544,Other,0.9966196,Other
+g01545,Other,0.9962775,Other
+g01546,Other,0.99685127,Other
+g01547,Other,0.99718153,Other
+g01548,Civil Rights,0.5495144,Mix
+g01549,Law and Crime,0.980261,Law and Crime
+g01550,Other,0.9973195,Other
+g01551,Other,0.9967733,Other
+g01552,Other,0.9975024,Other
+g01553,Public Lands,0.6891703,Public Lands
+g01554,Other,0.9967085,Other
+g01555,Other,0.997026,Other
+g01556,Other,0.9666727,Other
+g01557,Civil Rights,0.36033407,Mix
+g01558,Government Operations,0.9675646,Government Operations
+g01559,Other,0.9891205,Other
+g01560,Other,0.99266,Other
+g01561,Other,0.99745363,Other
+g01562,Other,0.6758293,Other
+g01563,Government Operations,0.68283963,Government Operations
+g01564,Law and Crime,0.49953148,Mix
+g01565,Other,0.8300702,Other
+g01566,Government Operations,0.5324512,Mix
+g01567,Other,0.74385774,Other
+g01568,Other,0.99691427,Other
+g01569,Other,0.9971438,Other
+g01570,Other,0.8621865,Other
+g01571,Other,0.9973564,Other
+g01572,Other,0.99737346,Other
+g01573,Other,0.9968394,Other
+g01574,Other,0.9974687,Other
+g01575,Other,0.99634933,Other
+g01576,Other,0.9966029,Other
+g01577,Other,0.99347806,Other
+g01578,Other,0.9970818,Other
+g01579,Other,0.97577083,Other
+g01580,Other,0.9967751,Other
+g01581,Other,0.9969561,Other
+g01582,Other,0.9963356,Other
+g01583,Other,0.99697506,Other
+g01584,Other,0.994468,Other
+g01585,Other,0.9963194,Other
+g01586,Other,0.9963283,Other
+g01587,Other,0.9954958,Other
+g01588,Housing,0.7069775,Housing
+g01589,Other,0.9968645,Other
+g01590,Other,0.997265,Other
+g01591,Other,0.9964824,Other
+g01592,Other,0.9960373,Other
+g01593,Other,0.9968425,Other
+g01594,Other,0.9975084,Other
+g01595,Law and Crime,0.84515643,Law and Crime
+g01596,Other,0.993736,Other
+g01597,Other,0.996687,Other
+g01598,Other,0.9974522,Other
+g01599,Other,0.46805295,Mix
+g01600,Other,0.9975369,Other
+g01601,Other,0.997456,Other
+g01602,Other,0.996305,Other
+g01603,Other,0.99670154,Other
+g01604,Other,0.996702,Other
+g01605,Other,0.9974383,Other
+g01606,Other,0.99640864,Other
+g01607,Other,0.99694,Other
+g01608,Other,0.99751496,Other
+g01609,Other,0.9968989,Other
+g01610,Other,0.99679595,Other
+g01611,Other,0.99547464,Other
+g01612,Other,0.99325424,Other
+g01613,Civil Rights,0.98640776,Civil Rights
+g01614,Other,0.99489164,Other
+g01615,Other,0.99694115,Other
+g01616,Other,0.99747664,Other
+g01617,Other,0.9957195,Other
+g01618,Other,0.9969201,Other
+g01619,Other,0.99648094,Other
+g01620,Other,0.99686605,Other
+g01621,Other,0.9967956,Other
+g01622,Other,0.9971455,Other
+g01623,Other,0.99724257,Other
+g01624,Other,0.99758434,Other
+g01625,Other,0.89056176,Other
+g01626,Other,0.98436594,Other
+g01627,Other,0.9969528,Other
+g01628,Other,0.99637187,Other
+g01629,Other,0.99737644,Other
+g01630,Other,0.9973193,Other
+g01631,Other,0.99641776,Other
+g01632,Other,0.83050305,Other
+g01633,Other,0.9909565,Other
+g01634,Other,0.99707747,Other
+g01635,Other,0.9965179,Other
+g01636,Other,0.9972473,Other
+g01637,Civil Rights,0.74658936,Civil Rights
+g01638,Other,0.997889,Other
+g01639,Other,0.9971787,Other
+g01640,Other,0.9978104,Other
+g01641,Other,0.9973654,Other
+g01642,Civil Rights,0.9454243,Civil Rights
+g01643,Civil Rights,0.9413296,Civil Rights
+g01644,Other,0.97989386,Other
+g01645,Other,0.90518653,Other
+g01646,Civil Rights,0.6989752,Civil Rights
+g01647,Other,0.8114577,Other
+g01648,Other,0.99752647,Other
+g01649,Other,0.997572,Other
+g01650,Other,0.99752027,Other
+g01651,Other,0.99713326,Other
+g01652,Other,0.9909565,Other
+g01653,Other,0.9971853,Other
+g01654,Other,0.98573816,Other
+g01655,Other,0.9957163,Other
+g01656,Health,0.7880496,Health
+g01657,Other,0.9975635,Other
+g01658,Other,0.9890427,Other
+g01659,Other,0.9974324,Other
+g01660,Other,0.9833059,Other
+g01661,Other,0.8083289,Other
+g01662,Culture,0.8654486,Culture
+g01663,Other,0.98743665,Other
+g01664,Other,0.9963392,Other
+g01665,Other,0.99655837,Other
+g01666,Other,0.99663085,Other
+g01667,Other,0.8627249,Other
+g01668,Other,0.6809644,Other
+g01669,Other,0.9976031,Other
+g01670,Other,0.7396059,Other
+g01671,Other,0.99758244,Other
+g01672,Other,0.9582817,Other
+g01673,Other,0.9951448,Other
+g01674,Other,0.94616777,Other
+g01675,Other,0.9958643,Other
+g01676,Other,0.9962567,Other
+g01677,Civil Rights,0.8805648,Civil Rights
+g01678,Law and Crime,0.5739859,Mix
+g01679,International Affairs,0.8680084,International Affairs
+g01680,Other,0.9968838,Other
+g01681,Other,0.997265,Other
+g01682,Other,0.9099491,Other
+g01683,Other,0.99528116,Other
+g01684,Other,0.9937692,Other
+g01685,Law and Crime,0.9887117,Law and Crime
+g01686,Government Operations,0.75353485,Government Operations
+g01687,Other,0.9164661,Other
+g01688,Government Operations,0.9375548,Government Operations
+g01689,Other,0.9970945,Other
+g01690,Other,0.99590826,Other
+g01691,Civil Rights,0.7442946,Civil Rights
+g01692,Other,0.9973339,Other
+g01693,Other,0.5127073,Mix
+g01694,Other,0.99593735,Other
+g01695,Other,0.9966846,Other
+g01696,Other,0.9754705,Other
+g01697,Other,0.5751044,Mix
+g01698,Civil Rights,0.96102613,Civil Rights
+g01699,Civil Rights,0.68038476,Civil Rights
+g01700,Other,0.99697185,Other
+g01701,Other,0.3730985,Mix
+g01702,Other,0.9935296,Other
+g01703,Other,0.99714476,Other
+g01704,Other,0.85136974,Other
+g01705,Other,0.9970373,Other
+g01706,Civil Rights,0.6977362,Civil Rights
+g01707,Other,0.80181956,Other
+g01708,Other,0.99721897,Other
+g01709,Other,0.9962852,Other
+g01710,Other,0.99701464,Other
+g01711,Other,0.71900177,Other
+g01712,Other,0.9929276,Other
+g01713,Government Operations,0.8955202,Government Operations
+g01714,Government Operations,0.9361789,Government Operations
+g01715,Other,0.8980554,Other
+g01716,Civil Rights,0.926394,Civil Rights
+g01717,Civil Rights,0.66796774,Civil Rights
+g01718,Law and Crime,0.97910964,Law and Crime
+g01719,Government Operations,0.70163566,Government Operations
+g01720,Government Operations,0.9918755,Government Operations
+g01721,Government Operations,0.9643713,Government Operations
+g01722,Other,0.9967434,Other
+g01723,Other,0.9714353,Other
+g01724,Government Operations,0.92490387,Government Operations
+g01725,Other,0.8672466,Other
+g01726,Other,0.9861266,Other
+g01727,Other,0.99716526,Other
+g01728,Civil Rights,0.68921113,Civil Rights
+g01729,Civil Rights,0.9640675,Civil Rights
+g01730,Other,0.65050143,Other
+g01731,Other,0.9964032,Other
+g01732,Other,0.9974375,Other
+g01733,Civil Rights,0.9763555,Civil Rights
+g01734,Civil Rights,0.9485822,Civil Rights
+g01735,Other,0.99490345,Other
+g01736,Civil Rights,0.97771275,Civil Rights
+g01737,Civil Rights,0.3684301,Mix
+g01738,Government Operations,0.8875951,Government Operations
+g01739,International Affairs,0.86634964,International Affairs
+g01740,Other,0.9973973,Other
+g01741,Other,0.9864352,Other
+g01742,Other,0.99653184,Other
+g01743,Government Operations,0.8345162,Government Operations
+g01744,Law and Crime,0.7539438,Law and Crime
+g01745,Other,0.9973117,Other
+g01746,Other,0.99619496,Other
+g01747,Other,0.99689627,Other
+g01748,Civil Rights,0.85155725,Civil Rights
+g01749,Other,0.9962568,Other
+g01750,Other,0.9944766,Other
+g01751,Government Operations,0.49807286,Mix
+g01752,Other,0.9853939,Other
+g01753,Other,0.9903458,Other
+g01754,Other,0.9842115,Other
+g01755,Other,0.9930704,Other
+g01756,Environment,0.491181,Mix
+g01757,Other,0.9969644,Other
+g01758,Other,0.98103,Other
+g01759,Other,0.99708825,Other
+g01760,Other,0.99696547,Other
+g01761,Other,0.9970137,Other
+g01762,Other,0.996743,Other
+g01763,Other,0.99713576,Other
+g01764,Other,0.9962837,Other
+g01765,Other,0.99656737,Other
+g01766,Other,0.9964011,Other
+g01767,Other,0.9960427,Other
+g01768,Other,0.99722004,Other
+g01769,Other,0.9934007,Other
+g01770,Other,0.9970131,Other
+g01771,Other,0.99646384,Other
+g01772,Other,0.99632496,Other
+g01773,Other,0.99657273,Other
+g01774,Other,0.9971788,Other
+g01775,Other,0.996603,Other
+g01776,Other,0.99745864,Other
+g01777,Other,0.99173707,Other
+g01778,Other,0.9952219,Other
+g01779,Other,0.99761164,Other
+g01780,Other,0.93154866,Other
+g01781,Other,0.99718237,Other
+g01782,Other,0.997063,Other
+g01783,Other,0.9965605,Other
+g01784,Law and Crime,0.9901843,Law and Crime
+g01785,Other,0.99712795,Other
+g01786,Other,0.56997377,Mix
+g01787,Civil Rights,0.83918417,Civil Rights
+g01788,Other,0.9954058,Other
+g01789,Other,0.99654216,Other
+g01790,Other,0.997143,Other
+g01791,Other,0.9968286,Other
+g01792,Other,0.996852,Other
+g01793,Other,0.99646133,Other
+g01794,Other,0.99738187,Other
+g01795,Law and Crime,0.7515351,Law and Crime
+g01796,Civil Rights,0.6605373,Civil Rights
+g01797,Civil Rights,0.868402,Civil Rights
+g01798,International Affairs,0.99234205,International Affairs
+g01799,International Affairs,0.9834472,International Affairs
+g01800,Other,0.9973545,Other
+g01801,Other,0.9966376,Other
+g01802,Other,0.9973013,Other
+g01803,Other,0.9960737,Other
+g01804,Other,0.99664575,Other
+g01805,Other,0.9975165,Other
+g01806,Other,0.99530125,Other
+g01807,Other,0.99502075,Other
+g01808,Other,0.9959,Other
+g01809,Other,0.9966993,Other
+g01810,Other,0.8693803,Other
+g01811,Law and Crime,0.94647926,Law and Crime
+g01812,Other,0.9965229,Other
+g01813,Other,0.99703383,Other
+g01814,Other,0.9972218,Other
+g01815,Other,0.99703157,Other
+g01816,Other,0.99765515,Other
+g01817,Other,0.9973604,Other
+g01818,Other,0.99723595,Other
+g01819,Other,0.896796,Other
+g01820,Other,0.99754626,Other
+g01821,Other,0.9950169,Other
+g01822,Other,0.9970516,Other
+g01823,Other,0.7739087,Other
+g01824,Other,0.97932327,Other
+g01825,Other,0.9960918,Other
+g01826,Other,0.99418455,Other
+g01827,Other,0.99724716,Other
+g01828,Government Operations,0.7220865,Government Operations
+g01829,Other,0.9718525,Other
+g01830,Other,0.9957319,Other
+g01831,Other,0.79366124,Other
+g01832,Other,0.98787796,Other
+g01833,International Affairs,0.50333744,Mix
+g01834,Other,0.9973098,Other
+g01835,Other,0.96206397,Other
+g01836,Other,0.8619428,Other
+g01837,Other,0.9970241,Other
+g01838,Other,0.8842498,Other
+g01839,Government Operations,0.98618025,Government Operations
+g01840,Government Operations,0.45180747,Mix
+g01841,Other,0.99096316,Other
+g01842,Other,0.9970937,Other
+g01843,Other,0.9949427,Other
+g01844,Other,0.99655557,Other
+g01845,Other,0.99491465,Other
+g01846,Other,0.99696034,Other
+g01847,Other,0.9927361,Other
+g01848,Other,0.99644476,Other
+g01849,Law and Crime,0.62529415,Law and Crime
+g01850,Law and Crime,0.62395376,Law and Crime
+g01851,Other,0.9969212,Other
+g01852,Other,0.9970241,Other
+g01853,Other,0.9973375,Other
+g01854,Law and Crime,0.98389095,Law and Crime
+g01855,Other,0.99545515,Other
+g01856,Other,0.99662447,Other
+g01857,Other,0.9974649,Other
+g01858,Other,0.9973347,Other
+g01859,Other,0.99735653,Other
+g01860,Other,0.9966054,Other
+g01861,Other,0.99683076,Other
+g01862,Other,0.99557316,Other
+g01863,Other,0.9959019,Other
+g01864,Other,0.99732155,Other
+g01865,Other,0.9969873,Other
+g01866,Other,0.9903714,Other
+g01867,Other,0.994216,Other
+g01868,Other,0.9950264,Other
+g01869,Other,0.99729747,Other
+g01870,Other,0.9975878,Other
+g01871,Other,0.99706525,Other
+g01872,Other,0.99704486,Other
+g01873,Other,0.9970696,Other
+g01874,Law and Crime,0.6116629,Law and Crime
+g01875,Civil Rights,0.9560333,Civil Rights
+g01876,Other,0.9970368,Other
+g01877,Law and Crime,0.9354277,Law and Crime
+g01878,Government Operations,0.40410554,Mix
+g01879,Other,0.6368753,Other
+g01880,Environment,0.82890844,Environment
+g01881,Other,0.9971558,Other
+g01882,Other,0.9977215,Other
+g01883,Civil Rights,0.9911179,Civil Rights
+g01884,Other,0.99414825,Other
+g01885,Other,0.9919614,Other
+g01886,Civil Rights,0.9929964,Civil Rights
+g01887,Other,0.9365229,Other
+g01888,Civil Rights,0.9942286,Civil Rights
+g01889,Other,0.9946964,Other
+g01890,Other,0.92333263,Other
+g01891,Government Operations,0.88371396,Government Operations
+g01892,Other,0.97603726,Other
+g01893,Civil Rights,0.9896393,Civil Rights
+g01894,Civil Rights,0.99495125,Civil Rights
+g01895,Other,0.99690324,Other
+g01896,Other,0.9963201,Other
+g01897,Civil Rights,0.9793513,Civil Rights
+g01898,Civil Rights,0.9090868,Civil Rights
+g01899,Other,0.9896046,Other
+g01900,Civil Rights,0.96479225,Civil Rights
+g01901,Civil Rights,0.78662026,Civil Rights
+g01902,Macroeconomics,0.98205006,Macroeconomics
+g01903,International Affairs,0.63465,International Affairs
+g01904,Other,0.9970619,Other
+g01905,Civil Rights,0.9345778,Civil Rights
+g01906,Other,0.8351246,Other
+g01907,Government Operations,0.8990863,Government Operations
+g01908,Defense,0.99023026,Defense
+g01909,International Affairs,0.99116826,International Affairs
+g01910,Other,0.71967405,Other
+g01911,Other,0.8956586,Other
+g01912,Other,0.7908703,Other
+g01913,Other,0.99682176,Other
+g01914,Other,0.9956963,Other
+g01915,Civil Rights,0.41743657,Mix
+g01916,Civil Rights,0.9793225,Civil Rights
+g01917,Civil Rights,0.9855379,Civil Rights
+g01918,Civil Rights,0.9923564,Civil Rights
+g01919,Other,0.9944977,Other
+g01920,Other,0.92294407,Other
+g01921,Immigration,0.6794967,Immigration
+g01922,Other,0.9870386,Other
+g01923,Other,0.9971323,Other
+g01924,Other,0.80771583,Other
+g01925,Education,0.87522954,Education
+g01926,Law and Crime,0.9760894,Law and Crime
+g01927,Civil Rights,0.73665285,Civil Rights
+g01928,Civil Rights,0.9899893,Civil Rights
+g01929,Civil Rights,0.73993766,Civil Rights
+g01930,Government Operations,0.57028204,Mix
+g01931,International Affairs,0.6847908,International Affairs
+g01932,Civil Rights,0.98115486,Civil Rights
+g01933,Civil Rights,0.99421436,Civil Rights
+g01934,Other,0.99573517,Other
+g01935,Other,0.996617,Other
+g01936,Government Operations,0.9863572,Government Operations
+g01937,Other,0.9973999,Other
+g01938,Civil Rights,0.56667817,Mix
+g01939,Government Operations,0.9923034,Government Operations
+g01940,Government Operations,0.95150244,Government Operations
+g01941,Government Operations,0.8179853,Government Operations
+g01942,Government Operations,0.75417,Government Operations
+g01943,Civil Rights,0.8770215,Civil Rights
+g01944,Other,0.90911424,Other
+g01945,Other,0.99658114,Other
+g01946,Civil Rights,0.8259037,Civil Rights
+g01947,Other,0.94410086,Other
+g01948,International Affairs,0.87275493,International Affairs
+g01949,Other,0.98892677,Other
+g01950,Law and Crime,0.57669944,Mix
+g01951,Civil Rights,0.9599943,Civil Rights
+g01952,Civil Rights,0.9934837,Civil Rights
+g01953,Public Lands,0.93586844,Public Lands
+g01954,Other,0.99706763,Other
+g01955,Other,0.9966683,Other
+g01956,Other,0.99632096,Other
+g01957,Other,0.9969193,Other
+g01958,Other,0.9967997,Other
+g01959,Other,0.99665546,Other
+g01960,Other,0.9972567,Other
+g01961,Other,0.9950807,Other
+g01962,Other,0.99706954,Other
+g01963,Other,0.9974861,Other
+g01964,Other,0.9968161,Other
+g01965,Other,0.99701095,Other
+g01966,Other,0.84792703,Other
+g01967,Other,0.99648523,Other
+g01968,Other,0.9973187,Other
+g01969,Macroeconomics,0.9955042,Macroeconomics
+g01970,Government Operations,0.85451406,Government Operations
+g01971,Government Operations,0.94753104,Government Operations
+g01972,Other,0.68348783,Other
+g01973,Government Operations,0.9333308,Government Operations
+g01974,Government Operations,0.81325,Government Operations
+g01975,Macroeconomics,0.3827578,Mix
+g01976,Other,0.98474944,Other
+g01977,Other,0.9862213,Other
+g01978,Other,0.41343087,Mix
+g01979,Other,0.9960252,Other
+g01980,Other,0.99719906,Other
+g01981,Other,0.62095094,Other
+g01982,Government Operations,0.5794091,Mix
+g01983,Civil Rights,0.9942426,Civil Rights
+g01984,Other,0.6133883,Other
+g01985,Government Operations,0.5427348,Mix
+g01986,Government Operations,0.83938766,Government Operations
+g01987,Civil Rights,0.518371,Mix
+g01988,International Affairs,0.99228764,International Affairs
+g01989,Other,0.8748682,Other
+g01990,Other,0.99703014,Other
+g01991,Other,0.99644923,Other
+g01992,Other,0.99731296,Other
+g01993,Other,0.99347574,Other
+g01994,Other,0.99677557,Other
+g01995,Other,0.9969416,Other
+g01996,Other,0.99713385,Other
+g01997,Other,0.9950906,Other
+g01998,Other,0.9972826,Other
+g01999,Other,0.99561286,Other
+g02000,Other,0.99685174,Other
+g02001,Other,0.98750603,Other
+g02002,Other,0.8254035,Other
+g02003,Civil Rights,0.89993614,Civil Rights
+g02004,Other,0.98203546,Other
+g02005,Civil Rights,0.97104216,Civil Rights
+g02006,Civil Rights,0.9741882,Civil Rights
+g02007,Civil Rights,0.8717038,Civil Rights
+g02008,Education,0.99519205,Education
+g02009,Other,0.98851424,Other
+g02010,Civil Rights,0.9874297,Civil Rights
+g02011,Civil Rights,0.90487915,Civil Rights
+g02012,Other,0.83466804,Other
+g02013,Other,0.9576226,Other
+g02014,Other,0.9917319,Other
+g02015,Other,0.9963225,Other
+g02016,Other,0.99676114,Other
+g02017,Other,0.9967719,Other
+g02018,Other,0.997216,Other
+g02019,Other,0.99682,Other
+g02020,Other,0.997686,Other
+g02021,Other,0.9974056,Other
+g02022,Other,0.99638903,Other
+g02023,Other,0.99668306,Other
+g02024,Civil Rights,0.9273613,Civil Rights
+g02025,Other,0.9967541,Other
+g02026,Civil Rights,0.88980424,Civil Rights
+g02027,Other,0.9973346,Other
+g02028,Civil Rights,0.73894715,Civil Rights
+g02029,Other,0.4986652,Mix
+g02030,Government Operations,0.7322197,Government Operations
+g02031,Government Operations,0.632076,Government Operations
+g02032,Other,0.99711704,Other
+g02033,Civil Rights,0.35368004,Mix
+g02034,Labor,0.9890975,Labor
+g02035,Macroeconomics,0.46357092,Mix
+g02036,Foreign Trade,0.63332933,Foreign Trade
+g02037,Other,0.997221,Other
+g02038,Other,0.6909057,Other
+g02039,Government Operations,0.9050249,Government Operations
+g02040,Other,0.996572,Other
+g02041,Other,0.9968129,Other
+g02042,Civil Rights,0.86095756,Civil Rights
+g02043,Civil Rights,0.9854988,Civil Rights
+g02044,Civil Rights,0.98774916,Civil Rights
+g02045,Civil Rights,0.9677403,Civil Rights
+g02046,Civil Rights,0.98353505,Civil Rights
+g02047,Government Operations,0.9595001,Government Operations
+g02048,Law and Crime,0.4439238,Mix
+g02049,Other,0.99557316,Other
+g02050,Other,0.99672014,Other
+g02051,Law and Crime,0.95597816,Law and Crime
+g02052,Other,0.99703085,Other
+g02053,Other,0.9876633,Other
+g02054,Other,0.99702126,Other
+g02055,Other,0.99713516,Other
+g02056,Other,0.9972595,Other
+g02057,Civil Rights,0.78120494,Civil Rights
+g02058,Civil Rights,0.945433,Civil Rights
+g02059,Education,0.99273926,Education
+g02060,Law and Crime,0.7336066,Law and Crime
+g02061,Civil Rights,0.8931899,Civil Rights
+g02062,Other,0.98612887,Other
+g02063,Government Operations,0.7618455,Government Operations
+g02064,Government Operations,0.97164434,Government Operations
+g02065,Government Operations,0.9264117,Government Operations
+g02066,Other,0.99678016,Other
+g02067,Law and Crime,0.98476994,Law and Crime
+g02068,Government Operations,0.5663057,Mix
+g02069,Macroeconomics,0.9354874,Macroeconomics
+g02070,Other,0.94588006,Other
+g02071,Law and Crime,0.98446566,Law and Crime
+g02072,Other,0.99700326,Other
+g02073,Law and Crime,0.9368166,Law and Crime
+g02074,Other,0.9974137,Other
+g02075,Other,0.9953851,Other
+g02076,Law and Crime,0.99025387,Law and Crime
+g02077,International Affairs,0.74449605,International Affairs
+g02078,Other,0.9963995,Other
+g02079,Other,0.99675226,Other
+g02080,Other,0.9973303,Other
+g02081,Other,0.997488,Other
+g02082,Other,0.97523105,Other
+g02083,Other,0.99689144,Other
+g02084,Other,0.99731725,Other
+g02085,Other,0.7908703,Other
+g02086,Other,0.9976981,Other
+g02087,Other,0.9949427,Other
+g02088,Other,0.99524325,Other
+g02089,Other,0.84375596,Other
+g02090,Other,0.8829399,Other
+g02091,Civil Rights,0.97666293,Civil Rights
+g02092,Other,0.97966206,Other
+g02093,Other,0.9954058,Other
+g02094,Other,0.37006003,Mix
+g02095,Civil Rights,0.8800536,Civil Rights
+g02096,Other,0.99194956,Other
+g02097,Government Operations,0.55106634,Mix
+g02098,Other,0.9518439,Other
+g02099,Government Operations,0.8850118,Government Operations
+g02100,Other,0.9968658,Other
+g02101,Other,0.9974119,Other
+g02102,Other,0.9973284,Other
+g02103,Other,0.70210385,Other
+g02104,Other,0.99727315,Other
+g02105,Other,0.99501294,Other
+g02106,Other,0.99624807,Other
+g02107,Other,0.9856836,Other
+g02108,Other,0.9975128,Other
+g02109,Other,0.99600035,Other
+g02110,Government Operations,0.9093028,Government Operations
+g02111,Other,0.9930462,Other
+g02112,Other,0.9100118,Other
+g02113,Other,0.99696416,Other
+g02114,Other,0.46725133,Mix
+g02115,Civil Rights,0.9891178,Civil Rights
+g02116,Civil Rights,0.9544567,Civil Rights
+g02117,Other,0.99648994,Other
+g02118,Other,0.9970721,Other
+g02119,Other,0.99476445,Other
+g02120,Other,0.99663675,Other
+g02121,Other,0.8388402,Other
+g02122,Other,0.9971558,Other
+g02123,Other,0.9968219,Other

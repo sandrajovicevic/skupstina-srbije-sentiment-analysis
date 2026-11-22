@@ -1,0 +1,14 @@
+topic,Civil Rights,Defense,Education,Government Operations,Health,Housing,International Affairs,Labor,Law and Crime,Macroeconomics,Mix,Other,Public Lands,Social Welfare,Technology,Transportation
+P00 Proceduralno / vođenje sednice,0.01,0.0,0.0,0.11,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.68,0.0,0.0,0.0,0.0
+"T01 Potpredsednici, opozicija i manjine",0.21,0.0,0.01,0.36,0.0,0.03,0.01,0.0,0.02,0.05,0.1,0.21,0.01,0.0,0.0,0.0
+T02 Svečana obraćanja i predstavljanje kandidata,0.1,0.01,0.03,0.39,0.04,0.0,0.0,0.0,0.01,0.02,0.06,0.32,0.0,0.01,0.0,0.0
+T03 Mediji: Informer i RTS,0.21,0.0,0.01,0.01,0.0,0.0,0.0,0.0,0.04,0.0,0.1,0.54,0.0,0.0,0.09,0.0
+"T04 Izborni rezultat, birači i patriotske poruke",0.31,0.0,0.01,0.09,0.01,0.01,0.02,0.0,0.03,0.08,0.09,0.33,0.0,0.01,0.0,0.02
+T05 Povrede Poslovnika i sporovi o pravilima,0.0,0.0,0.0,0.04,0.0,0.0,0.0,0.0,0.0,0.0,0.02,0.94,0.0,0.0,0.0,0.0
+T06 Stručnost kandidata (Radenović – Čupić),0.12,0.0,0.09,0.13,0.07,0.01,0.0,0.0,0.07,0.0,0.1,0.39,0.0,0.01,0.0,0.01
+T07 Studentska lista: legitimitet i studenti,0.25,0.0,0.02,0.2,0.0,0.0,0.0,0.0,0.01,0.03,0.09,0.38,0.0,0.0,0.02,0.01
+"T08 Ponašanje u sali, podsmeh, međusobne optužbe",0.12,0.0,0.01,0.03,0.0,0.01,0.0,0.0,0.03,0.02,0.06,0.7,0.0,0.0,0.02,0.0
+T09 Napadi na SNS posle izbora,0.05,0.0,0.0,0.01,0.0,0.0,0.0,0.0,0.08,0.0,0.0,0.86,0.0,0.0,0.0,0.0
+"T10 Imovina, novac i „afere“",0.09,0.0,0.01,0.11,0.0,0.07,0.0,0.0,0.22,0.03,0.12,0.35,0.0,0.0,0.0,0.02
+"T11 Kriminal, policija i pravosuđe",0.11,0.0,0.01,0.07,0.0,0.0,0.01,0.01,0.13,0.0,0.06,0.58,0.0,0.0,0.0,0.03
+T12 Demokratija i uloga parlamenta,0.2,0.0,0.01,0.12,0.0,0.01,0.0,0.0,0.03,0.03,0.1,0.48,0.0,0.0,0.02,0.0

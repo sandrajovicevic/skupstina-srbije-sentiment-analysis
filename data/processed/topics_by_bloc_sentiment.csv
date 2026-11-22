@@ -1,0 +1,44 @@
+topic,bloc,n,neg
+P00 Proceduralno / vođenje sednice,AV – Srbija pobeđuje,199,0.4472361809045226
+P00 Proceduralno / vođenje sednice,Manjinske liste,14,0.07142857142857142
+P00 Proceduralno / vođenje sednice,Predsedavajući,658,0.13677811550151975
+P00 Proceduralno / vođenje sednice,Studentska lista,81,0.2716049382716049
+"T01 Potpredsednici, opozicija i manjine",AV – Srbija pobeđuje,472,0.5444915254237288
+"T01 Potpredsednici, opozicija i manjine",Manjinske liste,68,0.3088235294117647
+"T01 Potpredsednici, opozicija i manjine",Predsedavajući,21,0.5238095238095238
+"T01 Potpredsednici, opozicija i manjine",Studentska lista,28,0.35714285714285715
+T02 Svečana obraćanja i predstavljanje kandidata,AV – Srbija pobeđuje,237,0.5358649789029536
+T02 Svečana obraćanja i predstavljanje kandidata,Manjinske liste,32,0.21875
+T02 Svečana obraćanja i predstavljanje kandidata,Predsedavajući,11,0.0
+T02 Svečana obraćanja i predstavljanje kandidata,Studentska lista,86,0.26744186046511625
+T03 Mediji: Informer i RTS,AV – Srbija pobeđuje,398,0.7035175879396985
+T03 Mediji: Informer i RTS,Predsedavajući,15,0.8
+T03 Mediji: Informer i RTS,Studentska lista,30,0.7333333333333333
+"T04 Izborni rezultat, birači i patriotske poruke",AV – Srbija pobeđuje,557,0.4829443447037702
+"T04 Izborni rezultat, birači i patriotske poruke",Manjinske liste,61,0.16393442622950818
+"T04 Izborni rezultat, birači i patriotske poruke",Predsedavajući,100,0.4
+T05 Povrede Poslovnika i sporovi o pravilima,AV – Srbija pobeđuje,64,0.515625
+T05 Povrede Poslovnika i sporovi o pravilima,Predsedavajući,178,0.20224719101123595
+T05 Povrede Poslovnika i sporovi o pravilima,Studentska lista,130,0.3769230769230769
+T06 Stručnost kandidata (Radenović – Čupić),AV – Srbija pobeđuje,358,0.5670391061452514
+T06 Stručnost kandidata (Radenović – Čupić),Predsedavajući,58,0.29310344827586204
+T06 Stručnost kandidata (Radenović – Čupić),Studentska lista,95,0.2631578947368421
+T07 Studentska lista: legitimitet i studenti,AV – Srbija pobeđuje,370,0.5756756756756757
+T07 Studentska lista: legitimitet i studenti,Manjinske liste,15,0.4
+T07 Studentska lista: legitimitet i studenti,Predsedavajući,91,0.4175824175824176
+T07 Studentska lista: legitimitet i studenti,Studentska lista,77,0.35064935064935066
+"T08 Ponašanje u sali, podsmeh, međusobne optužbe",AV – Srbija pobeđuje,1114,0.6687612208258528
+"T08 Ponašanje u sali, podsmeh, međusobne optužbe",Predsedavajući,57,0.38596491228070173
+"T08 Ponašanje u sali, podsmeh, međusobne optužbe",Studentska lista,42,0.4523809523809524
+T09 Napadi na SNS posle izbora,AV – Srbija pobeđuje,229,0.7379912663755459
+T09 Napadi na SNS posle izbora,Studentska lista,15,0.8666666666666667
+"T10 Imovina, novac i „afere“",AV – Srbija pobeđuje,327,0.654434250764526
+"T10 Imovina, novac i „afere“",Predsedavajući,5,0.6
+"T10 Imovina, novac i „afere“",Studentska lista,20,0.5
+"T11 Kriminal, policija i pravosuđe",AV – Srbija pobeđuje,596,0.738255033557047
+"T11 Kriminal, policija i pravosuđe",Predsedavajući,5,0.6
+"T11 Kriminal, policija i pravosuđe",Studentska lista,60,0.65
+T12 Demokratija i uloga parlamenta,AV – Srbija pobeđuje,1328,0.6551204819277109
+T12 Demokratija i uloga parlamenta,Manjinske liste,17,0.29411764705882354
+T12 Demokratija i uloga parlamenta,Predsedavajući,75,0.38666666666666666
+T12 Demokratija i uloga parlamenta,Studentska lista,98,0.4897959183673469

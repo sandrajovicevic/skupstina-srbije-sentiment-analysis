@@ -1,0 +1,117 @@
+day,para,author,interrupted,clock,minute,text,author_bloc,is_answer_to_chair,is_interruption,interrupted_bloc,zahtev_povreda,zahtev_replika
+1,90,Jovo Bakić,Stojan Radenović,14:03,843.3333333333334,Povreda Poslovnika!,Studentska lista,True,False,Predsedavajući,True,False
+1,106,Jovo Bakić,Aleksandar Vučić,14:07,847.7777777777778,Povreda Poslovnika!,Studentska lista,False,True,AV – Srbija pobeđuje,True,False
+1,108,Jovo Bakić,Aleksandar Vučić,14:08,848.3333333333334,Povreda Poslovnika!,Studentska lista,False,True,AV – Srbija pobeđuje,True,False
+1,278,Jovo Bakić,Aleksandar Vučić,15:22,922.6923076923076,Još malo.,Studentska lista,False,True,AV – Srbija pobeđuje,False,False
+1,283,Jovo Bakić,Aleksandar Vučić,15:24,924.6153846153846,Nastavi.,Studentska lista,False,True,AV – Srbija pobeđuje,False,False
+1,329,Ana Brnabić,Jovo Bakić,15:46,946.0,Po kom članu?,AV – Srbija pobeđuje,False,True,Studentska lista,True,False
+1,343,Nepoznat poslanik,Aleksandar Vučić,15:51,951.4285714285714,Samo nastavite.,Nepoznato,False,True,AV – Srbija pobeđuje,False,False
+1,345,Nepoznat poslanik,Aleksandar Vučić,15:52,952.1428571428572,Vreme.,Nepoznato,False,True,AV – Srbija pobeđuje,False,False
+1,355,Jovo Bakić,Stojan Radenović,15:55,955.7142857142856,Replika.,Studentska lista,False,True,Predsedavajući,False,True
+1,357,Jovo Bakić,Stojan Radenović,15:56,956.4285714285714,Pominjali ste me.,Studentska lista,False,True,Predsedavajući,False,False
+1,358,Aleksandar Vučić,Stojan Radenović,15:56,956.7857142857144,Nisam pomenuo.,AV – Srbija pobeđuje,False,True,Predsedavajući,False,False
+1,359,Jovo Bakić,Stojan Radenović,15:57,957.1428571428572,"Ako želite da mi date reč, ako ne, nema problema.",Studentska lista,False,True,Predsedavajući,False,False
+1,488,Ana Brnabić,Stojan Radenović,16:47,1007.4074074074074,Ne.,AV – Srbija pobeđuje,True,False,Predsedavajući,False,False
+1,490,Jovo Bakić,Stojan Radenović,16:48,1008.1481481481482,"Povreda Poslovnika, pominjanje poslaničke grupe.",Studentska lista,False,True,Predsedavajući,True,False
+1,492,Aleksandar Vučić,Stojan Radenović,16:48,1008.8888888888888,"Ne može povreda na povredu. Moraš da razumeš, Jovo.",AV – Srbija pobeđuje,False,True,Predsedavajući,False,False
+1,493,Jovo Bakić,Stojan Radenović,16:49,1009.2592592592592,Nismo na ti.,Studentska lista,False,True,Predsedavajući,False,False
+1,518,Jovo Bakić,Aleksandar Vučić,17:02,1022.7272727272727,I ja!,Studentska lista,False,True,AV – Srbija pobeđuje,False,False
+2,20,Ilija Srdanović,Stojan Radenović,10:08,608.2,Povreda Poslovnika.,Studentska lista,False,True,Predsedavajući,True,False
+2,95,Ana Brnabić,Aleksandar Vučić,10:49,649.6153846153846,Sram vas bilo.,AV – Srbija pobeđuje,False,True,AV – Srbija pobeđuje,False,False
+2,127,Milenko Jovanov,Vera Radović,11:07,667.8947368421053,Bio je član 103.,AV – Srbija pobeđuje,False,True,Studentska lista,False,False
+2,225,Milenko Jovanov,Aleksandar Vučić,11:51,711.6666666666666,Da nosimo onaj celofan na glavi.,AV – Srbija pobeđuje,False,True,AV – Srbija pobeđuje,False,False
+2,378,Aleksandar Vučić,Biljana Pantić Pilja,13:07,787.1739130434783,Je l' sigurno to? Nemoj ako nije.,AV – Srbija pobeđuje,False,True,AV – Srbija pobeđuje,False,False
+2,400,Vladimir Balać,Željko Hubač,13:16,796.6,Tako što nas nazivate ljudskom bedom?,AV – Srbija pobeđuje,False,True,Studentska lista,False,False
+2,408,Vladimir Balać,Željko Hubač,13:19,799.8,"Čovek nije profesor. On je docent, nije profesor.",AV – Srbija pobeđuje,False,True,Studentska lista,False,False
+2,410,Vladimir Balać,Željko Hubač,13:20,800.6,"Problem je što nije profesor, vi iznosite neistine.",AV – Srbija pobeđuje,False,True,Studentska lista,False,False
+2,435,Aleksandar Mirković,Aleksandar Vučić,13:31,811.6666666666666,Neko među vama nije vaš.,AV – Srbija pobeđuje,False,True,AV – Srbija pobeđuje,False,False
+2,438,Željko Hubač,Stojan Radenović,13:33,813.0952380952381,Replika.,Studentska lista,False,True,Predsedavajući,False,True
+2,466,Željko Hubač,Aleksandar Vučić,13:42,822.741935483871,Samo za laž.,Studentska lista,False,True,AV – Srbija pobeđuje,False,False
+2,467,Ana Brnabić,Aleksandar Vučić,13:43,823.0645161290323,"Pa ne možeš druže, osim ako ne promenite Ustav.",AV – Srbija pobeđuje,False,True,AV – Srbija pobeđuje,False,False
+2,469,Željko Hubač,Aleksandar Vučić,13:43,823.7096774193549,Oprostite.,Studentska lista,False,True,AV – Srbija pobeđuje,False,False
+2,583,Milica Vasiljević Blagojević,Aleksandar Vučić,15:31,931.5,Smešni ste mi vi.,Studentska lista,False,True,AV – Srbija pobeđuje,False,False
+2,591,Biljana Pantić Pilja,Dejan Šoškić,15:33,933.5,Koji član?,AV – Srbija pobeđuje,False,True,Studentska lista,True,False
+2,595,Aleksandar Mirković,Dejan Šoškić,15:34,934.5,A šta kaže član 106?,AV – Srbija pobeđuje,False,True,Studentska lista,False,False
+2,611,Dejan Šoškić,Stojan Radenović,15:38,938.5,Da.,Studentska lista,True,False,Predsedavajući,False,False
+2,689,Sanja Fric,Stojan Radenović,16:13,973.448275862069,Replika.,Studentska lista,False,True,Predsedavajući,False,True
+2,691,Milenko Jovanov,Stojan Radenović,16:14,974.1379310344828,Replika sama sebi?,AV – Srbija pobeđuje,False,True,Predsedavajući,False,True
+2,693,Sanja Fric,Aleksandar Vučić,16:14,974.8275862068964,Direktno obraćanje.,Studentska lista,False,True,AV – Srbija pobeđuje,False,False
+2,696,Sanja Fric,Aleksandar Vučić,16:15,975.8620689655172,Predsedavajući mi je dao reč. Dobila sam reč.,Studentska lista,False,True,AV – Srbija pobeđuje,False,False
+2,701,Ana Brnabić,Aleksandar Vučić,16:17,977.5862068965516,"Ostanite, ostanite da čujete. Pa što… Da čujete.",AV – Srbija pobeđuje,False,True,AV – Srbija pobeđuje,False,False
+2,713,Vjerica Radeta,Aleksandar Vučić,16:21,981.5625,Divan gospodin.,AV – Srbija pobeđuje,False,True,AV – Srbija pobeđuje,False,False
+2,716,Ana Brnabić,Aleksandar Vučić,16:22,982.5,Šta je smešno tu tačno? A šta je tačno smešno? Sve ste to pričali o čoveku i njegovoj porodici.,AV – Srbija pobeđuje,False,True,AV – Srbija pobeđuje,False,False
+2,717,Jovo Bakić,Aleksandar Vučić,16:22,982.8125,Imate neki problem?,Studentska lista,False,True,AV – Srbija pobeđuje,False,False
+2,718,Ana Brnabić,Aleksandar Vučić,16:23,983.125,"Imam problem što se smejete, to je moj problem.",AV – Srbija pobeđuje,False,True,AV – Srbija pobeđuje,False,False
+2,730,Marijan Rističević,Aleksandar Vučić,16:26,986.875,Duge brade vole zgrade.,AV – Srbija pobeđuje,False,True,AV – Srbija pobeđuje,False,False
+2,863,Nebojša Bakarec,Stojan Radenović,17:24,1044.2307692307693,... zvezdano nebo nad vama kaže da ćete biti izabrani.,AV – Srbija pobeđuje,False,True,Predsedavajući,False,False
+2,918,Marijan Rističević,Aleksandar Vučić,17:48,1068.4,I dali zakletvu u Sentandreji.,AV – Srbija pobeđuje,False,True,AV – Srbija pobeđuje,False,False
+2,935,Sara El Sarag,Aleksandar Vučić,17:53,1073.1707317073171,Nije.,Studentska lista,False,True,AV – Srbija pobeđuje,False,False
+2,937,Sara El Sarag,Aleksandar Vučić,17:53,1073.658536585366,Trideset pet minuta.,Studentska lista,False,True,AV – Srbija pobeđuje,False,False
+2,939,Sara El Sarag,Aleksandar Vučić,17:54,1074.1463414634147,Nama je rečeno 35 minuta.,Studentska lista,False,True,AV – Srbija pobeđuje,False,False
+2,943,Sara El Sarag,Aleksandar Vučić,17:55,1075.121951219512,Zašto?,Studentska lista,False,True,AV – Srbija pobeđuje,False,False
+2,957,Ana Brnabić,Aleksandar Vučić,17:58,1078.5365853658536,Sad sutra da im svima date reč.,AV – Srbija pobeđuje,False,True,AV – Srbija pobeđuje,False,False
+2,958,Aleksandar Vučić,Aleksandar Vučić,17:58,1078.780487804878,Sve ih zapiši! Sve! Sve ih zapiši da dobiju reč! Sve uslikaj samo! Svi da dobiju reč.,AV – Srbija pobeđuje,False,True,AV – Srbija pobeđuje,False,False
+3,20,Jovo Bakić,Stojan Radenović,10:07,607.7586206896551,Svi odustaju od toga.,Studentska lista,True,False,Predsedavajući,False,False
+3,26,Jovo Bakić,Stojan Radenović,10:09,609.8275862068965,"Već sam rekao, svi su odustali.",Studentska lista,True,False,Predsedavajući,False,False
+3,84,Ana Brnabić,Aleksandar Vučić,10:33,633.125,Dobio je on još dodatne milione.,AV – Srbija pobeđuje,False,True,AV – Srbija pobeđuje,False,False
+3,86,Ana Brnabić,Aleksandar Vučić,10:34,634.375,Od Ministarstva nauke za portal koji ne postoji.,AV – Srbija pobeđuje,False,True,AV – Srbija pobeđuje,False,False
+3,167,Ana Brnabić,Stojan Radenović,11:07,667.1052631578947,Poslovnik.,AV – Srbija pobeđuje,False,True,Predsedavajući,False,False
+3,207,Vladimir Đukanović,Jovo Bakić,11:22,682.3529411764706,Ti određuješ?,AV – Srbija pobeđuje,False,True,Studentska lista,False,False
+3,211,Aleksandar Mirković,Jovo Bakić,11:23,683.5294117647059,Minut ćutanja niste održali.,AV – Srbija pobeđuje,False,True,Studentska lista,False,False
+3,223,Aleksandar Mirković,Jovo Bakić,11:27,687.5925925925926,Pa vi.,AV – Srbija pobeđuje,False,True,Studentska lista,False,False
+3,231,Aleksandar Vučić,Jovo Bakić,11:30,690.5555555555555,Koji je to?,AV – Srbija pobeđuje,False,True,Studentska lista,False,False
+3,235,Vladimir Balać,Jovo Bakić,11:32,692.0370370370371,Nek vrati 300.000 evra…,AV – Srbija pobeđuje,False,True,Studentska lista,False,False
+3,241,Vladimir Balać,Jovo Bakić,11:34,694.2592592592592,…koji je rekao da je Sveti vladika Nikolaj Velimirović isto što i Alojzije Stepinac. Kako ga podržavate?,AV – Srbija pobeđuje,False,True,Studentska lista,False,False
+3,309,Stojan Radenović,Aleksandar Vučić,12:12,732.1428571428571,Interesantnije je kad nije svima lepo.,Predsedavajući,False,True,AV – Srbija pobeđuje,False,False
+3,333,Ana Brnabić,Aleksandar Vučić,12:21,741.8965517241379,Da li je moguće da nećete da tapšete na uspeh vaše države.,AV – Srbija pobeđuje,False,True,AV – Srbija pobeđuje,False,False
+3,335,Ana Brnabić,Aleksandar Vučić,12:22,742.5862068965517,Šta je hteo?,AV – Srbija pobeđuje,False,True,AV – Srbija pobeđuje,False,False
+3,337,Ana Brnabić,Aleksandar Vučić,12:23,743.2758620689655,"Ne, nego neće da tapšu za uspeh države.",AV – Srbija pobeđuje,False,True,AV – Srbija pobeđuje,False,False
+3,339,Biljana Pantić Pilja,Aleksandar Vučić,12:23,743.9655172413793,Njima je to smešno.,AV – Srbija pobeđuje,False,True,AV – Srbija pobeđuje,False,False
+3,343,Vjerica Radeta,Aleksandar Vučić,12:25,745.4347826086956,I da se spremimo za izbore.,AV – Srbija pobeđuje,False,True,AV – Srbija pobeđuje,False,False
+3,356,Jovo Bakić,Aleksandar Vučić,12:31,751.0869565217391,A zašto?,Studentska lista,False,True,AV – Srbija pobeđuje,False,False
+3,360,Jovo Bakić,Aleksandar Vučić,12:32,752.8260869565217,Ja bih voleo da vi budete tu.,Studentska lista,False,True,AV – Srbija pobeđuje,False,False
+3,368,Jovo Bakić,Aleksandar Vučić,12:36,756.6666666666666,Nisam trenutno na dužnosti.,Studentska lista,False,True,AV – Srbija pobeđuje,False,False
+3,690,Aleksandar Mirković,Aleksandar Čupić,15:44,944.8,Nisu nikom.,AV – Srbija pobeđuje,False,True,Predsedavajući,False,False
+3,715,Vladimir Balać,Aleksandar Čupić,15:53,953.0769230769232,Ja sad vama prvi put čujem glas.,AV – Srbija pobeđuje,False,True,Predsedavajući,False,False
+3,718,Vladimir Balać,Aleksandar Čupić,15:53,953.8461538461538,Vladimir Balać.,AV – Srbija pobeđuje,False,True,Predsedavajući,False,False
+3,821,Petar Mitov,Aleksandar Čupić,16:28,988.108108108108,"Izvinjavam se, pošto nisam čuo izjašnjenje, želim da se Skupština izjasni o povredi. Ako se koleginica javi…",Studentska lista,False,True,Predsedavajući,False,False
+3,826,Milenko Jovanov,Aleksandar Čupić,16:29,989.4594594594596,Po osnovu povrede Poslovnika.,AV – Srbija pobeđuje,True,False,Predsedavajući,True,False
+3,849,Aleksandar Mirković,Petar Mitov,16:33,993.181818181818,Nema povrede Poslovnika na povredu Poslovnika.,AV – Srbija pobeđuje,False,True,Studentska lista,True,False
+3,886,Nina Kuburović,Aleksandra Štimac,16:46,1006.9444444444443,Vi izbacite žvaku.,AV – Srbija pobeđuje,False,True,Studentska lista,False,False
+3,969,Aleksandar Čupić,Milenko Jovanov,17:13,1033.076923076923,Vreme.,Predsedavajući,False,True,AV – Srbija pobeđuje,False,False
+3,974,Milenko Jovanov,Aleksandar Čupić,17:14,1034.0384615384614,Da.,AV – Srbija pobeđuje,True,False,Predsedavajući,False,False
+3,979,Milenko Jovanov,Jovo Bakić,17:15,1035.0,Može samo na početku i na kraju.,AV – Srbija pobeđuje,False,True,Studentska lista,False,False
+3,1135,Ana Brnabić,Aleksandar Čupić,17:54,1074.2553191489362,Neću da se vratim na mesto. Toalet papirom su me gađali i nijednu opomenu nisam dala.,AV – Srbija pobeđuje,False,True,Predsedavajući,False,False
+3,1138,Ana Brnabić,Aleksandar Čupić,17:54,1074.893617021277,Izbacite me.,AV – Srbija pobeđuje,False,True,Predsedavajući,False,False
+3,1141,Ana Brnabić,Aleksandar Čupić,17:55,1075.531914893617,Pet opomena ste dali.,AV – Srbija pobeđuje,False,True,Predsedavajući,False,False
+3,1142,Milenko Jovanov,Aleksandar Čupić,17:55,1075.7446808510638,Pet opomena si dao!,AV – Srbija pobeđuje,False,True,Predsedavajući,False,False
+3,1144,Ana Brnabić,Aleksandar Čupić,17:56,1076.1702127659576,I kad su me gađali nisam dala nijednu opomenu.,AV – Srbija pobeđuje,False,True,Predsedavajući,False,False
+3,1146,Ana Brnabić,Aleksandar Čupić,17:56,1076.595744680851,Još jednu mi daj. Hajde sada još jednu mi daj.,AV – Srbija pobeđuje,False,True,Predsedavajući,False,False
+3,1175,Ana Brnabić,Aleksandar Čupić,18:03,1083.611111111111,"Pa niste nadležni da mislite, plenumi su nadležni da misle.",AV – Srbija pobeđuje,False,True,Predsedavajući,False,False
+3,1177,Ana Brnabić,Aleksandar Čupić,18:04,1084.1666666666667,Što? Dajte drugu opomenu.,AV – Srbija pobeđuje,False,True,Predsedavajući,False,False
+3,1181,Aleksandar Vučić,Aleksandar Čupić,18:05,1085.2777777777778,"Izvinite, predlagač sam, imam prednost u odnosu na svakoga.",AV – Srbija pobeđuje,False,True,Predsedavajući,False,False
+3,1184,Aleksandar Vučić,Adem Mavrić,18:06,1086.111111111111,Ja imam reč.,AV – Srbija pobeđuje,False,True,Studentska lista,False,False
+3,1186,Aleksandar Vučić,Adem Mavrić,18:06,1086.6666666666667,"Ja sam predlagač, ja imam reč.",AV – Srbija pobeđuje,False,True,Studentska lista,False,False
+3,1212,Milenko Jovanov,Aleksandra Štimac,18:27,1107.9166666666667,"Pa ima lista govornika, genije.",AV – Srbija pobeđuje,False,True,Studentska lista,False,False
+3,1235,Biljana Pantić Pilja,Mirjana Nikolić,18:32,1112.7083333333333,Zloupotreba povrede Poslovnika.,AV – Srbija pobeđuje,False,True,Studentska lista,True,False
+3,1238,Vladimir Balać,Mirjana Nikolić,18:33,1113.3333333333333,"Predsedniče, javila se za povredu Poslovnika, mora da navede član.",AV – Srbija pobeđuje,False,True,Studentska lista,True,False
+3,1333,Tatjana Grujić,Aleksandar Čupić,19:06,1146.3333333333333,Ja se nisam prijavila uopšte.,Studentska lista,False,True,Predsedavajući,False,False
+3,1393,Aleksandar Vučić,Feđa Dimović,19:27,1167.4074074074074,Nisam ga pomenuo.,AV – Srbija pobeđuje,False,True,Studentska lista,False,False
+3,1395,Aleksandar Vučić,Feđa Dimović,19:27,1167.7777777777778,Molim?,AV – Srbija pobeđuje,False,True,Studentska lista,False,False
+3,1405,Biljana Pantić Pilja,Aleksandar Čupić,19:29,1169.6296296296296,Ovo je zloupotreba.,AV – Srbija pobeđuje,False,True,Predsedavajući,False,False
+3,1407,Biljana Pantić Pilja,Aleksandar Čupić,19:30,1170.0,Ovo je replika. Nije povreda Poslovnika. Izrecite opomenu.,AV – Srbija pobeđuje,False,True,Predsedavajući,True,True
+3,1409,Aleksandar Vučić,Aleksandar Čupić,19:30,1170.3703703703704,Inače mu je isteklo vreme.,AV – Srbija pobeđuje,False,True,Predsedavajući,False,False
+3,1414,Vladimir Balać,Aleksandar Čupić,19:31,1171.2962962962963,"Nije ovo pijaca. Ne može malo replika, malo Poslovnik. Niko ga nije ni pomenuo.",AV – Srbija pobeđuje,False,True,Predsedavajući,False,True
+3,1418,Aleksandar Mirković,Feđa Dimović,19:32,1172.037037037037,Koji član?,AV – Srbija pobeđuje,False,True,Studentska lista,True,False
+3,1444,Feđa Dimović,Aleksandar Vučić,19:38,1178.448275862069,Ja nisam.,Studentska lista,False,True,AV – Srbija pobeđuje,False,False
+3,1466,Milovan Drecun,Aleksandar Čupić,19:46,1186.428571428571,Ne treba.,AV – Srbija pobeđuje,True,False,Predsedavajući,False,False
+3,1489,Dejan Šoškić,Aleksandar Čupić,19:55,1195.877192982456,Replika.,Studentska lista,False,True,Predsedavajući,False,True
+3,1517,Aleksandar Mirković,Vera Radović,20:00,1200.7894736842106,Šta je ovo?,AV – Srbija pobeđuje,False,True,Studentska lista,False,False
+3,1520,Aleksandar Mirković,Vera Radović,20:01,1201.3157894736842,Na šta ovo liči?,AV – Srbija pobeđuje,False,True,Studentska lista,False,False
+3,1535,Aleksandar Vučić,Aleksandar Čupić,20:03,1203.9473684210527,"Ja sam jednu, valjda, opomenu dobio.",AV – Srbija pobeđuje,False,True,Predsedavajući,False,False
+3,1728,Aleksandar Mirković,Aleksandar Vučić,21:26,1286.6216216216217,"Ljudi, da li je ovo moguće",AV – Srbija pobeđuje,False,True,AV – Srbija pobeđuje,False,False
+3,1731,Biljana Pantić Pilja,Aleksandar Vučić,21:27,1287.4324324324325,Jel može bez dobacivanja?,AV – Srbija pobeđuje,False,True,AV – Srbija pobeđuje,False,False
+3,1821,Ana Brnabić,Jovo Bakić,21:59,1319.3333333333333,Na šta ovo liči?,AV – Srbija pobeđuje,False,True,Studentska lista,False,False
+3,1869,Balint Pastor,Aleksandar Čupić,22:17,1337.0,Replika.,Manjinske liste,True,False,Predsedavajući,False,True
+3,2202,Usame Zukorlić,Aleksandar Čupić,23:54,1434.655172413793,Nezavisni.,Manjinske liste,False,True,Predsedavajući,False,False
+3,2213,Zoran Đajić,Usame Zukorlić,23:56,1436.551724137931,Da li mogu ja?,Studentska lista,False,True,Manjinske liste,False,False

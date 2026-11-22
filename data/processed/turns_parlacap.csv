@@ -1,0 +1,547 @@
+day,turn,speaker,bloc,para,n_words,cap_label,cap_conf,cap_label_final,n_tokens_truncated
+1,1.0,Stojan Radenović,Predsedavajući,11,792,Other,0.9694558,Other,True
+1,2.0,Stojan Radenović,Predsedavajući,50,83,Government Operations,0.50638044,Mix,False
+1,3.0,Vjerica Radeta,AV – Srbija pobeđuje,56,114,Government Operations,0.9187442,Government Operations,False
+1,4.0,Stojan Radenović,Predsedavajući,59,317,Other,0.49505278,Mix,True
+1,5.0,Stojan Radenović,Predsedavajući,80,214,Government Operations,0.6522903,Government Operations,False
+1,6.0,Jovo Bakić,Studentska lista,91,32,Other,0.9932342,Other,False
+1,7.0,Stojan Radenović,Predsedavajući,92,96,Other,0.99777573,Other,False
+1,8.0,Balint Pastor,Manjinske liste,94,179,Government Operations,0.66593564,Government Operations,False
+1,9.0,Stojan Radenović,Predsedavajući,99,29,Other,0.9976653,Other,False
+1,10.0,Aleksandar Vučić,AV – Srbija pobeđuje,103,13003,Other,0.93194586,Other,True
+1,11.0,Stojan Radenović,Predsedavajući,321,150,Other,0.99763334,Other,False
+1,12.0,Jovo Bakić,Studentska lista,327,10,Other,0.99715877,Other,False
+1,13.0,Stojan Radenović,Predsedavajući,330,5,Other,0.99690324,Other,False
+1,14.0,Jovo Bakić,Studentska lista,331,87,Other,0.99698097,Other,False
+1,15.0,Stojan Radenović,Predsedavajući,333,6,Other,0.99698645,Other,False
+1,16.0,Aleksandar Vučić,AV – Srbija pobeđuje,335,1160,Other,0.9506877,Other,True
+1,17.0,Stojan Radenović,Predsedavajući,354,1016,Macroeconomics,0.907833,Macroeconomics,True
+1,18.0,Željko Hubač,Studentska lista,376,206,Other,0.9600186,Other,False
+1,19.0,Stojan Radenović,Predsedavajući,382,313,Civil Rights,0.7677839,Civil Rights,False
+1,20.0,Željko Hubač,Studentska lista,385,32,Other,0.9976864,Other,False
+1,21.0,Stojan Radenović,Predsedavajući,386,13,Other,0.9972939,Other,False
+1,22.0,Željko Hubač,Studentska lista,387,16,Other,0.9970854,Other,False
+1,23.0,Stojan Radenović,Predsedavajući,388,8,Other,0.99744236,Other,False
+1,24.0,Željko Hubač,Studentska lista,389,79,Other,0.997491,Other,False
+1,25.0,Stojan Radenović,Predsedavajući,391,7,Other,0.99697626,Other,False
+1,26.0,Željko Hubač,Studentska lista,392,70,Other,0.9977914,Other,False
+1,27.0,Stojan Radenović,Predsedavajući,393,228,International Affairs,0.68244636,International Affairs,False
+1,28.0,Željko Hubač,Studentska lista,399,164,Other,0.9971616,Other,False
+1,29.0,Stojan Radenović,Predsedavajući,404,5,Other,0.9970293,Other,False
+1,30.0,Željko Hubač,Studentska lista,405,18,Other,0.99738425,Other,False
+1,31.0,Stojan Radenović,Predsedavajući,406,11,Other,0.9975096,Other,False
+1,32.0,Milenko Jovanov,AV – Srbija pobeđuje,408,356,Other,0.97564507,Other,True
+1,33.0,Stojan Radenović,Predsedavajući,416,15,Other,0.9973296,Other,False
+1,34.0,Milenko Jovanov,AV – Srbija pobeđuje,417,2,Other,0.99665487,Other,False
+1,35.0,Stojan Radenović,Predsedavajući,418,13,Other,0.99734807,Other,False
+1,36.0,Petar Mitov,Studentska lista,421,218,Other,0.9925436,Other,False
+1,37.0,Stojan Radenović,Predsedavajući,426,8,Other,0.9969523,Other,False
+1,38.0,Aleksandar Vučić,AV – Srbija pobeđuje,429,904,Other,0.7020919,Other,True
+1,39.0,Stojan Radenović,Predsedavajući,443,26,Other,0.99105096,Other,False
+1,40.0,Jugoslav Gašić,Studentska lista,447,1878,Government Operations,0.82066244,Government Operations,True
+1,41.0,Stojan Radenović,Predsedavajući,480,14,Other,0.9968659,Other,False
+1,42.0,Ana Brnabić,AV – Srbija pobeđuje,484,388,Other,0.9747122,Other,True
+1,43.0,Stojan Radenović,Predsedavajući,487,23,Other,0.99722856,Other,False
+1,44.0,Aleksandar Vučić,AV – Srbija pobeđuje,496,2409,Other,0.98969436,Other,True
+1,45.0,Stojan Radenović,Predsedavajući,529,87,Other,0.99722666,Other,False
+1,46.0,Milenko Jovanov,AV – Srbija pobeđuje,539,2175,Government Operations,0.8769162,Government Operations,True
+1,47.0,Stojan Radenović,Predsedavajući,569,28,Other,0.9975036,Other,False
+1,48.0,Aleksandar Vučić,AV – Srbija pobeđuje,573,3852,Civil Rights,0.8571187,Civil Rights,True
+1,49.0,Stojan Radenović,Predsedavajući,617,17,Other,0.9950578,Other,False
+2,1.0,Stojan Radenović,Predsedavajući,12,169,Other,0.87277883,Other,False
+2,2.0,Ilija Srdanović,Studentska lista,23,133,Other,0.94072926,Other,False
+2,3.0,Stojan Radenović,Predsedavajući,26,306,Other,0.9894415,Other,False
+2,4.0,Milenko Jovanov,AV – Srbija pobeđuje,34,260,Other,0.68232244,Other,False
+2,5.0,Stojan Radenović,Predsedavajući,40,386,Other,0.9855834,Other,True
+2,6.0,Aleksandar Vučić,AV – Srbija pobeđuje,51,4527,Other,0.9942753,Other,True
+2,7.0,Stojan Radenović,Predsedavajući,110,566,Government Operations,0.36483938,Mix,True
+2,8.0,Petar Mitov,Studentska lista,117,150,Other,0.99637955,Other,False
+2,9.0,Stojan Radenović,Predsedavajući,121,55,Other,0.9937323,Other,False
+2,10.0,Petar Mitov,Studentska lista,123,17,Other,0.9971023,Other,False
+2,11.0,Stojan Radenović,Predsedavajući,125,8,Other,0.9970613,Other,False
+2,12.0,Vera Radović,Studentska lista,126,20,Other,0.9969208,Other,False
+2,13.0,Stojan Radenović,Predsedavajući,128,2,Other,0.99488926,Other,False
+2,14.0,Vera Radović,Studentska lista,129,112,Other,0.9960155,Other,False
+2,15.0,Stojan Radenović,Predsedavajući,132,58,Education,0.63828284,Education,False
+2,16.0,Aleksandar Vučić,AV – Srbija pobeđuje,135,339,Other,0.99485445,Other,True
+2,17.0,Stojan Radenović,Predsedavajući,141,40,Other,0.9976253,Other,False
+2,18.0,Sanja Fric,Studentska lista,148,105,Other,0.9909128,Other,False
+2,19.0,Stojan Radenović,Predsedavajući,150,6,Other,0.9965072,Other,False
+2,20.0,Aleksandar Vučić,AV – Srbija pobeđuje,153,118,Other,0.99678695,Other,False
+2,21.0,Stojan Radenović,Predsedavajući,155,11,Other,0.99703777,Other,False
+2,22.0,Balint Pastor,Manjinske liste,157,880,Government Operations,0.97030795,Government Operations,True
+2,23.0,Stojan Radenović,Predsedavajući,170,11,Other,0.9968837,Other,False
+2,24.0,Miloš Vučević,AV – Srbija pobeđuje,173,1516,Law and Crime,0.93090785,Law and Crime,True
+2,25.0,Stojan Radenović,Predsedavajući,194,91,Other,0.9730262,Other,False
+2,26.0,Aleksandar Vučić,AV – Srbija pobeđuje,198,24,Other,0.9974451,Other,False
+2,27.0,Stojan Radenović,Predsedavajući,199,6,Other,0.9970964,Other,False
+2,28.0,Miroslav Andrić,Studentska lista,200,334,Government Operations,0.9819369,Government Operations,True
+2,29.0,Stojan Radenović,Predsedavajući,209,9,Other,0.9970879,Other,False
+2,30.0,Aleksandar Vučić,AV – Srbija pobeđuje,210,1695,Technology,0.91773295,Technology,True
+2,31.0,Stojan Radenović,Predsedavajući,232,13,Other,0.9973327,Other,False
+2,32.0,Ana Brnabić,AV – Srbija pobeđuje,236,829,Education,0.7202346,Education,True
+2,33.0,Stojan Radenović,Predsedavajući,252,22,Other,0.9976131,Other,False
+2,34.0,Aleksandar Vučić,AV – Srbija pobeđuje,257,404,Technology,0.48846564,Mix,True
+2,35.0,Stojan Radenović,Predsedavajući,266,8,Other,0.9970757,Other,False
+2,36.0,Marina Raguš,AV – Srbija pobeđuje,269,1820,Other,0.977017,Other,True
+2,37.0,Stojan Radenović,Predsedavajući,290,89,Other,0.9896722,Other,False
+2,38.0,Sanja Belić,Studentska lista,294,642,Other,0.7664423,Other,True
+2,39.0,Aleksandar Vučić,AV – Srbija pobeđuje,306,1914,Civil Rights,0.9907452,Civil Rights,True
+2,40.0,Stojan Radenović,Predsedavajući,337,9,Other,0.99662673,Other,False
+2,41.0,Ana Brnabić,AV – Srbija pobeđuje,339,180,Other,0.8745599,Other,False
+2,42.0,Stojan Radenović,Predsedavajući,343,12,Other,0.997519,Other,False
+2,43.0,Ana Brnabić,AV – Srbija pobeđuje,344,16,Other,0.99653614,Other,False
+2,44.0,Stojan Radenović,Predsedavajući,345,81,Other,0.98914975,Other,False
+2,45.0,Aleksandar Vučić,AV – Srbija pobeđuje,349,132,Labor,0.9698733,Labor,False
+2,46.0,Stojan Radenović,Predsedavajući,351,7,Other,0.9969522,Other,False
+2,47.0,Usame Zukorlić,Manjinske liste,354,555,Civil Rights,0.9335137,Civil Rights,True
+2,48.0,Stojan Radenović,Predsedavajući,362,13,Other,0.99731463,Other,False
+2,49.0,Biljana Pantić Pilja,AV – Srbija pobeđuje,367,1108,Civil Rights,0.8925301,Civil Rights,True
+2,50.0,Stojan Radenović,Predsedavajući,386,13,Other,0.9968586,Other,False
+2,51.0,Željko Hubač,Studentska lista,389,813,Other,0.9945386,Other,True
+2,52.0,Stojan Radenović,Predsedavajući,413,9,Other,0.99744225,Other,False
+2,53.0,Aleksandar Vučić,AV – Srbija pobeđuje,415,1490,Housing,0.81876856,Housing,True
+2,54.0,Stojan Radenović,Predsedavajući,436,21,Other,0.9975383,Other,False
+2,55.0,Vladimir Đukanović,AV – Srbija pobeđuje,439,179,Government Operations,0.79371357,Government Operations,False
+2,56.0,Stojan Radenović,Predsedavajući,444,45,Other,0.9977131,Other,False
+2,57.0,Željko Hubač,Studentska lista,450,41,Other,0.9969867,Other,False
+2,58.0,Stojan Radenović,Predsedavajući,451,8,Other,0.99662685,Other,False
+2,59.0,Aleksandar Vučić,AV – Srbija pobeđuje,452,1530,Civil Rights,0.99373215,Civil Rights,True
+2,60.0,Stojan Radenović,Predsedavajući,478,16,Other,0.9971596,Other,False
+2,61.0,Šaip Kamberi,Manjinske liste,481,862,Civil Rights,0.9653899,Civil Rights,True
+2,62.0,Stojan Radenović,Predsedavajući,500,13,Other,0.99718887,Other,False
+2,63.0,Aleksandar Vučić,AV – Srbija pobeđuje,503,549,Civil Rights,0.90669286,Civil Rights,True
+2,64.0,Stojan Radenović,Predsedavajući,512,22,Other,0.9968346,Other,False
+2,65.0,Stojan Radenović,Predsedavajući,516,13,Other,0.9973531,Other,False
+2,66.0,Biljana Pantić Pilja,AV – Srbija pobeđuje,519,171,Other,0.9918956,Other,False
+2,67.0,Stojan Radenović,Predsedavajući,524,9,Other,0.9971801,Other,False
+2,68.0,Petar Mitov,Studentska lista,526,89,Other,0.99718285,Other,False
+2,69.0,Stojan Radenović,Predsedavajući,529,10,Other,0.99724615,Other,False
+2,70.0,Aleksandar Šešelj,AV – Srbija pobeđuje,533,949,Government Operations,0.95927185,Government Operations,True
+2,71.0,Stojan Radenović,Predsedavajući,547,260,Other,0.9380952,Other,False
+2,72.0,Milica Vasiljević Blagojević,Studentska lista,554,595,Education,0.97648245,Education,True
+2,73.0,Stojan Radenović,Predsedavajući,564,9,Other,0.99703133,Other,False
+2,74.0,Aleksandar Vučić,AV – Srbija pobeđuje,566,1704,Other,0.9957891,Other,True
+2,75.0,Stojan Radenović,Predsedavajući,586,22,Other,0.9976071,Other,False
+2,76.0,Dejan Šoškić,Studentska lista,590,219,Other,0.9347655,Other,False
+2,77.0,Stojan Radenović,Predsedavajući,603,170,Other,0.99754083,Other,False
+2,78.0,Aleksandar Vučić,AV – Srbija pobeđuje,613,1206,Other,0.9613967,Other,True
+2,79.0,Stojan Radenović,Predsedavajući,628,14,Other,0.9973144,Other,False
+2,80.0,Jugoslav Gašić,Studentska lista,630,111,Other,0.9959462,Other,False
+2,81.0,Stojan Radenović,Predsedavajući,632,8,Other,0.9971564,Other,False
+2,82.0,Aleksandar Vučić,AV – Srbija pobeđuje,634,812,Other,0.84532136,Other,True
+2,83.0,Stojan Radenović,Predsedavajući,641,40,Other,0.99757653,Other,False
+2,84.0,Aleksandar Mirković,AV – Srbija pobeđuje,650,1682,Other,0.4065027,Mix,True
+2,85.0,Stojan Radenović,Predsedavajući,674,19,Other,0.99702185,Other,False
+2,86.0,Sanja Fric,Studentska lista,677,359,Civil Rights,0.59323347,Mix,True
+2,87.0,Stojan Radenović,Predsedavajući,686,240,Civil Rights,0.4539353,Mix,False
+2,88.0,Aleksandar Vučić,AV – Srbija pobeđuje,692,2061,Other,0.99553007,Other,True
+2,89.0,Stojan Radenović,Predsedavajući,741,201,Other,0.9933694,Other,False
+2,90.0,Petar Mitov,Studentska lista,747,129,Other,0.9361599,Other,False
+2,91.0,Stojan Radenović,Predsedavajući,750,43,Other,0.98842245,Other,False
+2,92.0,Nikola Vukelić,AV – Srbija pobeđuje,752,968,Civil Rights,0.83020854,Civil Rights,True
+2,93.0,Stojan Radenović,Predsedavajući,768,16,Other,0.7744864,Other,False
+2,94.0,Slobodan Bubnjević,Studentska lista,771,732,Other,0.6395236,Other,True
+2,95.0,Stojan Radenović,Predsedavajući,781,476,Education,0.51762784,Mix,True
+2,96.0,Aleksandar Vučić,AV – Srbija pobeđuje,795,1585,Other,0.97180736,Other,True
+2,97.0,Stojan Radenović,Predsedavajući,825,17,Other,0.99761,Other,False
+2,98.0,Ana Brnabić,AV – Srbija pobeđuje,828,243,Other,0.8409187,Other,False
+2,99.0,Stojan Radenović,Predsedavajući,831,13,Other,0.996995,Other,False
+2,100.0,Nebojša Bakarec,AV – Srbija pobeđuje,834,2006,Government Operations,0.78950787,Government Operations,True
+2,101.0,Stojan Radenović,Predsedavajući,861,80,Other,0.9967918,Other,False
+2,102.0,Jugoslav Gašić,Studentska lista,870,133,Other,0.99773574,Other,False
+2,103.0,Stojan Radenović,Predsedavajući,874,17,Other,0.9973551,Other,False
+2,104.0,Aleksandar Vučić,AV – Srbija pobeđuje,877,4105,Other,0.9772968,Other,True
+2,105.0,Stojan Radenović,Predsedavajući,959,46,Other,0.99775606,Other,False
+3,1.0,Stojan Radenović,Predsedavajući,12,271,Other,0.9328663,Other,False
+3,2.0,Uglješa Mrdić,AV – Srbija pobeđuje,31,876,Transportation,0.894464,Transportation,True
+3,3.0,Stojan Radenović,Predsedavajući,42,10,Other,0.9965612,Other,False
+3,4.0,Marijan Rističević,AV – Srbija pobeđuje,44,996,Civil Rights,0.8350584,Civil Rights,True
+3,5.0,Stojan Radenović,Predsedavajući,64,7,Other,0.9965423,Other,False
+3,6.0,Aleksandar Vučić,AV – Srbija pobeđuje,66,2489,Law and Crime,0.8779889,Law and Crime,True
+3,7.0,Stojan Radenović,Predsedavajući,106,31,Other,0.99717015,Other,False
+3,8.0,Milan Radin,AV – Srbija pobeđuje,109,722,Other,0.98262423,Other,True
+3,9.0,Stojan Radenović,Predsedavajući,122,10,Other,0.9970681,Other,False
+3,10.0,Miroslav Petrašinović,AV – Srbija pobeđuje,125,858,Civil Rights,0.8685661,Civil Rights,True
+3,11.0,Stojan Radenović,Predsedavajući,139,78,Other,0.98748463,Other,False
+3,12.0,Stefan Krkobabić,AV – Srbija pobeđuje,144,440,Social Welfare,0.89434755,Social Welfare,True
+3,13.0,Stojan Radenović,Predsedavajući,154,14,Other,0.9972988,Other,False
+3,14.0,Nataša Jovanović,AV – Srbija pobeđuje,157,678,Government Operations,0.96952283,Government Operations,True
+3,15.0,Stojan Radenović,Predsedavajući,165,182,Other,0.99709284,Other,False
+3,16.0,Ana Brnabić,AV – Srbija pobeđuje,171,350,Government Operations,0.88811344,Government Operations,True
+3,17.0,Stojan Radenović,Predsedavajući,176,156,Civil Rights,0.93905663,Civil Rights,False
+3,18.0,Milenko Jovanov,AV – Srbija pobeđuje,180,458,Civil Rights,0.9665964,Civil Rights,True
+3,19.0,Stojan Radenović,Predsedavajući,188,135,Health,0.97141314,Health,False
+3,20.0,Jovo Bakić,Studentska lista,193,118,Other,0.86885244,Other,False
+3,21.0,Stojan Radenović,Predsedavajući,204,7,Other,0.9960483,Other,False
+3,22.0,Jovo Bakić,Studentska lista,205,1283,Law and Crime,0.9886219,Law and Crime,True
+3,23.0,Stojan Radenović,Predsedavajući,248,48,Other,0.9972697,Other,False
+3,24.0,Aleksandar Vučić,AV – Srbija pobeđuje,252,7450,Other,0.9679222,Other,True
+3,25.0,Stojan Radenović,Predsedavajući,373,113,Other,0.9915058,Other,False
+3,26.0,Nada Macura,Predsedavajući,380,382,Other,0.5433132,Mix,True
+3,28.0,Nada Macura,Predsedavajući,657,108,Other,0.9651056,Other,False
+3,29.0,Aleksandar Čupić,Predsedavajući,663,613,Other,0.5232312,Mix,True
+3,30.0,Aleksandar Čupić,Predsedavajući,680,142,Government Operations,0.5101827,Mix,False
+3,31.0,Milenko Jovanov,AV – Srbija pobeđuje,693,99,Other,0.97667956,Other,False
+3,32.0,Aleksandar Čupić,Predsedavajući,698,36,Other,0.9972211,Other,False
+3,33.0,Aleksandar Čupić,Predsedavajući,705,18,Other,0.9977189,Other,False
+3,34.0,Milenko Jovanov,AV – Srbija pobeđuje,707,158,Other,0.8673481,Other,False
+3,35.0,Aleksandar Čupić,Predsedavajući,712,334,Other,0.7777334,Other,True
+3,36.0,Aleksandra Štimac,Studentska lista,739,1013,Health,0.93709916,Health,True
+3,37.0,Aleksandar Čupić,Predsedavajući,752,9,Other,0.99706024,Other,False
+3,38.0,Feđa Dimović,Studentska lista,754,121,Other,0.99631786,Other,False
+3,39.0,Aleksandar Čupić,Predsedavajući,758,23,Other,0.99702233,Other,False
+3,40.0,Feđa Dimović,Studentska lista,759,4,Other,0.99721414,Other,False
+3,41.0,Aleksandar Čupić,Predsedavajući,760,32,Other,0.9975714,Other,False
+3,42.0,Feđa Dimović,Studentska lista,762,1,Other,0.98436487,Other,False
+3,43.0,Aleksandar Čupić,Predsedavajući,763,28,Other,0.9968148,Other,False
+3,44.0,Milenko Jovanov,AV – Srbija pobeđuje,767,22,Other,0.9975068,Other,False
+3,45.0,Aleksandar Čupić,Predsedavajući,768,2,Other,0.9959055,Other,False
+3,46.0,Milenko Jovanov,AV – Srbija pobeđuje,769,161,Government Operations,0.9560908,Government Operations,False
+3,47.0,Aleksandar Čupić,Predsedavajući,772,32,Other,0.99736375,Other,False
+3,48.0,Milenko Jovanov,AV – Srbija pobeđuje,773,516,Government Operations,0.8854099,Government Operations,True
+3,49.0,Aleksandar Čupić,Predsedavajući,780,11,Other,0.9971288,Other,False
+3,50.0,Milenko Jovanov,AV – Srbija pobeđuje,782,6,Other,0.9961314,Other,False
+3,51.0,Aleksandar Čupić,Predsedavajući,783,7,Other,0.9973303,Other,False
+3,52.0,Milenko Jovanov,AV – Srbija pobeđuje,784,5,Other,0.9971301,Other,False
+3,53.0,Aleksandar Čupić,Predsedavajući,785,8,Other,0.9965216,Other,False
+3,54.0,Milenko Jovanov,AV – Srbija pobeđuje,786,969,Other,0.33330575,Mix,True
+3,55.0,Aleksandar Čupić,Predsedavajući,798,80,Other,0.99770206,Other,False
+3,56.0,Adem Mavrić,Studentska lista,806,22,Other,0.9837018,Other,False
+3,57.0,Aleksandar Čupić,Predsedavajući,808,8,Other,0.99734396,Other,False
+3,58.0,Adem Mavrić,Studentska lista,809,9,Other,0.9966049,Other,False
+3,59.0,Aleksandar Čupić,Predsedavajući,810,16,Other,0.9967809,Other,False
+3,60.0,Adem Mavrić,Studentska lista,811,4,Other,0.9961676,Other,False
+3,61.0,Aleksandar Čupić,Predsedavajući,812,10,Other,0.997232,Other,False
+3,62.0,Petar Mitov,Studentska lista,814,22,Other,0.99757844,Other,False
+3,63.0,Aleksandar Čupić,Predsedavajući,815,11,Other,0.99706763,Other,False
+3,64.0,Petar Mitov,Studentska lista,816,122,Other,0.72068477,Other,False
+3,65.0,Aleksandar Čupić,Predsedavajući,818,80,Other,0.9978002,Other,False
+3,66.0,Milenko Jovanov,AV – Srbija pobeđuje,829,88,Other,0.99747676,Other,False
+3,67.0,Aleksandar Čupić,Predsedavajući,832,2,Other,0.99537694,Other,False
+3,68.0,Milenko Jovanov,AV – Srbija pobeđuje,833,3,Other,0.99570185,Other,False
+3,69.0,Aleksandar Čupić,Predsedavajući,834,10,Other,0.9965132,Other,False
+3,70.0,Milenko Jovanov,AV – Srbija pobeđuje,835,71,Other,0.9959602,Other,False
+3,71.0,Aleksandar Čupić,Predsedavajući,837,7,Other,0.9965314,Other,False
+3,72.0,Milenko Jovanov,AV – Srbija pobeđuje,838,52,Other,0.81823164,Other,False
+3,73.0,Aleksandar Čupić,Predsedavajući,839,5,Other,0.9958215,Other,False
+3,74.0,Milenko Jovanov,AV – Srbija pobeđuje,840,10,Other,0.9972888,Other,False
+3,75.0,Aleksandar Čupić,Predsedavajući,841,2,Other,0.9933942,Other,False
+3,76.0,Milenko Jovanov,AV – Srbija pobeđuje,842,10,Other,0.9964143,Other,False
+3,77.0,Aleksandar Čupić,Predsedavajući,843,17,Other,0.9974915,Other,False
+3,78.0,Adem Mavrić,Studentska lista,846,9,Other,0.9963064,Other,False
+3,79.0,Aleksandar Čupić,Predsedavajući,847,9,Other,0.99692684,Other,False
+3,80.0,Petar Mitov,Studentska lista,848,73,Other,0.99758494,Other,False
+3,81.0,Aleksandar Čupić,Predsedavajući,851,46,Other,0.9974782,Other,False
+3,82.0,Jovo Bakić,Studentska lista,856,7,Other,0.99702305,Other,False
+3,83.0,Aleksandar Čupić,Predsedavajući,857,33,Other,0.9973127,Other,False
+3,84.0,Aleksandar Čupić,Predsedavajući,863,17,Other,0.99722433,Other,False
+3,85.0,Aleksandra Štimac,Studentska lista,865,225,Other,0.755922,Other,False
+3,86.0,Aleksandar Čupić,Predsedavajući,871,33,Other,0.9975368,Other,False
+3,87.0,Milenko Jovanov,AV – Srbija pobeđuje,874,253,Other,0.9942591,Other,False
+3,88.0,Aleksandar Čupić,Predsedavajući,877,7,Other,0.9974401,Other,False
+3,89.0,Aleksandra Štimac,Studentska lista,879,109,Other,0.99690324,Other,False
+3,90.0,Aleksandar Čupić,Predsedavajući,883,11,Other,0.9972435,Other,False
+3,91.0,Aleksandra Štimac,Studentska lista,884,45,Other,0.9976901,Other,False
+3,92.0,Aleksandar Čupić,Predsedavajući,888,12,Other,0.9969837,Other,False
+3,93.0,Milenko Jovanov,AV – Srbija pobeđuje,890,5,Other,0.9960377,Other,False
+3,94.0,Aleksandar Čupić,Predsedavajući,891,7,Other,0.9967919,Other,False
+3,95.0,Milenko Jovanov,AV – Srbija pobeđuje,892,2,Other,0.99618906,Other,False
+3,96.0,Aleksandar Čupić,Predsedavajući,893,3,Other,0.9959882,Other,False
+3,97.0,Milenko Jovanov,AV – Srbija pobeđuje,895,250,Other,0.6955405,Other,False
+3,98.0,Aleksandar Čupić,Predsedavajući,901,8,Other,0.99722147,Other,False
+3,99.0,Ana Brnabić,AV – Srbija pobeđuje,902,147,Other,0.9951479,Other,False
+3,100.0,Aleksandar Čupić,Predsedavajući,905,37,Other,0.99768496,Other,False
+3,101.0,Balint Pastor,Manjinske liste,908,545,Government Operations,0.9837082,Government Operations,True
+3,102.0,Aleksandar Čupić,Predsedavajući,918,8,Other,0.995765,Other,False
+3,103.0,Balint Pastor,Manjinske liste,919,76,Other,0.73580635,Other,False
+3,104.0,Aleksandar Čupić,Predsedavajući,921,6,Other,0.9970187,Other,False
+3,105.0,Usame Zukorlić,Manjinske liste,923,206,Government Operations,0.94286907,Government Operations,False
+3,106.0,Aleksandar Čupić,Predsedavajući,929,12,Other,0.99684095,Other,False
+3,107.0,Samir Tandir,AV – Srbija pobeđuje,932,40,Other,0.9973417,Other,False
+3,108.0,Aleksandar Čupić,Predsedavajući,934,3,Other,0.9959044,Other,False
+3,109.0,Samir Tandir,AV – Srbija pobeđuje,935,113,Defense,0.98139614,Defense,False
+3,110.0,Aleksandar Čupić,Predsedavajući,938,10,Other,0.9966378,Other,False
+3,111.0,Samir Tandir,AV – Srbija pobeđuje,939,10,Other,0.99718434,Other,False
+3,112.0,Aleksandar Čupić,Predsedavajući,940,7,Other,0.99712425,Other,False
+3,113.0,Samir Tandir,AV – Srbija pobeđuje,941,64,Government Operations,0.89270985,Government Operations,False
+3,114.0,Aleksandar Čupić,Predsedavajući,943,7,Other,0.99700963,Other,False
+3,115.0,Samir Tandir,AV – Srbija pobeđuje,944,147,Law and Crime,0.9745072,Law and Crime,False
+3,116.0,Aleksandar Čupić,Predsedavajući,948,14,Other,0.99703217,Other,False
+3,117.0,Samir Tandir,AV – Srbija pobeđuje,949,473,Civil Rights,0.9932152,Civil Rights,True
+3,118.0,Aleksandar Čupić,Predsedavajući,957,11,Other,0.9972709,Other,False
+3,119.0,Milenko Jovanov,AV – Srbija pobeđuje,961,290,Other,0.99439585,Other,False
+3,120.0,Aleksandar Čupić,Predsedavajući,972,28,Other,0.99750143,Other,False
+3,121.0,Jovo Bakić,Studentska lista,978,7,Other,0.99709165,Other,False
+3,122.0,Aleksandar Čupić,Predsedavajući,980,14,Other,0.99726164,Other,False
+3,123.0,Dražen Drašković,Studentska lista,983,199,Other,0.9842457,Other,False
+3,124.0,Aleksandar Čupić,Predsedavajući,987,57,Other,0.9973959,Other,False
+3,125.0,Dražen Drašković,Studentska lista,989,35,Other,0.9972209,Other,False
+3,126.0,Aleksandar Čupić,Predsedavajući,991,9,Other,0.99689674,Other,False
+3,127.0,Vera Radović,Studentska lista,992,62,Other,0.97851676,Other,False
+3,128.0,Aleksandar Čupić,Predsedavajući,994,27,Other,0.99733526,Other,False
+3,129.0,Aleksandar Nešković,Studentska lista,997,5,Other,0.9967662,Other,False
+3,130.0,Aleksandar Čupić,Predsedavajući,998,13,Other,0.9971444,Other,False
+3,131.0,Miloš Stojković,AV – Srbija pobeđuje,1002,245,Other,0.8240589,Other,False
+3,132.0,Aleksandar Čupić,Predsedavajući,1008,5,Other,0.99586177,Other,False
+3,133.0,Miloš Stojković,AV – Srbija pobeđuje,1009,25,Other,0.92433244,Other,False
+3,134.0,Aleksandar Čupić,Predsedavajući,1010,10,Other,0.99718,Other,False
+3,135.0,Miloš Stojković,AV – Srbija pobeđuje,1011,11,Other,0.9962135,Other,False
+3,136.0,Aleksandar Čupić,Predsedavajući,1012,20,Other,0.99723417,Other,False
+3,137.0,Miloš Stojković,AV – Srbija pobeđuje,1014,68,Civil Rights,0.83055955,Civil Rights,False
+3,138.0,Aleksandar Čupić,Predsedavajući,1015,12,Other,0.9966157,Other,False
+3,139.0,Miloš Stojković,AV – Srbija pobeđuje,1016,4,Other,0.9969194,Other,False
+3,140.0,Aleksandar Čupić,Predsedavajući,1017,16,Other,0.9969799,Other,False
+3,141.0,Miloš Stojković,AV – Srbija pobeđuje,1018,7,Other,0.99543035,Other,False
+3,142.0,Aleksandar Čupić,Predsedavajući,1019,20,Other,0.995843,Other,False
+3,143.0,Miloš Stojković,AV – Srbija pobeđuje,1020,10,Other,0.9965989,Other,False
+3,144.0,Aleksandar Čupić,Predsedavajući,1021,7,Other,0.9969133,Other,False
+3,145.0,Miloš Stojković,AV – Srbija pobeđuje,1022,170,Public Lands,0.91684246,Public Lands,False
+3,146.0,Aleksandar Čupić,Predsedavajući,1025,11,Other,0.99706954,Other,False
+3,147.0,Miloš Stojković,AV – Srbija pobeđuje,1027,4,Other,0.9966157,Other,False
+3,148.0,Aleksandar Čupić,Predsedavajući,1028,22,Other,0.99701643,Other,False
+3,149.0,Miloš Stojković,AV – Srbija pobeđuje,1029,300,Civil Rights,0.7597882,Civil Rights,False
+3,150.0,Aleksandar Čupić,Predsedavajući,1034,11,Other,0.99699366,Other,False
+3,151.0,Aleksandar Vučić,AV – Srbija pobeđuje,1035,496,Other,0.8923489,Other,True
+3,152.0,Aleksandar Čupić,Predsedavajući,1045,16,Other,0.997097,Other,False
+3,153.0,Aleksandar Vučić,AV – Srbija pobeđuje,1046,20,Other,0.9964753,Other,False
+3,154.0,Aleksandar Čupić,Predsedavajući,1048,5,Other,0.99660444,Other,False
+3,155.0,Aleksandar Vučić,AV – Srbija pobeđuje,1049,4,Other,0.99564785,Other,False
+3,156.0,Aleksandar Čupić,Predsedavajući,1050,1,Other,0.98436487,Other,False
+3,157.0,Aleksandar Vučić,AV – Srbija pobeđuje,1051,21,Other,0.9969984,Other,False
+3,158.0,Aleksandar Čupić,Predsedavajući,1052,17,Other,0.9966967,Other,False
+3,159.0,Aleksandar Vučić,AV – Srbija pobeđuje,1053,20,Other,0.997232,Other,False
+3,160.0,Aleksandar Čupić,Predsedavajući,1054,2,Other,0.99629325,Other,False
+3,161.0,Aleksandar Vučić,AV – Srbija pobeđuje,1055,904,Government Operations,0.9779324,Government Operations,True
+3,162.0,Aleksandar Čupić,Predsedavajući,1067,12,Other,0.99722266,Other,False
+3,163.0,Aleksandar Vučić,AV – Srbija pobeđuje,1069,47,Other,0.99664885,Other,False
+3,164.0,Aleksandar Čupić,Predsedavajući,1070,8,Other,0.9970702,Other,False
+3,165.0,Aleksandar Vučić,AV – Srbija pobeđuje,1071,8,Other,0.99558324,Other,False
+3,166.0,Aleksandar Čupić,Predsedavajući,1072,5,Other,0.997026,Other,False
+3,167.0,Aleksandar Vučić,AV – Srbija pobeđuje,1073,16,Other,0.99542636,Other,False
+3,168.0,Aleksandar Čupić,Predsedavajući,1074,19,Other,0.99733585,Other,False
+3,169.0,Aleksandar Vučić,AV – Srbija pobeđuje,1076,286,Government Operations,0.89461386,Government Operations,False
+3,170.0,Aleksandar Čupić,Predsedavajući,1079,10,Other,0.99697626,Other,False
+3,171.0,Aleksandar Vučić,AV – Srbija pobeđuje,1080,78,Other,0.99449784,Other,False
+3,172.0,Aleksandar Čupić,Predsedavajući,1081,15,Other,0.91242516,Other,False
+3,173.0,Aleksandar Vučić,AV – Srbija pobeđuje,1082,7,Other,0.99650913,Other,False
+3,174.0,Aleksandar Čupić,Predsedavajući,1083,15,Other,0.99544406,Other,False
+3,175.0,Aleksandar Vučić,AV – Srbija pobeđuje,1084,20,Other,0.9967187,Other,False
+3,176.0,Aleksandar Vučić,AV – Srbija pobeđuje,1087,5,Other,0.9967596,Other,False
+3,177.0,Aleksandar Čupić,Predsedavajući,1088,4,Other,0.99618655,Other,False
+3,178.0,Aleksandar Vučić,AV – Srbija pobeđuje,1089,38,Other,0.9970561,Other,False
+3,179.0,Aleksandar Čupić,Predsedavajući,1090,16,Other,0.99389017,Other,False
+3,180.0,Aleksandar Vučić,AV – Srbija pobeđuje,1091,38,Other,0.99708015,Other,False
+3,181.0,Aleksandar Čupić,Predsedavajući,1093,9,Other,0.9962775,Other,False
+3,182.0,Aleksandar Vučić,AV – Srbija pobeđuje,1094,24,Other,0.99685127,Other,False
+3,183.0,Aleksandar Čupić,Predsedavajući,1095,12,Other,0.99718153,Other,False
+3,184.0,Aleksandar Vučić,AV – Srbija pobeđuje,1096,127,Law and Crime,0.82050526,Law and Crime,False
+3,185.0,Aleksandar Čupić,Predsedavajući,1098,5,Other,0.9973195,Other,False
+3,186.0,Aleksandar Vučić,AV – Srbija pobeđuje,1099,4,Other,0.9967733,Other,False
+3,187.0,Aleksandar Čupić,Predsedavajući,1100,19,Other,0.9975024,Other,False
+3,188.0,Aleksandar Vučić,AV – Srbija pobeđuje,1102,87,Other,0.9818272,Other,False
+3,189.0,Aleksandar Čupić,Predsedavajući,1104,5,Other,0.997026,Other,False
+3,190.0,Aleksandar Vučić,AV – Srbija pobeđuje,1105,1147,Government Operations,0.55897486,Mix,True
+3,191.0,Aleksandar Čupić,Predsedavajući,1124,14,Other,0.9971438,Other,False
+3,192.0,Aleksandar Vučić,AV – Srbija pobeđuje,1125,81,Other,0.950289,Other,False
+3,193.0,Aleksandar Čupić,Predsedavajući,1128,12,Other,0.99737346,Other,False
+3,194.0,Aleksandar Vučić,AV – Srbija pobeđuje,1129,8,Other,0.9968394,Other,False
+3,195.0,Aleksandar Čupić,Predsedavajući,1130,9,Other,0.9974687,Other,False
+3,196.0,Aleksandar Vučić,AV – Srbija pobeđuje,1131,21,Other,0.99634933,Other,False
+3,197.0,Aleksandar Čupić,Predsedavajući,1132,61,Other,0.99747723,Other,False
+3,198.0,Aleksandar Vučić,AV – Srbija pobeđuje,1148,51,Other,0.9536678,Other,False
+3,199.0,Aleksandar Čupić,Predsedavajući,1151,21,Other,0.997265,Other,False
+3,200.0,Aleksandar Vučić,AV – Srbija pobeđuje,1152,18,Other,0.9964824,Other,False
+3,201.0,Aleksandar Čupić,Predsedavajući,1154,3,Other,0.9960373,Other,False
+3,202.0,Aleksandar Vučić,AV – Srbija pobeđuje,1155,604,Other,0.9920695,Other,True
+3,203.0,Aleksandar Čupić,Predsedavajući,1168,7,Other,0.99670154,Other,False
+3,204.0,Aleksandar Vučić,AV – Srbija pobeđuje,1169,12,Other,0.996702,Other,False
+3,205.0,Aleksandar Čupić,Predsedavajući,1170,35,Other,0.9974383,Other,False
+3,206.0,Aleksandar Vučić,AV – Srbija pobeđuje,1173,20,Other,0.99640864,Other,False
+3,207.0,Aleksandar Čupić,Predsedavajući,1174,7,Other,0.99694,Other,False
+3,208.0,Aleksandar Čupić,Predsedavajući,1176,7,Other,0.9968989,Other,False
+3,209.0,Aleksandar Vučić,AV – Srbija pobeđuje,1178,200,Civil Rights,0.9847195,Civil Rights,False
+3,210.0,Aleksandar Čupić,Predsedavajući,1180,3,Other,0.99692863,Other,False
+3,211.0,Adem Mavrić,Studentska lista,1183,22,Other,0.99713385,Other,False
+3,212.0,Aleksandar Vučić,AV – Srbija pobeđuje,1188,6,Other,0.99724257,Other,False
+3,213.0,Aleksandar Čupić,Predsedavajući,1189,22,Other,0.99758434,Other,False
+3,214.0,Aleksandar Vučić,AV – Srbija pobeđuje,1192,29,Other,0.8905618,Other,False
+3,215.0,Aleksandar Čupić,Predsedavajući,1194,1,Other,0.98436487,Other,False
+3,216.0,Aleksandar Vučić,AV – Srbija pobeđuje,1195,10,Other,0.9969528,Other,False
+3,217.0,Aleksandar Čupić,Predsedavajući,1196,12,Other,0.99637187,Other,False
+3,218.0,Aleksandar Čupić,Predsedavajući,1200,84,Other,0.99760795,Other,False
+3,219.0,Aleksandra Štimac,Studentska lista,1208,60,Other,0.7861953,Other,False
+3,220.0,Aleksandar Čupić,Predsedavajući,1213,5,Other,0.9965179,Other,False
+3,221.0,Aleksandar Vučić,AV – Srbija pobeđuje,1214,856,Other,0.9885682,Other,True
+3,222.0,Aleksandar Čupić,Predsedavajući,1232,8,Other,0.997572,Other,False
+3,223.0,Mirjana Nikolić,Studentska lista,1234,62,Other,0.9976131,Other,False
+3,224.0,Aleksandar Čupić,Predsedavajući,1240,5,Other,0.9957163,Other,False
+3,225.0,Mirjana Nikolić,Studentska lista,1241,5,Health,0.7880485,Health,False
+3,226.0,Aleksandar Čupić,Predsedavajući,1242,20,Other,0.9975635,Other,False
+3,227.0,Aleksandar Vučić,AV – Srbija pobeđuje,1247,100,Other,0.9890427,Other,False
+3,228.0,Aleksandar Čupić,Predsedavajući,1249,11,Other,0.99743253,Other,False
+3,229.0,Milovan Drecun,AV – Srbija pobeđuje,1251,259,Other,0.9772842,Other,False
+3,230.0,Aleksandar Čupić,Predsedavajući,1256,25,Other,0.9963391,Other,False
+3,231.0,Milovan Drecun,AV – Srbija pobeđuje,1257,2,Other,0.99655837,Other,False
+3,232.0,Aleksandar Čupić,Predsedavajući,1258,5,Other,0.99663085,Other,False
+3,233.0,Milovan Drecun,AV – Srbija pobeđuje,1259,116,Other,0.8627249,Other,False
+3,234.0,Aleksandar Čupić,Predsedavajući,1261,99,Other,0.9166123,Other,False
+3,235.0,Vjerica Radeta,AV – Srbija pobeđuje,1270,491,Other,0.6610782,Other,True
+3,236.0,Aleksandar Čupić,Predsedavajući,1278,16,Other,0.9962568,Other,False
+3,237.0,Vjerica Radeta,AV – Srbija pobeđuje,1279,328,Civil Rights,0.8901566,Civil Rights,True
+3,238.0,Aleksandar Čupić,Predsedavajući,1284,50,Other,0.9971705,Other,False
+3,239.0,Aleksandar Vučić,AV – Srbija pobeđuje,1288,1905,Government Operations,0.76137966,Government Operations,True
+3,240.0,Aleksandar Čupić,Predsedavajući,1319,15,Other,0.99714476,Other,False
+3,241.0,Aleksandar Vučić,AV – Srbija pobeđuje,1320,121,Other,0.85136634,Other,False
+3,242.0,Aleksandar Čupić,Predsedavajući,1324,6,Other,0.9970373,Other,False
+3,243.0,Balint Pastor,Manjinske liste,1326,213,Government Operations,0.5092879,Mix,False
+3,244.0,Aleksandar Čupić,Predsedavajući,1331,19,Other,0.9973693,Other,False
+3,245.0,Vladimir Đukanović,AV – Srbija pobeđuje,1336,967,Other,0.5444791,Mix,True
+3,246.0,Aleksandar Čupić,Predsedavajući,1352,8,Other,0.9967434,Other,False
+3,247.0,Vladimir Đukanović,AV – Srbija pobeđuje,1353,336,Government Operations,0.7078375,Government Operations,True
+3,248.0,Aleksandar Čupić,Predsedavajući,1361,53,Other,0.9671892,Other,False
+3,249.0,Aleksandar Vučić,AV – Srbija pobeđuje,1364,690,Civil Rights,0.9865941,Civil Rights,True
+3,250.0,Aleksandar Čupić,Predsedavajući,1372,13,Other,0.9973973,Other,False
+3,251.0,Aleksandar Vučić,AV – Srbija pobeđuje,1373,21,Other,0.98643523,Other,False
+3,252.0,Aleksandar Čupić,Predsedavajući,1374,14,Other,0.99653184,Other,False
+3,253.0,Aleksandar Vučić,AV – Srbija pobeđuje,1375,172,Government Operations,0.56313425,Mix,False
+3,254.0,Aleksandar Čupić,Predsedavajući,1376,8,Other,0.99689627,Other,False
+3,255.0,Aleksandar Vučić,AV – Srbija pobeđuje,1377,694,Other,0.5843874,Mix,True
+3,256.0,Feđa Dimović,Studentska lista,1387,8,Other,0.99708825,Other,False
+3,257.0,Aleksandar Čupić,Predsedavajući,1388,8,Other,0.99696547,Other,False
+3,258.0,Feđa Dimović,Studentska lista,1390,8,Other,0.9970137,Other,False
+3,259.0,Aleksandar Čupić,Predsedavajući,1391,3,Other,0.996743,Other,False
+3,260.0,Feđa Dimović,Studentska lista,1392,34,Other,0.9976043,Other,False
+3,261.0,Aleksandar Čupić,Predsedavajući,1399,18,Other,0.99722004,Other,False
+3,262.0,Feđa Dimović,Studentska lista,1401,44,Other,0.9934007,Other,False
+3,263.0,Aleksandar Čupić,Predsedavajući,1404,71,Other,0.9974567,Other,False
+3,264.0,Feđa Dimović,Studentska lista,1412,9,Other,0.99173707,Other,False
+3,265.0,Aleksandar Čupić,Predsedavajući,1413,24,Other,0.99731404,Other,False
+3,266.0,Feđa Dimović,Studentska lista,1417,12,Other,0.99718237,Other,False
+3,267.0,Aleksandar Čupić,Predsedavajući,1419,7,Other,0.9965605,Other,False
+3,268.0,Feđa Dimović,Studentska lista,1420,45,Law and Crime,0.9901843,Law and Crime,False
+3,269.0,Aleksandar Čupić,Predsedavajući,1422,13,Other,0.99712795,Other,False
+3,270.0,Feđa Dimović,Studentska lista,1423,145,Civil Rights,0.80122465,Civil Rights,False
+3,271.0,Aleksandar Čupić,Predsedavajući,1424,1,Other,0.9954057,Other,False
+3,272.0,Feđa Dimović,Studentska lista,1425,13,Other,0.99654216,Other,False
+3,273.0,Aleksandar Čupić,Predsedavajući,1426,14,Other,0.997143,Other,False
+3,274.0,Aleksandar Vučić,AV – Srbija pobeđuje,1428,25,Other,0.9968286,Other,False
+3,275.0,Aleksandar Čupić,Predsedavajući,1430,9,Other,0.996852,Other,False
+3,276.0,Aleksandar Vučić,AV – Srbija pobeđuje,1431,13,Other,0.99646133,Other,False
+3,277.0,Aleksandar Čupić,Predsedavajući,1432,29,Other,0.99738187,Other,False
+3,278.0,Aleksandar Vučić,AV – Srbija pobeđuje,1433,259,International Affairs,0.8235911,International Affairs,False
+3,279.0,Aleksandar Čupić,Predsedavajući,1438,30,Other,0.9973545,Other,False
+3,280.0,Aleksandar Vučić,AV – Srbija pobeđuje,1439,7,Other,0.9966376,Other,False
+3,281.0,Aleksandar Čupić,Predsedavajući,1440,25,Other,0.9973013,Other,False
+3,282.0,Aleksandar Vučić,AV – Srbija pobeđuje,1441,5,Other,0.9960737,Other,False
+3,283.0,Aleksandar Čupić,Predsedavajući,1442,10,Other,0.99664575,Other,False
+3,284.0,Aleksandar Vučić,AV – Srbija pobeđuje,1443,464,Law and Crime,0.67059606,Law and Crime,True
+3,285.0,Aleksandar Čupić,Predsedavajući,1450,6,Other,0.9972218,Other,False
+3,286.0,Dejan Šoškić,Studentska lista,1451,102,Other,0.99688596,Other,False
+3,287.0,Aleksandar Čupić,Predsedavajući,1455,14,Other,0.9973604,Other,False
+3,288.0,Aleksandar Vučić,AV – Srbija pobeđuje,1457,233,Other,0.99182194,Other,False
+3,289.0,Aleksandar Čupić,Predsedavajući,1460,8,Other,0.9970516,Other,False
+3,290.0,Milovan Drecun,AV – Srbija pobeđuje,1461,87,Other,0.7897435,Other,False
+3,291.0,Aleksandar Čupić,Predsedavajući,1464,16,Other,0.99726665,Other,False
+3,292.0,Risto Kostov,AV – Srbija pobeđuje,1469,616,Government Operations,0.57271427,Mix,True
+3,293.0,Aleksandar Čupić,Predsedavajući,1476,7,Other,0.9973098,Other,False
+3,294.0,Uroš Radulović,AV – Srbija pobeđuje,1478,295,Government Operations,0.6630947,Government Operations,False
+3,295.0,Aleksandar Čupić,Predsedavajući,1481,9,Other,0.9970241,Other,False
+3,296.0,Uroš Radulović,AV – Srbija pobeđuje,1482,357,Government Operations,0.97291374,Government Operations,True
+3,297.0,Aleksandar Čupić,Predsedavajući,1488,10,Other,0.9972363,Other,False
+3,298.0,Dejan Šoškić,Studentska lista,1491,95,Other,0.99491465,Other,False
+3,299.0,Aleksandar Čupić,Predsedavajući,1494,19,Other,0.9969602,Other,False
+3,300.0,Aleksandar Vučić,AV – Srbija pobeđuje,1497,609,Other,0.98287576,Other,True
+3,301.0,Aleksandar Čupić,Predsedavajući,1511,6,Other,0.99662447,Other,False
+3,302.0,Uroš Radulović,AV – Srbija pobeđuje,1513,64,Other,0.9974649,Other,False
+3,303.0,Aleksandar Čupić,Predsedavajući,1515,8,Other,0.9973347,Other,False
+3,304.0,Vera Radović,Studentska lista,1516,50,Other,0.9976546,Other,False
+3,305.0,Aleksandar Čupić,Predsedavajući,1522,12,Other,0.99732155,Other,False
+3,306.0,Vera Radović,Studentska lista,1523,7,Other,0.9969873,Other,False
+3,307.0,Aleksandar Čupić,Predsedavajući,1525,10,Other,0.9903714,Other,False
+3,308.0,Vera Radović,Studentska lista,1527,7,Other,0.994216,Other,False
+3,309.0,Aleksandar Čupić,Predsedavajući,1528,1,Other,0.9950264,Other,False
+3,310.0,Vera Radović,Studentska lista,1529,43,Other,0.99729747,Other,False
+3,311.0,Aleksandar Čupić,Predsedavajući,1532,139,Other,0.9976539,Other,False
+3,312.0,Uglješa Mrdić,AV – Srbija pobeđuje,1542,188,Civil Rights,0.91022867,Civil Rights,False
+3,313.0,Aleksandar Čupić,Predsedavajući,1546,14,Other,0.9970368,Other,False
+3,314.0,Uglješa Mrdić,AV – Srbija pobeđuje,1547,270,Civil Rights,0.82536215,Civil Rights,False
+3,315.0,Aleksandar Čupić,Predsedavajući,1553,7,Other,0.9971558,Other,False
+3,316.0,Ana Brnabić,AV – Srbija pobeđuje,1555,1383,Civil Rights,0.68329835,Civil Rights,True
+3,317.0,Aleksandar Čupić,Predsedavajući,1574,7,Other,0.99690324,Other,False
+3,318.0,Marijan Rističević,AV – Srbija pobeđuje,1575,924,Civil Rights,0.9749357,Civil Rights,True
+3,319.0,Aleksandar Čupić,Predsedavajući,1596,8,Other,0.9970619,Other,False
+3,320.0,Nataša Jovanović,AV – Srbija pobeđuje,1599,917,Civil Rights,0.822461,Civil Rights,True
+3,321.0,Aleksandar Čupić,Predsedavajući,1615,7,Other,0.99682176,Other,False
+3,322.0,Aleksandar Mirković,AV – Srbija pobeđuje,1617,911,Government Operations,0.67297196,Government Operations,True
+3,323.0,Aleksandar Čupić,Predsedavajući,1633,6,Other,0.9971323,Other,False
+3,324.0,Nebojša Bakarec,AV – Srbija pobeđuje,1635,916,Civil Rights,0.6298103,Civil Rights,True
+3,325.0,Aleksandar Čupić,Predsedavajući,1646,7,Other,0.996617,Other,False
+3,326.0,Miroslav Petrašinović,AV – Srbija pobeđuje,1647,881,Government Operations,0.95351464,Government Operations,True
+3,327.0,Aleksandar Čupić,Predsedavajući,1658,17,Other,0.99658114,Other,False
+3,328.0,Vladimir Balać,AV – Srbija pobeđuje,1660,663,Civil Rights,0.9324684,Civil Rights,True
+3,329.0,Aleksandar Čupić,Predsedavajući,1672,15,Other,0.99706763,Other,False
+3,330.0,Vladimir Balać,AV – Srbija pobeđuje,1673,4,Other,0.99666816,Other,False
+3,331.0,Aleksandar Čupić,Predsedavajući,1674,6,Other,0.99632096,Other,False
+3,332.0,Vladimir Balać,AV – Srbija pobeđuje,1676,16,Other,0.9969193,Other,False
+3,333.0,Aleksandar Čupić,Predsedavajući,1678,9,Other,0.9967997,Other,False
+3,334.0,Vladimir Balać,AV – Srbija pobeđuje,1679,10,Other,0.99665546,Other,False
+3,335.0,Aleksandar Čupić,Predsedavajući,1680,13,Other,0.9972567,Other,False
+3,336.0,Vladimir Balać,AV – Srbija pobeđuje,1682,24,Other,0.9950806,Other,False
+3,337.0,Aleksandar Čupić,Predsedavajući,1684,15,Other,0.99706954,Other,False
+3,338.0,Vladimir Balać,AV – Srbija pobeđuje,1685,135,Other,0.99649304,Other,False
+3,339.0,Aleksandar Čupić,Predsedavajući,1688,4,Other,0.99701095,Other,False
+3,340.0,Vladimir Balać,AV – Srbija pobeđuje,1689,125,Other,0.92184573,Other,False
+3,341.0,Aleksandar Čupić,Predsedavajući,1693,9,Other,0.9973187,Other,False
+3,342.0,Aleksandar Vučić,AV – Srbija pobeđuje,1695,2270,Macroeconomics,0.97297454,Macroeconomics,True
+3,343.0,Aleksandar Čupić,Predsedavajući,1725,4,Other,0.99644923,Other,False
+3,344.0,Aleksandar Vučić,AV – Srbija pobeđuje,1726,251,Other,0.99712807,Other,False
+3,345.0,Aleksandar Čupić,Predsedavajući,1736,7,Other,0.99685174,Other,False
+3,346.0,Nataša Tasić Knežević,AV – Srbija pobeđuje,1738,1349,Civil Rights,0.51950943,Mix,True
+3,347.0,Aleksandar Čupić,Predsedavajući,1765,5,Other,0.9963225,Other,False
+3,348.0,Željko Hubač,Studentska lista,1766,11,Other,0.99676114,Other,False
+3,349.0,Aleksandar Čupić,Predsedavajući,1767,9,Other,0.9967719,Other,False
+3,350.0,Željko Hubač,Studentska lista,1768,10,Other,0.997216,Other,False
+3,351.0,Aleksandar Čupić,Predsedavajući,1769,12,Other,0.99682,Other,False
+3,352.0,Željko Hubač,Studentska lista,1770,27,Other,0.997686,Other,False
+3,353.0,Aleksandar Čupić,Predsedavajući,1771,33,Other,0.9974056,Other,False
+3,354.0,Željko Hubač,Studentska lista,1772,16,Other,0.99638903,Other,False
+3,355.0,Aleksandar Čupić,Predsedavajući,1773,3,Other,0.99668306,Other,False
+3,356.0,Željko Hubač,Studentska lista,1775,89,Civil Rights,0.9273614,Civil Rights,False
+3,357.0,Aleksandar Čupić,Predsedavajući,1778,12,Other,0.9967541,Other,False
+3,358.0,Nataša Tasić Knežević,AV – Srbija pobeđuje,1780,85,Civil Rights,0.88980424,Civil Rights,False
+3,359.0,Aleksandar Čupić,Predsedavajući,1782,25,Other,0.9973346,Other,False
+3,360.0,Aleksandar Vučić,AV – Srbija pobeđuje,1786,904,Government Operations,0.844206,Government Operations,True
+3,361.0,Aleksandar Čupić,Predsedavajući,1803,80,Other,0.997221,Other,False
+3,362.0,Aleksandar Vučić,AV – Srbija pobeđuje,1804,432,Government Operations,0.74146616,Government Operations,True
+3,363.0,Aleksandar Čupić,Predsedavajući,1809,6,Other,0.9968129,Other,False
+3,364.0,Jovo Bakić,Studentska lista,1810,522,Civil Rights,0.99196106,Civil Rights,True
+3,365.0,Aleksandar Čupić,Predsedavajući,1822,17,Other,0.99672014,Other,False
+3,366.0,Jovo Bakić,Studentska lista,1824,26,Law and Crime,0.9559783,Law and Crime,False
+3,367.0,Aleksandar Čupić,Predsedavajući,1825,5,Other,0.99703085,Other,False
+3,368.0,Jovo Bakić,Studentska lista,1826,2,Other,0.98766285,Other,False
+3,369.0,Aleksandar Čupić,Predsedavajući,1827,25,Other,0.99702126,Other,False
+3,370.0,Jovo Bakić,Studentska lista,1828,41,Other,0.99713516,Other,False
+3,371.0,Aleksandar Čupić,Predsedavajući,1831,8,Other,0.9972595,Other,False
+3,372.0,Aleksandar Vučić,AV – Srbija pobeđuje,1833,732,Education,0.9472572,Education,True
+3,373.0,Aleksandar Čupić,Predsedavajući,1844,11,Other,0.99678016,Other,False
+3,374.0,Aleksandar Vučić,AV – Srbija pobeđuje,1845,528,Government Operations,0.4415916,Mix,True
+3,375.0,Aleksandar Čupić,Predsedavajući,1854,19,Other,0.9974137,Other,False
+3,376.0,Aleksandar Vučić,AV – Srbija pobeđuje,1855,214,Law and Crime,0.9896483,Law and Crime,False
+3,377.0,Aleksandar Čupić,Predsedavajući,1859,7,Other,0.99675214,Other,False
+3,378.0,Aleksandar Vučić,AV – Srbija pobeđuje,1860,8,Other,0.9973303,Other,False
+3,379.0,Aleksandar Čupić,Predsedavajući,1861,24,Other,0.997488,Other,False
+3,380.0,Aleksandar Vučić,AV – Srbija pobeđuje,1863,203,Other,0.98636764,Other,False
+3,381.0,Aleksandar Čupić,Predsedavajući,1866,47,Other,0.99764746,Other,False
+3,382.0,Balint Pastor,Manjinske liste,1871,260,Civil Rights,0.907112,Civil Rights,False
+3,383.0,Aleksandar Čupić,Predsedavajući,1875,1,Other,0.9954057,Other,False
+3,384.0,Balint Pastor,Manjinske liste,1877,111,Civil Rights,0.8993857,Civil Rights,False
+3,385.0,Aleksandar Čupić,Predsedavajući,1879,535,Other,0.55786574,Mix,True
+3,387.0,Ana Brnabić,AV – Srbija pobeđuje,1934,38,Other,0.7021041,Other,False
+3,388.0,Aleksandar Čupić,Predsedavajući,1965,43,Other,0.99730706,Other,False
+3,389.5,Aleksandar Čupić,Predsedavajući,2173,23,Other,0.99624807,Other,False
+3,390.0,Aleksandar Čupić,Predsedavajući,2177,324,Government Operations,0.7498896,Government Operations,True
+3,391.0,Usame Zukorlić,Manjinske liste,2205,281,Civil Rights,0.9855853,Civil Rights,False
+3,392.0,Aleksandar Čupić,Predsedavajući,2214,15,Other,0.9970721,Other,False
+3,393.0,Zoran Đajić,Studentska lista,2217,9,Other,0.99476445,Other,False
+3,394.0,Aleksandar Čupić,Predsedavajući,2218,211,Other,0.91666,Other,False
