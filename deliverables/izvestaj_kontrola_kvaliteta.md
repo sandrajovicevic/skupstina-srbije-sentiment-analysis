@@ -59,7 +59,7 @@ Dodatno: oznaka „BILjANA PANTIĆ PILjA“ (velika slova „Lj“ pogrešno kod
 
 ## 6. Mapiranje govornika u blokove (dokaz)
 
-Pripadnost: javno glasanje prozivkom 19. 11. za predsednika Skupštine (Čupić → Studentska lista, Radenović → AV) i samoidentifikacija u govorima; izuzeci su označeni. Predsedavajući (Radenović, Čupić, Macura) vode se posebno. Manjinske liste: Pastor, Zukorlić, Kamberi (Kamberi [verovatno]). Tandir i Tasić Knežević: glasali za Radenovića i brane birače AV, ali lista nije navedena u tekstu [verovatno AV]. Odsutni pri prozivci rešeni iz govora: Brnabić, Jovanov, Vučević (AV), Mitov (SL, predsedavajući 19. 11.).
+Pripadnost: javno glasanje prozivkom 19. 11. za predsednika Skupštine (Čupić → Studentska lista, Radenović → AV) i samoidentifikacija u govorima; izuzeci su označeni. Predsedavajući (Radenović, Čupić, Macura) vode se posebno. Manjinske liste: Pastor, Zukorlić, Kamberi (Kamberi [verovatno]). Tandir i Tasić Knežević: pripadnici SNS (potvrdila korisnica), a glasali su i za Radenovića. Odsutni pri prozivci rešeni iz govora: Brnabić, Jovanov, Vučević (AV), Mitov (SL, predsedavajući 19. 11.).
 
 | govornik | blok | glas u prozivci | dokaz | rečenica |
 |---|---|---|---|---:|
@@ -81,7 +81,7 @@ Pripadnost: javno glasanje prozivkom 19. 11. za predsednika Skupštine (Čupić 
 | Miloš Vučević | AV – Srbija pobeđuje | odsutan | odsutan pri prozivci; d2p186 "mi sa liste Aleksandar Vučić – Srbija pobeđuje"; kandidat te liste za potpredsednika (d3p731) | 78 |
 | Vladimir Đukanović | AV – Srbija pobeđuje | Stojan Radenović | prozivka 19.11: glasao/la za Stojana Radenovića | 92 |
 | Aleksandra Štimac | Studentska lista | Aleksandar Čupić | prozivka 19.11: glasao/la za Aleksandra Čupića | 67 |
-| Nataša Tasić Knežević | AV – Srbija pobeđuje | Stojan Radenović | glasala za Radenovića; d3p1740 brani "1.700.000 ljudi koji su glasali za Aleksandra Vučića"; romska manjina, ali nema dokaza da je izabrana sa manjinske liste [Verovatno] | 73 |
+| Nataša Tasić Knežević | AV – Srbija pobeđuje | Stojan Radenović | potvrdila korisnica: pripadnica SNS; glasala za Radenovića u prozivci; d3p1740 brani birače liste Aleksandar Vučić – Srbija pobeđuje | 73 |
 | Uglješa Mrdić | AV – Srbija pobeđuje | Stojan Radenović | prozivka 19.11: glasao/la za Stojana Radenovića | 70 |
 | Biljana Pantić Pilja | AV – Srbija pobeđuje | Stojan Radenović | prozivka 19.11: glasao/la za Stojana Radenovića | 72 |
 | Vladimir Balać | AV – Srbija pobeđuje | Stojan Radenović | prozivka 19.11: glasao/la za Stojana Radenovića | 71 |
@@ -90,7 +90,7 @@ Pripadnost: javno glasanje prozivkom 19. 11. za predsednika Skupštine (Čupić 
 | Aleksandar Šešelj | AV – Srbija pobeđuje | Stojan Radenović | prozivka 19.11: glasao/la za Stojana Radenovića | 28 |
 | Vjerica Radeta | AV – Srbija pobeđuje | Stojan Radenović | prozivka 19.11: glasao/la za Stojana Radenovića | 48 |
 | Šaip Kamberi | Manjinske liste | Uzdržan | d2p488–492: govori kao albanski politički predstavnik, odvojeno od "poslanika pozicije i opozicije"; uzdržan (kao Visar Mehmeti sa liste Albanska koalicija) [Verovatno] | 51 |
-| Samir Tandir | AV – Srbija pobeđuje | Stojan Radenović | glasao za Radenovića; podrška TV Informer, kritika SL; lista izbora nije navedena u tekstu [Verovatno] | 47 |
+| Samir Tandir | AV – Srbija pobeđuje | Stojan Radenović | potvrdila korisnica: pripadnik SNS; glasao za Radenovića u prozivci; podrška TV Informer, kritika SL | 47 |
 | Miloš Stojković | AV – Srbija pobeđuje | Stojan Radenović | prozivka 19.11: glasao/la za Stojana Radenovića | 36 |
 | Petar Mitov | Studentska lista | odsutan | odsutan pri prozivci; d3p23 predsedavajući: "pripadaju ovoj opciji Studenti pobeđuju – Petar Mitov, Zoran Đajić, Dražen Drašković…" | 61 |
 | Slobodan Bubnjević | Studentska lista | Aleksandar Čupić | prozivka 19.11: glasao/la za Aleksandra Čupića | 34 |

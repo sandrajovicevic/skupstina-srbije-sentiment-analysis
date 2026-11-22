@@ -36,8 +36,8 @@ manual = {
     'Miloš Vučević': (AV, 'odsutan pri prozivci; d2p186 "mi sa liste Aleksandar Vučić – Srbija pobeđuje"; kandidat te liste za potpredsednika (d3p731)'),
     'Petar Mitov': (SL, 'odsutan pri prozivci; d3p23 predsedavajući: "pripadaju ovoj opciji Studenti pobeđuju – Petar Mitov, Zoran Đajić, Dražen Drašković…"'),
     'Adem Mavrić': (SL, 'd3p730 "Adem Mavrić, izabran sa Izborne liste Studentska lista"; glasao za Čupića'),
-    'Nataša Tasić Knežević': (AV, 'glasala za Radenovića; d3p1740 brani "1.700.000 ljudi koji su glasali za Aleksandra Vučića"; romska manjina, ali nema dokaza da je izabrana sa manjinske liste [Verovatno]'),
-    'Samir Tandir': (AV, 'glasao za Radenovića; podrška TV Informer, kritika SL; lista izbora nije navedena u tekstu [Verovatno]'),
+    'Nataša Tasić Knežević': (AV, 'glasala za Radenovića; d3p1740 brani "1.700.000 ljudi koji su glasali za Aleksandra Vučića"; pripadnica SNS (potvrdila korisnica)'),
+    'Samir Tandir': (AV, 'glasao za Radenovića; podrška TV Informer, kritika SL; pripadnik SNS (potvrdila korisnica)'),
     'Sara El Sarag': (SL, 'prozivka 19.11: "El Sarag Sarah – Aleksandar Čupić" (ime u prozivci napisano Sarah)'),
     'Nepoznat poslanik': (UNK, 'upadica "(Narodni poslanik: …)" bez imena'),
 }

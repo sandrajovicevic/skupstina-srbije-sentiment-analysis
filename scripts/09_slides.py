@@ -409,7 +409,7 @@ fig.text(0.04, 0.275, 'Ograničenja', fontsize=14, fontweight='bold', color=INK)
 lims = ['Stenogrami su privremeni (neredigovani, neautorizovani); izmene u autorizovanoj verziji nisu obuhvaćene.',
         'Slepe provere sentimenta (400 rečenica) i tema (150 segmenata) označio je veliki jezički model pre uvida u predviđanja, ne ljudski anotator; mere doslednost. Emocije su proverene ljudski (98 segmenata).',
         'Vučić daje 51 % reči: ukupni udeli bloka AV zapravo opisuju njega; AV bez Vučića je blaži (ljutnja/prezir 59 % umesto 76 %).',
-        'Blok „Manjinske liste“ i „Nepoznato“ su mali (207 i 6 rečenica); pripadnost Tandira i Tasić Knežević izvedena iz glasanja i govora [verovatno].']
+        'Blok „Manjinske liste“ i „Nepoznato“ su mali (207 i 6 rečenica); pripadnost Šaipa Kamberija manjinskoj grupi izvedena je iz govora i glasanja (verovatno).']
 fig.text(0.04, 0.252, '\n'.join('• ' + '\n   '.join(textwrap.wrap(l, 175)) for l in lims), fontsize=11.5, color=INK2, va='top', linespacing=1.35)
 save(fig, 9)
 print('SVE OK')
