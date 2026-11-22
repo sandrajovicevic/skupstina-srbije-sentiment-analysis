@@ -1,0 +1,35 @@
+g01591 none d
+g01592 none
+g01593 contempt s d
+g01594 anger d
+g01595 anger
+g01596 none
+g01597 anger d
+g01598 contempt s d
+g01599 contempt i d
+g01600 contempt s d
+g01601 contempt s d
+g01602 contempt i s d
+g01603 none
+g01604 none d
+g01605 none
+g01606 anger d
+g01607 none
+g01608 contempt s d
+g01609 none
+g01610 anger d
+g01611 contempt s d
+g01612 contempt i d
+g01613 contempt s d
+g01614 none
+g01615 none
+g01616 none
+g01617 none
+g01618 none
+g01619 none
+g01620 none
+g01621 none
+g01622 none
+g01623 none
+g01624 none
+g01625 anger d

@@ -1,0 +1,37 @@
+g00988 contempt s i d
+g00989 contempt s i d
+g00990 contempt s d
+g00991 contempt s d
+g00992 contempt d
+g00993 contempt s d
+g00994 anger d
+g00995 contempt
+g00996 contempt d
+g00997 fear d
+g00998 contempt s d
+g00999 contempt d
+g01000 anger d
+g01001 anger d
+g01002 anger d
+g01003 contempt i d
+g01004 contempt i d
+g01005 contempt d
+g01006 contempt d
+g01007 contempt s d
+g01008 contempt s d
+g01009 none
+g01010 none
+g01011 none
+g01012 none
+g01013 none
+g01014 none
+g01015 contempt s d
+g01016 anger d
+g01017 none
+g01018 anger d
+g01019 anger d
+g01020 contempt s d
+g01021 pride
+g01022 contempt s
+g01023 contempt s
+g01024 none

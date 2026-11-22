@@ -18,10 +18,11 @@ BLOC_S = {'AV – Srbija pobeđuje': 'AV – Srbija pobeđuje', 'Studentska list
 SRC = ('Izvor: privremene (neredigovane i neautorizovane) stenografske beleške Prve (konstitutivne) sednice NSRS, 15. saziv, '
        '17–19. 11. 2026, parlament.gov.rs.')
 
+def f2(x): return f'{x:.2f}'.replace('.', ',')
 def pct(x, d=0): return f'{x*100:.{d}f}'.replace('.', ',') + ' %'
 
+import textwrap
 def frame(title, sub=None, foot=''):
-    import textwrap
     fig = plt.figure(figsize=(19.2, 10.8), dpi=100, facecolor=SURF)
     tl = textwrap.wrap(title, 74)[:2]
     fig.text(0.04, 0.945, '\n'.join(tl), fontsize=28, fontweight='bold', color=INK, va='top', linespacing=1.15)
@@ -29,7 +30,9 @@ def frame(title, sub=None, foot=''):
     if sub:
         sl_ = textwrap.wrap(sub, 160)[:2]
         fig.text(0.04, y, '\n'.join(sl_), fontsize=15.5, color=INK2, va='top', linespacing=1.35)
-    fig.text(0.04, 0.03, SRC + ('\n' + foot if foot else ''), fontsize=12, color=MUTED, va='bottom', linespacing=1.45)
+    ft = SRC + ('\n' + foot if foot else '')
+    ft = '\n'.join(w for l in ft.split('\n') for w in (textwrap.wrap(l, 186) or ['']))
+    fig.text(0.04, 0.03, ft, fontsize=12, color=MUTED, va='bottom', linespacing=1.45)
     return fig
 
 def save(fig, n):
@@ -284,3 +287,129 @@ pm = POV.speaker.value_counts().head(3)
 fig.text(0.72, 0.185, '\n'.join(textwrap.wrap('Najčešće: ' + ', '.join(f'{k} {v}' for k, v in pm.items()) + '. Zahtevi za repliku: SL 6, AV 3, manjine 2.', 58)), fontsize=12, color=INK2, va='top', linespacing=1.35)
 save(fig, 8)
 print('OK')
+
+# ================= slajd 7: emocije i stil (istraživački deo, nevalidirano) =================
+import textwrap
+EM = pd.read_csv(f'{D}/segments_emotions.csv')
+EMV = json.load(open(f'{ROOT}/data/validation/emotion_validation_metrics.json'))
+EC = {'ljutnja / bes': '#eb6834', 'prezir / podsmeh': '#6250d6', 'strah / tuga': '#c98500', 'pozitivne (ponos, nada, zahvalnost)': '#1baf7a', 'bez izražene emocije': '#ece9e0'}
+def grp(e):
+    return {'anger': 'ljutnja / bes', 'contempt': 'prezir / podsmeh', 'fear': 'strah / tuga', 'sadness': 'strah / tuga', 'pride': 'pozitivne (ponos, nada, zahvalnost)',
+            'hope': 'pozitivne (ponos, nada, zahvalnost)', 'gratitude': 'pozitivne (ponos, nada, zahvalnost)', 'none': 'bez izražene emocije'}[e]
+EM['grp'] = EM.emotion.map(grp)
+rowsE = [('AV – Srbija pobeđuje', EM[EM.bloc == 'AV – Srbija pobeđuje']),
+         ('   od toga A. Vučić', EM[EM.speaker == 'Aleksandar Vučić']),
+         ('   AV bez A. Vučića', EM[(EM.bloc == 'AV – Srbija pobeđuje') & (EM.speaker != 'Aleksandar Vučić')]),
+         ('Studentska lista', EM[EM.bloc == 'Studentska lista']),
+         ('Predsedavajući', EM[EM.bloc == 'Predsedavajući']),
+         ('Manjinske liste', EM[EM.bloc == 'Manjinske liste'])]
+hostile = {k: (d.emotion.isin(['anger', 'contempt']).mean(), len(d)) for k, d in rowsE}
+rng = np.random.default_rng(11)
+def hci(d):
+    v = d.emotion.isin(['anger', 'contempt']).values.astype(float); bs = v[rng.integers(0, len(v), (3000, len(v)))].mean(1); return np.percentile(bs, [2.5, 97.5])
+ci_av, ci_sl = hci(rowsE[0][1]), hci(rowsE[3][1])
+fig = frame(f'Istraživački deo: ljutnju ili prezir izražava {pct(hostile["AV – Srbija pobeđuje"][0])} segmenata AV i {pct(hostile["Studentska lista"][0])} Studentske liste',
+            'Primarna emocija po segmentu (≤ 5 rečenica), udeo segmenata po bloku. Označavanje: veliki jezički model, ručno čitanje svakog segmenta. Desno: stil (da/ne oznake).',
+            f'Pouzdanost: ponovno označavanje 100 segmenata u odvojenom prolazu istog modela: κ = {f2(EMV["kappa_primary"])} (slaganje {EMV["agreement_primary"]*100:.0f} %), κ po valenci {f2(EMV["kappa_coarse_valence"])}; '
+            f'sarkazam κ = {f2(EMV["kappa_sarcasm"])}, direktno obraćanje κ = {f2(EMV["kappa_direct"])}, uvreda κ = {f2(EMV["kappa_insult"])} (nepouzdano). To je doslednost, ne tačnost: oba prolaza su isti model.\n'
+            f'Referentni model te-sla/serbian-emotion-teslaxlm (Reddit/Twitter, 128 tokena) se ne slaže: κ = {f2(EMV["ref_kappa_mapped"])}, po valenci {f2(EMV["ref_kappa_valence"])}. Ljudska provera (κ) još nije urađena.')
+fig.patches.append(FancyBboxPatch((0.04, 0.722), 0.14, 0.03, boxstyle='round,pad=0.002,rounding_size=0.006', fc='#fff4d6', ec='#c98500', lw=2, transform=fig.transFigure, figure=fig))
+fig.text(0.11, 0.737, 'NEVALIDIRANO', ha='center', va='center', fontsize=15, fontweight='bold', color='#7a5300')
+ax = fig.add_axes([0.20, 0.17, 0.43, 0.54])
+yy = np.arange(len(rowsE))[::-1]
+for yi, (lab, d) in zip(yy, rowsE):
+    sh = d.grp.value_counts(normalize=True); left = 0
+    for g_, c in EC.items():
+        v = sh.get(g_, 0)
+        ax.barh(yi, v, left=left, color=c, height=0.66, edgecolor=SURF if c != '#ece9e0' else '#b9b6ab', lw=2 if c != '#ece9e0' else 1)
+        if v >= 0.07: ax.text(left + v / 2, yi, f'{v*100:.0f}', ha='center', va='center', fontsize=13, color='white' if c in ('#6250d6', '#eb6834') else INK, fontweight='bold')
+        left += v
+ax.set_yticks(yy); ax.set_yticklabels([f'{l.strip()}  (n={len(d)})' if not l.startswith(' ') else f'   {l.strip()}  (n={len(d)})' for l, d in rowsE], fontsize=14)
+ax.set_xlim(0, 1); ax.set_xticks([0, .25, .5, .75, 1]); ax.set_xticklabels(['0', '25', '50', '75', '100 %'])
+ax.tick_params(axis='y', length=0); ax.spines['left'].set_visible(False)
+for i, (k, c) in enumerate(EC.items()):
+    ex, ey = 0.20 + (i % 3) * 0.145, 0.69 - 0.028 * (i // 3) if False else 0
+lx7 = [(0.20, 0.806), (0.285, 0.806), (0.20, 0.786), (0.20, 0.766), (0.30, 0.766)]
+leg_pos = [(0.20, 0.688), (0.30, 0.688), (0.40, 0.688), (0.20, 0.665), (0.40, 0.665)]
+for (k, c), (px, py) in zip(EC.items(), leg_pos):
+    fig.patches.append(Rectangle((px, py), 0.009, 0.014, color=c, ec='#b9b6ab' if c == '#ece9e0' else c, transform=fig.transFigure, figure=fig))
+    fig.text(px + 0.012, py + 0.007, k, fontsize=11.5, color=INK2, va='center')
+ax.set_position([0.20, 0.17, 0.43, 0.47])
+# desno: stil
+ax = fig.add_axes([0.70, 0.17, 0.27, 0.47])
+flags = [('sarcasm', 'sarkazam'), ('direct_address', 'direktno obraćanje\nprotivniku'), ('insult', 'uvreda / lični napad\n(κ nizak)')]
+bl = [('AV – Srbija pobeđuje', '#eb6834'), ('Studentska lista', '#6250d6'), ('Predsedavajući', '#c98500')]
+xg = np.arange(3)
+for j, (b_, col) in enumerate(bl):
+    d = EM[EM.bloc == b_]
+    vals = [d[f].mean() for f, _ in flags]
+    ax.bar(xg + (j - 1) * 0.27, vals, width=0.25, color='#9d9a90' if False else col, edgecolor=SURF, lw=1.5, alpha=0.9, label={'AV – Srbija pobeđuje': 'AV', 'Studentska lista': 'SL', 'Predsedavajući': 'Pred.'}[b_])
+    for xi, v in zip(xg, vals): ax.text(xi + (j - 1) * 0.27, v + 0.015, f'{v*100:.0f}', ha='center', fontsize=12, color=INK)
+ax.set_xticks(xg); ax.set_xticklabels([l for _, l in flags], fontsize=12); ax.set_ylim(0, 0.9); ax.set_yticks([0, .25, .5, .75]); ax.set_yticklabels(['0', '25', '50', '75 %'])
+ax.grid(axis='y', color=GRID); ax.set_axisbelow(True); ax.legend(frameon=False, fontsize=12, ncol=3, loc='lower left', bbox_to_anchor=(0, 1.0))
+ax.set_title('Udeo segmenata sa oznakom', fontsize=14, color=INK, loc='left', pad=34, fontweight='bold')
+save(fig, 7)
+
+# ================= slajd 1: sažetak =================
+nspk = S[S.speaker != 'Nepoznat poslanik'].speaker.nunique()
+neg_all = b('all', 'all').negative_share
+fig = frame(f'Tri dana konstitutivne sednice: {pct(neg_all)} rečenica je negativno, a jedan govornik (A. Vučić) izgovara {pct(vw)} svih reči',
+            'Analiza celog teksta triju stenograma: sentiment, teme, emocije (istraživački deo) i pokazatelji sukoba.',
+            'Sve brojke proizlaze iz stenograma (privremenih, neredigovanih). Tumačenja su označena kao takva. Pouzdanost svake analize: slajd 9.')
+tiles = [(f'{len(S):,}'.replace(',', '.'), 'rečenica\n(za sentiment)'), (f'{EM.seg_id.nunique():,}'.replace(',', '.'), 'segmenata\n(za teme i emocije)'), (f'{nspk}', 'govornika\n(+ anonimna upadica)'),
+         (f'{int(S.n_words.sum()/1000)} hilj.', 'reči u analizi\n(sva tri dana)'), ('22', 'sankcija predsedavajućeg\n(8 opomena, 14 upozorenja)'), ('37', 'prijava povrede\nPoslovnika')]
+for i, (big, small) in enumerate(tiles):
+    x = 0.04 + i * 0.158
+    fig.patches.append(FancyBboxPatch((x, 0.625), 0.145, 0.15, boxstyle='round,pad=0.003,rounding_size=0.01', fc='#f4f3ef', ec='#e0ded6', transform=fig.transFigure, figure=fig))
+    fig.text(x + 0.0725, 0.732, big, ha='center', va='center', fontsize=30, fontweight='bold', color=INK)
+    fig.text(x + 0.0725, 0.66, small, ha='center', va='center', fontsize=12.5, color=INK2, linespacing=1.3)
+findings = [
+ ('Ton razdvaja blokove, ne dane.', f'AV – Srbija pobeđuje: {pct(av.negative_share)} negativnih rečenica (95 % interval {pct(av.negative_lo)}–{pct(av.negative_hi)}), Studentska lista: {pct(sl.negative_share)} ({pct(sl.negative_lo)}–{pct(sl.negative_hi)}), predsedavajući 24 %. Razlike među danima su unutar greške modela. Udeo pozitivnih je nepouzdan.'),
+ ('Debatu vodi jedan govornik.', f'A. Vučić: {pct(vw)} reči i 66 % negativnih rečenica; ton u vremenu uglavnom prati ko govori (r = 0,77). 10 od 12 tema prvi otvara njegov uvodni govor 1. dana.'),
+ ('O čemu se govori.', 'Najveća tema je „demokratija i uloga parlamenta“ (20 % reči), a najnegativnije su napadi na SNS (75 %), kriminal i pravosuđe (73 %) i mediji (71 %). ParlaCAP: oko polovine govora je „Other“ (procedura i retorika, ne javne politike).'),
+ ('Sukob je asimetričan i raste 3. dana.', 'Svih 22 sankcija izrekao je novoizabrani predsednik Čupić 3. dana; 7 od 8 opomena dobili su poslanici AV. 107 upadica, 37 prijava povrede Poslovnika. Emocije (nevalidirano): ljutnja ili prezir u 76 % segmenata AV i 36 % SL.'),
+]
+y0 = 0.57
+for i, (h, t) in enumerate(findings):
+    yy_ = y0 - i * 0.128
+    fig.patches.append(Rectangle((0.04, yy_ - 0.095), 0.005, 0.105, color=INK, transform=fig.transFigure, figure=fig))
+    fig.text(0.055, yy_ + 0.005, h, fontsize=19, fontweight='bold', color=INK, va='top')
+    fig.text(0.055, yy_ - 0.028, '\n'.join(textwrap.wrap(t, 150)), fontsize=14.5, color=INK2, va='top', linespacing=1.4)
+save(fig, 1)
+
+# ================= slajd 9: metod, pouzdanost, ograničenja =================
+fig = frame('Metod i pouzdanost: ton i sukob su pouzdani, teme umereno, pozitivni sentiment i emocije nisu potvrđeni',
+            'Za svaku analizu: šta je urađeno, kako je provereno i koliko joj se sme verovati. Revizije modela (commit) u donjem redu.',
+            'Revizije: xlm-r-parlasent d2b85fa · bcms-bertic-parlasent-bcs-ter fe3127b · BAAI/bge-m3 5617a9f · ParlaCAP-Topic-Classifier 82a13c6 · te-sla/serbian-emotion-teslaxlm 3be268f. '
+            'Stenogrami: SHA-256 u izveštaju o kontroli kvaliteta.')
+cols_ = [('Analiza', 0.04, 14), ('Metod', 0.165, 60), ('Provera i pouzdanost', 0.50, 66), ('Ocena', 0.83, 24)]
+tab = [
+ ('Sentiment', 'xlm-r-parlasent (regresija 0–5) → 3 klase pragovima iz model card-a; sve 8.494 rečenice. BERTić ternarni upoređen i odbačen (macro-F1 0,57).',
+  'Slepa provera 400 rečenica (strat. dan × blok): tačnost 64 %, macro-F1 0,58; negativno F1 0,79, neutralno 0,57, pozitivno 0,39. Pozitivno je precenjeno (model 21 %, provera 5 %).', 'Negativno: pouzdano.\nPozitivno: nepouzdano.'),
+ ('Teme (izvedene)', 'bge-m3 vektori 2.124 segmenta → k-means k=12 (stabilnost ARI 0,58–0,61) + podela 3 velika klastera; 4 proceduralna spojena. Imenovano posle čitanja 10 segmenata po klasteru.',
+  'Slepo dodeljeno 150 segmenata: slaganje 49 %, κ = 0,42; silueta ≈ 0,04 (teme se preklapaju). 74 % izabranih citata leži u segmentima te teme.', 'Umereno.\nOrijentaciono.'),
+ ('Teme (ParlaCAP)', 'ParlaCAP na nivou izlaganja (546); provera na segmentima (2.124). Pouzdanost < 0,60 → „Mix“.',
+  'Model card: macro-F1 0,71 na srpskom. 84 % reči je u izlaganjima > 512 tokena (model vidi samo početak). Oko 48 % „Other“.', 'Informativno.'),
+ ('Emocije (istraž.)', 'Veliki jezički model, ručno čitanje svakog segmenta, 8 primarnih + 3 da/ne oznake; 6 paralelnih serija (2 serije ponovljene zbog greške u radu agenata).',
+  'Ponovo označeno 100 segmenata (odvojeni prolaz): κ = 0,76; sarkazam 0,63; uvreda 0,16. Referentni model se ne slaže (κ 0,02–0,13). Ljudska κ čeka vašu tabelu.', 'NEVALIDIRANO.'),
+ ('Pokazatelji sukoba', 'Direktno iz teksta: upadice „(Ime: …)“, opomene, povrede Poslovnika, replike, scenske napomene.',
+  'Ručno provereno: upadice 20/20 tačno pripisanih; regex za opomene preciznost 4/6, odziv 4/7; povrede Poslovnika odziv 22/37 – konačne brojke su ručno potvrđene.', 'Pouzdano.'),
+]
+y = 0.768
+for h, x, w in cols_: fig.text(x, y, h, fontsize=14, fontweight='bold', color=INK)
+y -= 0.022
+for r in tab:
+    fig.patches.append(Rectangle((0.04, y + 0.004), 0.92, 0.0008, color='#d9d7cf', transform=fig.transFigure, figure=fig))
+    for txt, (h, x, w) in zip(r, cols_):
+        bold = x in (0.04, 0.83)
+        fig.text(x, y - 0.006, '\n'.join(textwrap.wrap(txt, w)) if not bold or x == 0.83 else txt, fontsize=12.5 if bold else 11.5, color=INK if bold else INK2,
+                 fontweight='bold' if bold else 'normal', va='top', linespacing=1.3)
+    y -= 0.086
+fig.text(0.04, 0.275, 'Ograničenja', fontsize=14, fontweight='bold', color=INK)
+lims = ['Stenogrami su privremeni (neredigovani, neautorizovani); izmene u autorizovanoj verziji nisu obuhvaćene.',
+        'Slepe provere (400 rečenica, 150 segmenata, 100 emocija) označio je veliki jezički model pre uvida u predviđanja, ne ljudski anotator; one mere doslednost, ne tvrdu tačnost.',
+        'Vučić daje 51 % reči: ukupni udeli bloka AV zapravo opisuju njega; AV bez Vučića je blaži (ljutnja/prezir 59 % umesto 76 %).',
+        'Blok „Manjinske liste“ i „Nepoznato“ su mali (207 i 6 rečenica); pripadnost Tandira i Tasić Knežević izvedena iz glasanja i govora [verovatno].']
+fig.text(0.04, 0.252, '\n'.join('• ' + '\n   '.join(textwrap.wrap(l, 175)) for l in lims), fontsize=11.5, color=INK2, va='top', linespacing=1.35)
+save(fig, 9)
+print('SVE OK')

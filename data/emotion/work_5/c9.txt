@@ -1,0 +1,37 @@
+g01733 anger d
+g01734 contempt d
+g01735 none
+g01736 none
+g01737 contempt d
+g01738 anger i d
+g01739 anger d
+g01740 none
+g01741 anger d
+g01742 none
+g01743 anger d
+g01744 anger d
+g01745 contempt s d
+g01746 anger
+g01747 none
+g01748 contempt s i d
+g01749 contempt i d
+g01750 contempt d
+g01751 contempt s d
+g01752 anger d
+g01753 anger d
+g01754 anger d
+g01755 anger d
+g01756 contempt s d
+g01757 none d
+g01758 hope
+g01759 none
+g01760 none
+g01761 none
+g01762 none
+g01763 none
+g01764 none
+g01765 none
+g01766 none
+g01767 anger d
+g01768 none
+g01769 contempt d

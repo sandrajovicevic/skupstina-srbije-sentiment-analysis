@@ -1,0 +1,35 @@
+g00708 none
+g00709 none
+g00710 none
+g00711 contempt
+g00712 anger d
+g00713 contempt s i d
+g00714 contempt s
+g00715 contempt s d
+g00716 contempt s d
+g00717 anger d
+g00718 contempt s i d
+g00719 contempt i d
+g00720 none
+g00721 none
+g00722 anger d
+g00723 anger d
+g00724 none
+g00725 none
+g00726 none
+g00727 none
+g00728 gratitude
+g00729 contempt s
+g00730 fear
+g00731 none
+g00732 fear
+g00733 pride
+g00734 none
+g00735 contempt
+g00736 none
+g00737 contempt d
+g00738 contempt d
+g00739 contempt d
+g00740 none
+g00741 none
+g00742 none

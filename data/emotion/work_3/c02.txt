@@ -1,0 +1,35 @@
+g00743 none
+g00744 contempt d
+g00745 contempt d
+g00746 none
+g00747 contempt d
+g00748 contempt d
+g00749 contempt d
+g00750 contempt s d
+g00751 anger d
+g00752 contempt s d
+g00753 contempt i d
+g00754 contempt s d
+g00755 contempt s d
+g00756 anger d
+g00757 anger d
+g00758 contempt s d
+g00759 anger d
+g00760 anger d
+g00761 anger d
+g00762 contempt s d
+g00763 anger d
+g00764 contempt s i d
+g00765 contempt s d
+g00766 contempt s d
+g00767 anger d
+g00768 contempt d
+g00769 contempt s d
+g00770 contempt s d
+g00771 none
+g00772 none
+g00773 none
+g00774 none
+g00775 none
+g00776 none
+g00777 none

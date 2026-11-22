@@ -14,5 +14,9 @@
  "BAAI/bge-m3": {
   "sha": "5617a9f61b028005a4858fdac845db406aefb181",
   "path": "/root/.cache/huggingface/hub/models--BAAI--bge-m3/snapshots/5617a9f61b028005a4858fdac845db406aefb181"
+ },
+ "te-sla/serbian-emotion-teslaxlm": {
+  "sha": "3be268fae557df0a258150207813d993dc9551a2",
+  "path": "/root/.cache/huggingface/hub/models--te-sla--serbian-emotion-teslaxlm/snapshots/3be268fae557df0a258150207813d993dc9551a2"
  }
 }

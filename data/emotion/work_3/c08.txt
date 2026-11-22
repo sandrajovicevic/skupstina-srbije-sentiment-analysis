@@ -1,0 +1,35 @@
+g00953 contempt s i d
+g00954 contempt d
+g00955 anger d
+g00956 anger d
+g00957 gratitude
+g00958 none
+g00959 none
+g00960 none
+g00961 contempt d
+g00962 contempt d
+g00963 none
+g00964 contempt d
+g00965 contempt s d
+g00966 anger d
+g00967 contempt d
+g00968 contempt d
+g00969 pride
+g00970 contempt s d
+g00971 contempt s d
+g00972 fear d
+g00973 contempt s d
+g00974 contempt d
+g00975 contempt d
+g00976 contempt d
+g00977 anger d
+g00978 anger d
+g00979 anger d
+g00980 anger d
+g00981 contempt d
+g00982 anger d
+g00983 anger d
+g00984 contempt d
+g00985 contempt s d
+g00986 contempt d
+g00987 contempt s d

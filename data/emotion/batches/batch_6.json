@@ -1,0 +1,2480 @@
+[
+{
+"id": "g01770",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Ja molim narodne poslanike da ne dobuju dok se iznose… Molim vas, nemojte dobacivati."
+},
+{
+"id": "g01771",
+"speaker": "Biljana Pantić Pilja",
+"kind": "upadica iz klupe",
+"day": 3,
+"text": "Ovo je zloupotreba."
+},
+{
+"id": "g01772",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Nije. Molim vas, nemojte dobacivati."
+},
+{
+"id": "g01773",
+"speaker": "Biljana Pantić Pilja",
+"kind": "upadica iz klupe",
+"day": 3,
+"text": "Ovo je replika. Nije povreda Poslovnika. Izrecite opomenu."
+},
+{
+"id": "g01774",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Nije. Povreda je Poslovnika. Naglasio sam to."
+},
+{
+"id": "g01775",
+"speaker": "Aleksandar Vučić",
+"kind": "upadica iz klupe",
+"day": 3,
+"text": "Inače mu je isteklo vreme."
+},
+{
+"id": "g01776",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Zato što sam mu dao reč dok ste vi aplaudirali. Molim vas. Molim vas, isteklo je vreme zato što sam mu dao reč dok ste mu vi aplaudirali i tako je isteklo vreme. Molim da se poslaniku Feđi Dimoviću da ponovo vreme po povredi Poslovnika."
+},
+{
+"id": "g01777",
+"speaker": "Feđa Dimović",
+"kind": "govor",
+"day": 3,
+"text": "Vratite mi vreme. To što oni tapšu i ometaju…"
+},
+{
+"id": "g01778",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Prijavite se ponovo."
+},
+{
+"id": "g01779",
+"speaker": "Vladimir Balać",
+"kind": "upadica iz klupe",
+"day": 3,
+"text": "Nije ovo pijaca. Ne može malo replika, malo Poslovnik. Niko ga nije ni pomenuo."
+},
+{
+"id": "g01780",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Mi smo danas imali priču o pijaci dosta. Molim vas da to ne komentarišemo. Narodni poslanik Feđa Dimović ima povredu Poslovnika."
+},
+{
+"id": "g01781",
+"speaker": "Feđa Dimović",
+"kind": "govor",
+"day": 3,
+"text": "Ja apelujem na to da se poslanicima ovde ne obraćamo ovde direktno…"
+},
+{
+"id": "g01782",
+"speaker": "Aleksandar Mirković",
+"kind": "upadica iz klupe",
+"day": 3,
+"text": "Koji član?"
+},
+{
+"id": "g01783",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Rekao je koji član. Rekao je malopre."
+},
+{
+"id": "g01784",
+"speaker": "Feđa Dimović",
+"kind": "govor",
+"day": 3,
+"text": "… i da ne pominjemo članove porodica jer bi moglo mnogo toga da se kaže o članovima porodica poslanika koji se nalaze sa leve strane i o njihovoj umešanosti u organizovani kriminal. Upravo ono o čemu je danas ovde govorio i naš šef poslaničkog kluba."
+},
+{
+"id": "g01785",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Upozoravam vas, narodni poslaniče, upozoravam vas da vodite računa o tome šta pričate."
+},
+{
+"id": "g01786",
+"speaker": "Feđa Dimović",
+"kind": "govor",
+"day": 3,
+"text": "Neprimereno obraćanje narodnim poslanicima direktno dok je ovde sedeo predsedavajući Stojan Radenović koji nije učinio ništa da uvede disciplinu među ove ljude koji su od ovog visokog doma napravili hajdučku pećinu. Čuli smo da sam ja nekakav briselski sindikat, iako su ovde ljudi koji su potpisali Briselski sporazum i učinili akt veleizdaje zajedno za Dačićem i predali sve institucije srpske države na Kosovu i Metohiji i oni se usuđuju da za nekoga kaže da je briselski sindikat. Nije to ništa. Oni su mene i tokom kampanje nazivali i ustašom i zagrebačkim sindikatom. Njihovi botovi na društvenim mrežama su pretili, vređali moju decu od pet i od dve godine, nazivali ih ustašama, prostitutkom itd. moju ćerku Olgu."
+},
+{
+"id": "g01787",
+"speaker": "Feđa Dimović",
+"kind": "govor",
+"day": 3,
+"text": "Ljudi čiji predsednik nije smeo na bošnjačkoj televiziji da kaže da se u Jasenovcu desio genocid. Pa pitam – da li sada mislite da se u Jasenovcu desio genocid…"
+},
+{
+"id": "g01788",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Vreme."
+},
+{
+"id": "g01789",
+"speaker": "Feđa Dimović",
+"kind": "govor",
+"day": 3,
+"text": "… ili to ne smete i dalje da kažete? Završavam. Ja ne bih…"
+},
+{
+"id": "g01790",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Oduzeo sam vam reč zato što probili vreme. Reč ima narodni poslanik, gospodin Vučić."
+},
+{
+"id": "g01791",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Vi, uvaženi gospodine Čupiću, prethodnog govornika niste opomenuli iako je izgovarao najteže laži i najgore klevete. Inače, gospodine muzičar neuspešni, za razliku od uspešnog …"
+},
+{
+"id": "g01792",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Ja sam gospodina Dimovića upozorio. Sad upozoravam i vas."
+},
+{
+"id": "g01793",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Nemojte da me opominjete. Nemojte da me opominjete i nemojte da me prekidate."
+},
+{
+"id": "g01794",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Dakle, upozorio sam i vas i gospodina Dimovića. Dakle, ista mera na diskvalifikaciju. Dakle, nisam opominjao ni njega, neću sada ni vas. Dakle, upozorio sam njega. Sad upozoravam vas."
+},
+{
+"id": "g01795",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Nemojte da me prekidate. Je l' mogu da vas zamolim samo da me pustite? Ljudi, ljudi, je l' mogu da vas zamolim da me pustite da govorim? Samo nešto da vam kažem. Pustili ste da govori o našim porodicama kao članovima organizovane kriminalne grupe, a vi ste kriminalci, čisti, nepatvoreni."
+},
+{
+"id": "g01796",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Pravi kriminalci. I sve vreme lažete i obmanjujete javnost. Sve vreme. Vidite, rekao je da nisam smeo da kažem da je u Jasenovcu genocid. Ja sam to rekao sa govornice Ujedinjenih nacija."
+},
+{
+"id": "g01797",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Rekao sam da je u Jasenovcu genocid. Moji preci su stradali nadomak Jasenovca. Sram vas bilo, meni ćete da držite lekcije. Moj otac nije video svog oca jer su ga ustaše ubile. Rođen ovde jer su mu majku proterali preko Drine, pa su je prebacili, rođen u školi između Svilajnca i Despotovca."
+},
+{
+"id": "g01798",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Pa ćete meni da držite predavanja o patriotizmu? Vi ćete da mi pričate da je Briselski sporazum veleizdaja. Dobro je da ljudi u Evropi čuju o čemu vi pričate. Videćemo šta ćete da uradite sa Kosovom i Metohijom. Mnogo je važno da kažete uzgred Briselski sporazum je potpisao Ivica Dačić, ne ja."
+},
+{
+"id": "g01799",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Ali, ni to nije problem. Evo, ja sam bio saglasan sa tim jer je to bilo najmanje loše u tako i tolio teškom trenutku. A sačekaćemo vas da vidimo šta ćete od Kosova da nam ostavite. Jer ovde sedite vas 80 koji ste bili u režimu koji je doprineo da 85 zemalja prizna nezavisno Kosovo, a Vučić je doprineo da 28 zemalja odprizna nezavisnost Kosova. U tome je razlika između vas i nas."
+},
+{
+"id": "g01800",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Izvinjavam se, ja sam vama dopustio repliku u iznosu od dva i po minuta. Dakle, da ne biste vi zloupotrebili to što ste predlagač i odgovarali gospodinu Dimoviću deset minuta…"
+},
+{
+"id": "g01801",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Ali ja se nisam javio za repliku."
+},
+{
+"id": "g01802",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Dakle, ja se nisam mešao dva i po minuta, a sada vas molim da se vratite na tačku dnevnog reda ako se javljate kao predlagač."
+},
+{
+"id": "g01803",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Molim vas, samo da razumete."
+},
+{
+"id": "g01804",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Molim vas, ne mogu da čujem gospodina Vučića od vas."
+},
+{
+"id": "g01805",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "On se prvo javio za repliku pa za Poslovnik i meni to nije smetalo. Ništa mu nisam ni dobacio. Ja volim ovakve diskusije. Ja uživam u ovome, ovo je parlament. Ja uživam u ovome."
+},
+{
+"id": "g01806",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Konačno smo krenuli sa argumentacijom. Ja sam rekao da sam bio diktator. Pazite, ničim ga nisam uvredio. Rekao sam da sam bio diktator, iako su njihovi najbliži bili na najvišim funkcijama u vreme diktatora. A onda se on javio, pošto nije znao šta će drugo, bez ijednog dokaza, bez ičega, bez ijedne reči."
+},
+{
+"id": "g01807",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Ponavljaju kao Paja Patak ono što pročitaju na „Nova S“, N1, RTS i ostalim lažovizijama, kako god možete da ih nazivate, lažnim medijima, nije ni važno, ono što ste ponavljali celu kampanju. Govorili ste svi vi, govorite o nekim uvredama šta je ko govorio i stalno sebe predstavljali kao žrtvu. Šta ste vi izgovarali o mojoj ćerki? Šta se izgovarali o mom sinu?"
+},
+{
+"id": "g01808",
+"speaker": "Feđa Dimović",
+"kind": "upadica iz klupe",
+"day": 3,
+"text": "Ja nisam."
+},
+{
+"id": "g01809",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Ma jeste, vi ste izgovarali i pevali najpogrdnije pesme o meni. U koje god mesto da ste otišli pevali ste najpogrdnije pesme, a uvređeni ste strašno što sam vam rekao da vam je brat direktor. Strašna stvar. Strašna stvar. Umesto da kažete hvala što ste bili pošteni pa to uradili."
+},
+{
+"id": "g01810",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "I nešto vam je smešno i opet mi dobacujete, samo što to predsedavajući neće da vidi. Vratite se tamo u, kako se zove to, Braće Jugovića. Po ceo dan čovek samo gleda da zove parking servis da sklanja kola. To vam najbolje pristaje, da vam iskreno kažem, i toga se držite, nemojte politikom. Da se vratim na ono što je važno, zbog čega sam se javio."
+},
+{
+"id": "g01811",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Dakle, ustanovili smo ko se bavi organizovanim kriminalom, ustanovili smo ko je čuvao Kosovo a ko ga nikad neće čuvati, ustanovili smo ko je lagao oko Jasenovca. Te smo tri stvari večeras uspešno razrešili. E, sad, idemo dalje. Ono što je veoma važno, to je da vas još jednom zamolim da razmislite samo da date predstavnicima manjinskih stranaka jedno potpredsedničko mesto. Biće lekovito, biće blagorodno, a mi ćemo da se ponašamo kao da smo i mi time nešto dobili, iako nama baš ništa niste omogućili, ne da dobijemo, nego samo da budemo predstavljeni onako kako ste dužni da učinite u skladu sa pravnom praksom, u skladu sa tradicijom, običajnim pravom i u skladu sa svim onim što demokratija prihvata."
+},
+{
+"id": "g01812",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Dakle, samo smo vam to tražili i ništa više. Hvala vam još jedanput što ste me saslušali. Nemojte da se jedite. Jedino što sam vas molio, to je da mi ne šaljete srca i poljupce. Ja to nisam naučio od muškaraca, da vam iskreno kažem."
+},
+{
+"id": "g01813",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "To što vi vičete – Vučiću pederu, ja sam to slušao 12 godina, ali moram sve da razočaram, nisam od te vaše fele. Šta da radim, ne ide mi. Šta ću. Hvala vam najlepše."
+},
+{
+"id": "g01814",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Povreda Poslovnika, narodni poslanik Dejan Šoškić."
+},
+{
+"id": "g01815",
+"speaker": "Dejan Šoškić",
+"kind": "govor",
+"day": 3,
+"text": "Hvala lepo. Povreda Poslovnika, član 109 – opomena se izriče narodnom poslaniku koji govori pre nego što je zatražio i dobio reč, ako prekida govornika u izlaganju ili dobacuje, odnosno ometa govornika. Videli smo najmanje 20 ljudi ovde koje je povredilo Poslovnik i zaslužilo da dobije opomenu. Znači, molim da se primenjuje Poslovnik o radu jer sa ovakvim ponašanjem i neprimenom Poslovnika rasipamo resurse i trošimo vreme. Takođe, imali smo ovde više puta član 106 – govornik može da govori samo o tački dnevnog reda o kojoj se vodi pretres."
+},
+{
+"id": "g01816",
+"speaker": "Dejan Šoškić",
+"kind": "govor",
+"day": 3,
+"text": "Dakle, moramo primenjivati Poslovnik. Molim predsedavajućeg da to radi strožije. Hvala vam."
+},
+{
+"id": "g01817",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Izvinite, ne može povreda Poslovnika, prvo ste se vi javili. Narodni poslanik Aleksandar Vučić."
+},
+{
+"id": "g01818",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Pokušavam da razumem poziciju. Neverovatno je kako ljudi sve što sebi oproste onom drugom neće da oproste. Jutros je kašljalo vas oko 100, 120. Niste se setili da je bilo potrebno da neko izrekne opomenu, ko god da je predsedavao u tom trenutku. Malopre su dok sam ja govorio meni dobacivali."
+},
+{
+"id": "g01819",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Ja sam odgovorio na dobacivanja. Niti sam vama sada dobacivao, niti bilo kome drugom, kao što znate. Samo da vas zamolim da svojim komesarskim istupima, u kojima mora da bude ovako – trošimo resurse, trošimo ovo, demokratija je najvažniji resurs, a opomene i izbacivanje je rušenje demokratije. To onda ugrožava i sve druge resurse. Samo da čujete i drugačije mišljenje po veoma važnom pitanju."
+},
+{
+"id": "g01820",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "To je mnogo važnije nego da nekoga opomenete od ljudi koji sede ceo dan i koji naravno da su nervozni zbog toga što su dobijali opomene i zbog toga što im neko uskraćuje mogućnost da govore. Nastavite da kašljete, mene ne dekoncentrišete ni najmanje. Nikakav problem sa tim nemam, navikao sam na sve to i nastavićemo to da radimo. Da zamolim samo naše ljude da bez preke potrebe ne intervenišemo po Poslovniku, osim ako ste, naravno, nešto posebno zapazili, da ne zabranjujem nikome. Da im ne ukidamo resurse, pošto se spremaju, za tri dana će da formiraju Vladu, pa žure večeras da završe što je moguće pre."
+},
+{
+"id": "g01821",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Samo gledajte koliko će da traje to formiranje. Hvala vam najlepše."
+},
+{
+"id": "g01822",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Povreda Poslovnika, reč ima narodni poslanik Milovan Drecun."
+},
+{
+"id": "g01823",
+"speaker": "Milovan Drecun",
+"kind": "govor",
+"day": 3,
+"text": "Gospodine predsedniče Narodne skupštine, član 108. stav 2 – zbog povrede reda na sednici predsednik Narodne skupštine može da izrekne mere. Zašto niste izrekli meru poslaniku koji je kompletnu poslaničku grupu „Aleksandar Vučić – Srbija pobeđuje“ i sve naše porodice kriminalizovao? Ja sam Milovan Petra Markova Drecun, iz Ljubotinjskoga plemena, do časti i obraza držimo više no do života. Onaj ko pljune na moju porodicu moraće da snosi posledice. Vi ste bili dužni da zaštite čast i obraz nas poslanika i naših porodica."
+},
+{
+"id": "g01824",
+"speaker": "Milovan Drecun",
+"kind": "govor",
+"day": 3,
+"text": "Zašto niste to učinili?"
+},
+{
+"id": "g01825",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Ne delim vaše mišljenje. Da li želite da se izjasnimo?"
+},
+{
+"id": "g01826",
+"speaker": "Milovan Drecun",
+"kind": "upadica iz klupe",
+"day": 3,
+"text": "Ne treba."
+},
+{
+"id": "g01827",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Dobro. Sledeći govornik je Risto Kostov."
+},
+{
+"id": "g01828",
+"speaker": "Risto Kostov",
+"kind": "govor",
+"day": 3,
+"text": "Zahvaljujem. Poštovani građani Republike Srbije, dame i gospodo narodni poslanici, uvaženi predsedniče Parlamenta, nisam ni mogao da sanjam, verujte mi, da će danas Srbija imati ozbiljne šanse da uđe u Ginisovu knjigu rekorda, a evo kako. Nađite mi jednu parlamentarnu demokratiju u Evropi, pa i u celom svetu, a možete i parlamentarnu monarhiju u kojoj jedna politička opcija koja nije osvojila na izborima apsolutno sve glasove građana ima u predsedništvu ono što vi želite, što predlažete da uradite, svih šest potpredsednika. Mislim da vam to nije dobra varijanta. Ja vas najlepše molim da preispitate."
+},
+{
+"id": "g01829",
+"speaker": "Risto Kostov",
+"kind": "govor",
+"day": 3,
+"text": "Mislim da ste jednom rekli da će biti više potpredsednika, a da se pre toga vratite onom normalnom. To je suštinski problem, nije metodološki. Vi niste znali, pa niste pozvali ili neko nije došao. Morali ste da održite konsultacije. Za mene je podjednako važno pitanje ono što je postavio gospodin Jovanov – sa kim ste imali konsultacije, ali podjednako je bitno i sa kim ste imali i zašto niste pozvali predstavnike, ljude koji predstavljaju 1.730.000 glasova."
+},
+{
+"id": "g01830",
+"speaker": "Risto Kostov",
+"kind": "govor",
+"day": 3,
+"text": "Vi ste povredili te ljude koji su glasali za ovu političku opciju. Na početku, ako dopuštate, nadam se da ste svesni da vas gleda nekoliko stotina hiljada gledalaca i da smo mi sada modeli ponašanja i model, obrazac kako se pravilno koristi srpski jezik. Na početku ste rekli, kada ste pitali da li će se neko obratiti ispred predlagača, kada bismo to preveli, na primer, da li, ako se obraćate u ime Saobraćajnog fakulteta, da li ćete reći da ćete se obratiti ispred Saobraćajnog fakulteta, pa ćete morati fizički da odete ispred Saobraćajnog fakulteta da se obratite. Dakle, u ime. Ja vas molim da to koristite ubuduće – u ime grupe ili u ime predlagača."
+},
+{
+"id": "g01831",
+"speaker": "Risto Kostov",
+"kind": "govor",
+"day": 3,
+"text": "Kada su potpredsednici u pitanju, kada ih izaberemo, izaberete, kada neko od tih potpredsednika uđe u jednu od beogradskih osnovnih škola u Braće Jerković, na stepenicama, na frontalnom delu moći će da pročita sledeće – nije teško reći „hvala“, „molim“, „izvoli“ i „izvini“. A mi već tri dana čekamo da uputite izvinjenje, jako je lepo što je gospodin Hubač i što ste vi pola koraka napravili, ali nikako da napravite onu drugu polovinu i da kažete „izvini“ Lidiji Vukićević za ono što se dogodilo. Sad ću vam reći zašto je to bitno. Juče na Novoj televiziji u prepodnevnim satima pustili su jednu gospođu, emitovan je jedan kratak prilog u kojem ona kaže – jedna naša saborkinja, još je ovako navela, nije članica SNS-a, u afektu je polila jogurtom kandidatkinju za narodnu poslanicu, a mi smo došli da je podržimo. Da je čula vaše izvinjenje, ja verujem da ne bi takvu izjavu, a to utiče, naravno, na javno mnjenje i na dijalog o kome je pre dva dana takođe pomenuti profesor govorio."
+},
+{
+"id": "g01832",
+"speaker": "Risto Kostov",
+"kind": "govor",
+"day": 3,
+"text": "Da bismo imali taj dijalog mora da postoji međusobno poverenje, da reči budu birane, da taj dijalog mora da bude učtiv, kulturan, konstruktivan, argumentovan, u interesu građana Srbije. A mi smo pre nekoliko dana doživeli da nas profesor, ne moram da pominjem njeno ime, svi ste čuli, nazvao celu ovu grupu ljudskom bedom. To je nedopustivo. Ja znam za „Bedu filozofije“, Karl Marks je 1847. godine izdao to delo u kome govori, kritikuje Prudonov koncept ekonomije. I ako dozvolite, na kraju, nadam se da ćete mi dopustiti da kažem, nije to sasvim lično, videćete o čemu ću vrlo kratko govoriti."
+},
+{
+"id": "g01833",
+"speaker": "Risto Kostov",
+"kind": "govor",
+"day": 3,
+"text": "Ja sam pravoslavni Makedonac. Beskrajno sam srećan što je posle nekoliko decenija Srpska pravoslavna crkva priznala Makedonsku pravoslavnu crkvu i što Makedonija i Srbija nemaju nijedno otvoreno pitanje. Zato molim, u stvari zahtevam, zašto da molim, zahtevam da niko, pogotovu koji se bavi politikom, ne vređa ni čelnike Srpske pravoslavne crkve ni Srpsku pravoslavnu crkvu. Toliko od mene. Srbija pobeđuje."
+},
+{
+"id": "g01834",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Zahvaljujem se. Sledeći govornik je Uroš Radulović."
+},
+{
+"id": "g01835",
+"speaker": "Uroš Radulović",
+"kind": "govor",
+"day": 3,
+"text": "Gospodine predsedniče, dame i gospodo narodni poslanici, učestvujemo u ovoj raspravi i ova rasprava je istorijska, po svemu sudeći, jer se nikada nije odvijala, zato što za ovu tačku dnevnoga reda uvek se glasalo jednoglasno od strane svih narodnih poslanika. U čitavu ovu diskusiju i raspravu uveli ste nas jednom odlukom koja zaista tako deluje da će do toga doći. O čemu se, naime, radi? Ja čitavo svoje ovo izlaganje moram da temeljim na jednoj pretpostavci, zato što nemamo jasan stav Skupština je podređena odluci plenuma, a ja svakako onda moram da pretpostavljam šta je to odluka plenuma. A odluku plenuma mogu da pretpostavim samo na osnovu svega onoga što smo imali prethodnih dana mogućnost da vidimo, od ulaznog linča onoga dana kada je konstitutivna sednica počela, kada su vaše pristalice napale i fizički maltretirale našu koleginicu Lidiju Vukićević, do onoga dana kada zaista tog prvog dana Aleksandar Vučić je maestralno učinio jednu dominaciju na tom prvom danu i onda ste prenos te sednice sa Prvog programa prebacili na Drugi program Radio-televizije Srbije i potom sa svim ovim opomenama koje ovde imamo mogućnost da čujemo od vas."
+},
+{
+"id": "g01836",
+"speaker": "Uroš Radulović",
+"kind": "govor",
+"day": 3,
+"text": "Dakle, ja očekujem da je odluka plenuma, kao podtekovine totalitarnog režima, da svih šest potpredsednika Narodne skupštine pripadnu onome što je plenum odlučio, ne dajući mogućnost predstavnicima ni manjina ni opozicije da u tome učestvuju. Čini mi se da je zapravo i iz tog straha šta će plenum odlučiti i svih onih sedam-osam opomena koje ste dali, da ne biste bili previše meki, nakon određenog vremena to ste korigovali, ali nećemo vam mi biti problem, jer mi se borimo za svaki sat one diskusije i za svaki minut na koji imamo pravo. Problem će vam biti, na primer, Šoškićevo izlaganje za… Ja samo govorim šta će biti problem."
+},
+{
+"id": "g01837",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Molim vas da se ne obraćate direktno. Molim vas."
+},
+{
+"id": "g01838",
+"speaker": "Uroš Radulović",
+"kind": "govor",
+"day": 3,
+"text": "Ne obraćam se direktno, ja saopštavam vama. Gde će to biti problem? Zato što je on video tu mekoću i sada, želeći da sutra učestvuje u izvršnoj vlasti, on želi da pokaže svoju oštrinu i to kako bi on bio oštar prema predstavnicima Srpske napredne stranke, ne bi li sutradan bio ministar, to je sasvim očigledno. Ja se moram prepustiti svojoj intuiciji političkoj, jer ja zaista ovde od vas ne mogu da čujem stav, jer nijedan od predstavnika većine ovde nije se prijavio za diskusiju po ovoj tački. Vratiću se sada samo na ono što je zaista tema, a to je izbor potpredsednika Narodne skupštine i na izlaganje uvažene koleginice Štimac."
+},
+{
+"id": "g01839",
+"speaker": "Uroš Radulović",
+"kind": "govor",
+"day": 3,
+"text": "Dve stvari koje je ona tu saopštila zaparale su mi uši. Ona je rekla za samo jednog potpredsednika koga predlažete da dolazi iz Sandžaka, ne navodeći iz kog sandžaka dolazi. On dolazi iz Novopazarskog sandžaka, kao što koleginica koja je predlagala potpredsednike dolazi iz Zvorničkog sandžaka Bosanskog pašaluka. Nije navela za ostale potpredsednike iz kojih sandžaka dolaze. I još je drugi problem u tome jer je to zaista na dva nivoa problematično, zato što se radi o uređenju iz vremena otomanske imperije, a Srbija se danas deli na autonomne pokrajine, na okrugu i na opštine, tj. gradove."
+},
+{
+"id": "g01840",
+"speaker": "Uroš Radulović",
+"kind": "govor",
+"day": 3,
+"text": "To je mogla da navede iz koga grada dolazi ili je bar mogla da navede iz kojih sandžaka dolaze ostali predlozi za potpredsednike Skupštine. Ono što je drugo ovde problematično u njenom izlaganju, ona je navela raznolikost. Može se raditi o geografskoj raznolikosti, o polnoj raznolikosti, o strukovnoj eventualno raznolikosti ali se ne može raditi o političkoj raznolikosti, a Narodna skupština je par ekselans politički organ. Ne postoji tu politička raznolikost, koleginice. To je ono što treba ovde da imate u vidu, najpre političku raznolikost ukoliko se zaista zalažete za demokratiju."
+},
+{
+"id": "g01841",
+"speaker": "Uroš Radulović",
+"kind": "govor",
+"day": 3,
+"text": "Uprkos svemu, uprkos želji da nas ućutkaju ovde, da se ne čujemo ni u medijima, da se ne čujemo ni ovde i da bivamo pominjani ja ću na sve to većini odgovoriti jednim evanđelskim citatom, jer sam čuo da i vi praktikujete da ih koristite: „Ako vi zaćutite kamenje će progovoriti i zato mi nećemo zaćutati. Srbija pobeđuje."
+},
+{
+"id": "g01842",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Povreda Poslovnika, reč ima narodni poslanik Dejan Šoškić."
+},
+{
+"id": "g01843",
+"speaker": "Dejan Šoškić",
+"kind": "upadica iz klupe",
+"day": 3,
+"text": "Replika."
+},
+{
+"id": "g01844",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Replika, oprostite."
+},
+{
+"id": "g01845",
+"speaker": "Dejan Šoškić",
+"kind": "govor",
+"day": 3,
+"text": "Ja ću zamoliti kolege poslanike da se ne bave čitanjem mojih misli, ja sam dovoljno sposoban sam da ih izrazim. Takođe bih vas podsetio, gospodine poslaniče, da je i vaša, kao što je i moja dužnost, da se zalažemo za puno poštovanje Poslovnika o radu Narodne skupštine Republike Srbije, jer imamo odgovornost prema efikasnom radu ovog doma, da se ne bavimo jeftinom propagandom, a posebno ne čitanjem misli. Niste vi ovde izabrani da bilo kome čitate misli, nego radite u skladu sa Ustavom, zakonima i Poslovnikom o radu i da se držite tačke dnevnog reda."
+},
+{
+"id": "g01846",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Molim vas. Gospodine Šoškiću, molim vas da smanjite ton. Upozoravam vas. Pre replike ima reč narodni poslanik gospodin Vučić."
+},
+{
+"id": "g01847",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Zanimljivo je da su neki ljudi danas mnogo nervozni i da moraju da viču, da prete, upiru prstom. Niko ne razume zbog čega. Ja imam jedno važno pitanje i ustaću zbog toga jer mislim da je veoma bitna tema, možda najvažnija za danas i govori o stanju ove institucije. Naime, uvaženi gospodine Čupiću, molim vas da me saslušate i meni ne smeta to što pijete vodu. Ja imam neki problem, očigledno, zdravstveni."
+},
+{
+"id": "g01848",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Pet flaša sam popio i dalje mi se pije voda. Da li je šećer koji nikada nisam imao, ne znam ni sam šta je, tako da slobodno pijte vodu meni ne smeta, što je kršenje Poslovnika. Nadam se da vam vaša koleginica neće zameriti. Dakle, molim vas, nešto što je važno, što smo danas videli i što ne sme da se dogodi, te vas molim da jednu odluku promenite. Naime, gospodin Samir Tandir."
+},
+{
+"id": "g01849",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Sada ću vam citirati njega i gospodina koji pripada Studentskoj listi. Samir Tandir je rekao: „šta je stav kandidata za potpredsednike kada Radoje Zvicer, vođa najozbiljnije kriminalne grupe u regionu, kaže – pozdravljam demokratske promene u Srbiji? Šta je vaš stav? Hvala poštovane kolege“. Za to ste mu dali opomenu."
+},
+{
+"id": "g01850",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Koliko god nisam saglasan, jer nisam video razlog. Bilo je potpuno besmisleno. Možda ste želeli da izbacite takve priče iz ovog visokog doma, iako je na njima insistirao vaš šef poslaničke grupe. Međutim, malopre ovaj gospodin, koji mi je slao srca, mene prekidao tokom izlaganja, rekao i nazvao, želeći da govori o mojoj porodici, pa se onda setio da bi to bilo direktno obraćanje, pa je nazvao sve naše porodice pripadnicima organizovane kriminalne grupe. Ja vas molim, to je stostruko, ne stostruko, hiljadu puta teže od onoga što je izgovorio Samir Tandir."
+},
+{
+"id": "g01851",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Samiru Tandiru ste dali opomenu, ovom čoveku niste. Ili je zaslužio samo ovaj čovek opomenu, muzičar, ili nije niko. Ja sam saglasan, nemam problem sa tim, jer ja ne bežim od tih rasprava. On je meni dao priliku da ja njima odgovorim. Ja to volim."
+},
+{
+"id": "g01852",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Meni ne smeta to što je on mene optužio, jer ja to slušam svaki dan. Te laži sam slušao celu vašu kampanju i nisam imao priliku da odgovaram, jer kao neko ko je vodio državu uvek morate da budete fini, pristojni, da vodite računa i da ne odgovarate na budalaštine. Ovde mi je prilika, makar i na gluposti da odgovorim, politički mi pomaže. Te vas molim da povučete odluku. Ako nećete da povučete odluko o Milošu Stojkoviću, koji je rekao istinu o šefu vaše poslaničke grupe, ali je možda rekao na plahovitiji način, nemojte da povlačite odluku o meni."
+},
+{
+"id": "g01853",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Nemam problem, nek mi ostane opomena zato što sam rekao da niste isposnik. Zamislite, teških reči što sam izgovorio da niste isposnik kao što su vas predstavljali. Pokažite mi negde u Parlamentu bilo koje zemlje na svetu da se zbog toga dobija opomena. Ali, ili ovaj čovek mora da dobije opomenu ili da obrišete opomenu Samiru Tandiru. I siguran sam da bi se svi ovde sklonili, jer činjenice o tome govore."
+},
+{
+"id": "g01854",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Ne možete da kaznite čoveka koji je pitao šta je njihovo mišljenje, o stavu nekoga, a da ne kaznite onoga koji je optužio porodice, sve porodice članova jedne poslanike grupe da pripadaju organizovanoj kriminalnoj grupi. Te vas molim da učinite taj napor, zato što sve drugo bi nas vodilo u arbitrernost, vodilo bi nas u proizvoljnost, vodilo bi nas u donošenje odluka kako vam padne na pamet. Ovo su stvari egzaktne. Ako hoćete, mi ćemo za pet minuta dobiti stenogram njegovih reči. Imate već stenografske beleške Samira Tandira, te vas molim da to sami pogledate i da posle toga donesete odluku."
+},
+{
+"id": "g01855",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Hvala vam što ste nas saslušali."
+},
+{
+"id": "g01856",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Imamo repliku. Reč ima Uroš Radulović."
+},
+{
+"id": "g01857",
+"speaker": "Uroš Radulović",
+"kind": "govor",
+"day": 3,
+"text": "Gospodine predsedavajući, dame i gospodo narodni poslanici, gospodin Šoškić mi se lično obraćao i vikao je na mene i to nije u skladu sa Poslovnikom. Ali, moram da kažem nešto – nije me uplašio. Može da ih bude ovde ne 140, može ih biti 240 i opet neću da se uplašim, zato što to što govorim to očigledno jeste istina koja je njega zabolela."
+},
+{
+"id": "g01858",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Povreda Poslovnika, reč ima narodna poslanica Vera Radović."
+},
+{
+"id": "g01859",
+"speaker": "Vera Radović",
+"kind": "govor",
+"day": 3,
+"text": "Poštovani predsedniče Narodne skupštine, prijavljujem povredu Poslovnika po članu 106. stav 1 – Govornik može da govori samo o tački dnevnog reda o kojoj se vodi pretres. Predstavnik predlagača Izborne liste Aleksandar Vučić – studenti pobeđuju…"
+},
+{
+"id": "g01860",
+"speaker": "Aleksandar Mirković",
+"kind": "upadica iz klupe",
+"day": 3,
+"text": "Šta je ovo?"
+},
+{
+"id": "g01861",
+"speaker": "Vera Radović",
+"kind": "govor",
+"day": 3,
+"text": "Izvinjavam se, Aleksandar Vučić – studenti pobeđuju, ali koje su studenti pobedili."
+},
+{
+"id": "g01862",
+"speaker": "Aleksandar Mirković",
+"kind": "upadica iz klupe",
+"day": 3,
+"text": "Na šta ovo liči?"
+},
+{
+"id": "g01863",
+"speaker": "Vera Radović",
+"kind": "govor",
+"day": 3,
+"text": "Svoje vreme…"
+},
+{
+"id": "g01864",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Ja se izvinjavam, upozoravam vas da poslaničku grupu opozicije nazivate pravim imenom."
+},
+{
+"id": "g01865",
+"speaker": "Vera Radović",
+"kind": "govor",
+"day": 3,
+"text": "Rekla sam pravo ime. Svoje vreme koristim…"
+},
+{
+"id": "g01866",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Niste rekli. Niste rekli, Vera. Aleksandar Vučić – Srbija pobeđuje."
+},
+{
+"id": "g01867",
+"speaker": "Vera Radović",
+"kind": "govor",
+"day": 3,
+"text": "Da, da, rekla sam – Aleksandar Vučić…"
+},
+{
+"id": "g01868",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Niste."
+},
+{
+"id": "g01869",
+"speaker": "Vera Radović",
+"kind": "govor",
+"day": 3,
+"text": "Izvinjavam se. Znači, Izborna lista Aleksandar Vučić, ovde piše Ujedinjena Srbija, ili Srbija pobeđuje. Dakle, sve vreme predstavnik predlagača svoje vreme koristi da pričao o opomenama. Ja zaista mislim da opomene nisu tačka dnevnog reda, već izbor potpredsednika, pa vas molim da reagujete."
+},
+{
+"id": "g01870",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Ja ću svoj stav o ovoj povredi Poslovnika izneti u smislu da sam ja prihvatio, lično, da preispitam… Ja sam danas prvi put ovde i želim zaista da budem pravedan, koliko je to moguće, i ja ću zaista pogledati stenogram i na osnovu toga odlučiti. Ono što mogu odmah sad da prokomentarišem, gospodin Dimović je dobio upozorenje, tako ste i vi dobili prvo upozorenje, pa prvu, pa drugu opomenu. Dakle, njegovo izlaganje je bilo dosta kraće i on je dobio upozorenje, da je nastavio dobio bi opomenu… Molim vas…"
+},
+{
+"id": "g01871",
+"speaker": "Aleksandar Vučić",
+"kind": "upadica iz klupe",
+"day": 3,
+"text": "Ja sam jednu, valjda, opomenu dobio."
+},
+{
+"id": "g01872",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Možda jednu. Možda jednu, izvinite, sad ne mogu da vratim skroz. Dakle, išlo je prvo upozorenje, pa onda opomena. Dakle, kod gospodina Dimovića nisam stigao da izreknem opomenu zato što je to trajalo kratko. Čim sam izrekao upozorenje on je to prestao."
+},
+{
+"id": "g01873",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Dakle, idemo dalje. Reč ima dr Uglješa Mrdić."
+},
+{
+"id": "g01874",
+"speaker": "Uglješa Mrdić",
+"kind": "govor",
+"day": 3,
+"text": "Gospodine predsedniče, mi ovde danas raspravljamo o kandidatima za potpredsednike Narodne skupštine, a pogledajte šta ste vi, gospodine Čupiću, napravili od današnje sednice. Vi ste uspeli da dozvolite da se kandidati sa naše liste Aleksandar Vučić – Srbija pobeđuje, naši kandidati za šest potpredsednika, nazovu kriminalcima. Vi niste na to reagovali. Vaš kolega sa vaše Studentske liste – \"Studenti pobeđuju\" je nazvao sve nas kriminalcima, da pripadamo organizovanoj kriminalnoj grupi, kriminalnim klanovima. Tako je, ne morate mimikom da mi potvrđujete."
+},
+{
+"id": "g01875",
+"speaker": "Uglješa Mrdić",
+"kind": "govor",
+"day": 3,
+"text": "I vi ste to dopustili. Znači, oni nas mogu da nazivaju kriminalcima, da vređaju naše porodice i ne dobiju opomene. Naši kandidati za potpredsednike, pošto su i oni na našoj listi, oni su kriminalci za vas. Kada naš poslanik iznese svoju slobodu mišljenja, što je garantovano ovde ovom knjižicom, vidite, ovde imate Ustav Srbije, Zbirka propisa, Poslovnik kako treba da vodite Narodnu skupštinu, mi dobijamo opomenu. Hajde što skoro dve godine niste poštovali Ustav, što ste onemogućili građanima Srbije slobodu kretanja sa svojim blokadama, nadam se da sad neću dobiti opomenu jer sam rekao da ste blokirali Srbiju, a blokirali ste Srbiju, i to ste radili dve godine…"
+},
+{
+"id": "g01876",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Nećete dobiti opomenu, ali ako nastavite da pričate van teme, upozoriću vas, za početak."
+},
+{
+"id": "g01877",
+"speaker": "Uglješa Mrdić",
+"kind": "govor",
+"day": 3,
+"text": "Ja pričam o potpredsednicima, o kandidatima za potpredsednike. Ja branim kandidate za potpredsednike koje je moja lista predložila, koje ste vi dozvolili da se nazovu da pripadaju organizovanom kriminalnom klanu. I poslanik koji je to izneo nije dobio opomenu. Hoćete sad da kažete da to nije tačno? A kada se Aleksandar Vučić i članovi njegove porodice nazivaju kriminalcima, to dozvolite."
+},
+{
+"id": "g01878",
+"speaker": "Uglješa Mrdić",
+"kind": "govor",
+"day": 3,
+"text": "Prvo ćutite, pa onda ćutite, pa eventualno upozorenje, pa onda mimikom utičete na toga da stane. A ako mi bilo šta kažemo, iznesemo slobodu mišljenja o kandidatima za potpredsednike, dakle, kažemo svoj stav, svoje mišljenje, nama se preti, dobijamo upozorenja i opomene. Je li to sednica Narodne skupštine? A na sve to, po prvi put u istoriji parlamentarizma, opozicija nema pravo na garantovana potpredsednička mesta. Aleksandar Vučić je jasno pročitao kako je to bilo od kad smo mi na vlasti, od 2012. godine."
+},
+{
+"id": "g01879",
+"speaker": "Uglješa Mrdić",
+"kind": "govor",
+"day": 3,
+"text": "Opozicija je dobijala dva, tri, jednom i četiri potpredsednička mesta. I naravno, nacionalne manjine, garantovano jedno ili dva potpredsednička mesta. Mogu samo na kraju da vam kažem da nećete uspeti da nas uplašite ni upozorenjima ni opomenama, nećete uspeti da uplašite 1.730.000 građana Srbije, jer mi ćemo se boriti. Borbu nam ne možete zabraniti. Iznošenje političkog stava nam ne možete zabraniti."
+},
+{
+"id": "g01880",
+"speaker": "Uglješa Mrdić",
+"kind": "govor",
+"day": 3,
+"text": "Poštovanje Ustava Srbije nam ne možete zabraniti. Jer, za nas je Srbija najveća svetinja i dok smo živi i dok dišemo, a nadam se da ćete nam to dopustiti ovde, pošto čujemo priču oko kiseonika, i dok možemo da pijemo vodu koju hoćete da nam zabranite, borićemo se. Borićemo se za najveću moguću svetinju, a to je Srbija i Srbija će pobediti, to vam garantujem. Hvala."
+},
+{
+"id": "g01881",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Zahvaljujem. Sledeći govornik je gospođa Ana Brnabić."
+},
+{
+"id": "g01882",
+"speaker": "Ana Brnabić",
+"kind": "govor",
+"day": 3,
+"text": "Hvala. Pre svega, da vam čestitam na tome što ste ušli u istoriju. To, poštovani predsedniče Narodne skupštine, nije lako ni jednostavno, ne dešava se često, ušli ste u istoriju kao čovek koji je u prvih sat vremena izrekao sedam opomena, nije propustio ni jednog jedinog govornika opozicije da ne izrekne opomenu. Prva tri govornika, prvi je dobio dve opomene, drugi je dobio dve opomene, treći, šef poslaničke grupe, dobio jednu opomenu. Da nismo reagovali, i on bi dobio dve opomene, pa tako redom."
+},
+{
+"id": "g01883",
+"speaker": "Ana Brnabić",
+"kind": "govor",
+"day": 3,
+"text": "Čestitam vam, ukinuli ste slobodu govora u ovoj Skupštini. Prvo ste ukinuli demokratiju. Nakon toga slobodu govora. Većina ste, čuli smo, može vam se sve. Ja mislim da ne može."
+},
+{
+"id": "g01884",
+"speaker": "Ana Brnabić",
+"kind": "govor",
+"day": 3,
+"text": "Mislim da će vam se moći neko vreme, ali ne mnogo dugo. Ipak je ovo slobodarska zemlja i slobodarski narod. Ja sam bila na vašem mestu u prethodnom sazivu. Na konstitutivnoj sednici tog 14. saziva narodni poslanici opozicije su me gađali toalet papirom, i mene i sve ljude ovde koji su tada predstavljali većinu. Ni jednu jedinu opomenu nisam izrekla."
+},
+{
+"id": "g01885",
+"speaker": "Ana Brnabić",
+"kind": "govor",
+"day": 3,
+"text": "Ne zato što sam smatrala da parlament tako treba da izgleda, ne, smatrala sam da je to sramota za parlament, već zato što sam smatrala da treba dopustiti prostor za razgovor, da i tada, ne izričući opomene, mogu da pozovem ljude na konsultacije. Vidite, vi ste danas uradili još jednu stvar. Vi danas kao predsednik Narodne skupštine niste pozvali ljude na konsultacije, nego ste valjda vi, tako veliki, važni, polubogovi, valjda, kakvi mislite za sebe da jeste, neki polubogovi, neki bogovi, vi ste se ipak juče uporedili sa samim Hristom na pres konferenciji, da vi, dovoljno je da postojite, a onda mi treba vama da priđemo da se konsultujemo sa vama. Pa onda ste vi možda raspoloženi za konsultacije, a možda i niste raspoloženi za konsultacije. Ja sam na vašem mestu uvek pozivala ljude na konsultacije, javno, rekla – evo, konsultacije u sali broj 1, dođite da se dogovorimo."
+},
+{
+"id": "g01886",
+"speaker": "Ana Brnabić",
+"kind": "govor",
+"day": 3,
+"text": "Dobro, novi parlament, oslobođena Srbija. Oslobođena Srbija svake demokratije, oslobođena svake vladavine prava, oslobođena svake pravde, oslobođena svih prava za manjine, bilo nacionalne manjine, bilo političke manjine. Oslobođena Srbija, oslobodili je oslobodioci iz Studentske liste. Ali, pošto ne pozivate na konsultacije nego kažete što sami niste došli, Milenko i ja kada smo sami prišli onda smo i za to dobili opomenu. Kada kažete – nemamo konsultacije, vi dođite sami, mi kada dođemo sami vi nam date opomene."
+},
+{
+"id": "g01887",
+"speaker": "Ana Brnabić",
+"kind": "govor",
+"day": 3,
+"text": "Takva je to jedna demokratija u ovom domu zavladala. Dobro, tako je, kako je, nema razloga za kukanje, borba mora biti samo jača. Druga stvar, poštovani građani ono što je zanimljivo. Vidite, narodni poslanici većine ove Studentske liste nisu želeli da debatuju ni da predstave realno ni da brane svog predsednika, odnosno kandidata za predsednika Narodne skupštine, a jednako tako ne žele ni da predstave i da se jave za reč svoje kandidate za potpredsednike Narodne skupštine. Šta nama to govori?"
+},
+{
+"id": "g01888",
+"speaker": "Ana Brnabić",
+"kind": "govor",
+"day": 3,
+"text": "Ne samo da je nama ukinuta sloboda govora od strane predsednika Narodne skupštine koji nažalost mora da sluša plenume, zbog toga sam i rekla da je neustavno da on uopšte bude kandidat za predsednika Narodne skupštine zato što je ovo jedini plenum i ne može ovaj plenum da sluša neki drugi plenum, neki anonimni plenum ali očigledno kod vas može. Poštovani građani Republike Srbije i njima je ukinuta sloboda govora i većini je u ovoj Narodnoj skupštini ukinuta sloboda govora, oni ne smeju, rekao je plenum – nemate šta da govorite. Prvi na Studentskoj listi, ponavljam, Ilija Srdanović je juče rekao, da citiram, da ne pogrešim zato što jeste antologijska izjava – nismo mi ovde nadležni da mislimo. Ilija Srdanović je to rekao. Dakle, ne samo da ne smeju da govore, oni ne smeju ni da misle."
+},
+{
+"id": "g01889",
+"speaker": "Ana Brnabić",
+"kind": "govor",
+"day": 3,
+"text": "Plenum je tako rekao. E, na to sve vi sveli Narodnu skupštinu Republike Srbije, nama ne date da govorimo, vi, a vama ne daju da govorite ovi anonimni plenumi. I najbolje da mi sad svi da ćutimo i glasamo kako je plenum rekao. Je l' vi to radite. Glasate kako je plenum rekao, niti se borite za to, niti obrazlažete to."
+},
+{
+"id": "g01890",
+"speaker": "Ana Brnabić",
+"kind": "govor",
+"day": 3,
+"text": "Tako da nismo ni čuli neka obrazloženja za ovih šest potpredsednika Narodne skupštine. Šta smo čuli? Čuli smo da tih šest potpredsednika predloženih od strane plenuma, ne narodnih poslanika „Studentske liste“, već anonimnih plenuma, neustavnih plenuma – da su oni slika lepote i raznolikosti naše zemlje. Imate neki fetiš sa lepotom. To razumem, to možda proizilazi iz ove vaše arijevske političke filozofije, zato što je i najveća kvalifikacija za predsednika Narodne skupštine bila ta „živo ovaploćenje antičkog ideala lepote“."
+},
+{
+"id": "g01891",
+"speaker": "Ana Brnabić",
+"kind": "govor",
+"day": 3,
+"text": "Pa sada pošto imamo predsednika Narodne skupštine koji je živo ovaploćenje antičkog ideala lepote, sad imamo i sada ćemo imati i šest lepih potpredsednika Narodne skupštine. Ja mislim da nam sa ovom demokratijom ide fantastično. Po lepoti, naravno. Dobro, to je valjda glavni kriterijum, ali i raznolikost naše zemlje kaže – ne dolaze svi iz istih gradova, nego iz različitih gradova naše zemlje, neće predstavljati jedan grad, neće predstavljati jedan grad, ali će predstavljati jedno mišljenje, jednu ideologiju, predstavljaće jedan, anonimni neustavni plenum i nikoga više. Rekli ste citiram „pokažemo ovim da Narodna skupština Republike Srbije može biti dom svih naših građana“."
+},
+{
+"id": "g01892",
+"speaker": "Ana Brnabić",
+"kind": "govor",
+"day": 3,
+"text": "Ne, gospodo, pokazali ste sve suprotno. Da ova Narodna skupština dok je na vlasti diktatura „Studentske liste“ može da predstavlja samo one građane koji su glasali za „Studentsku listu“ ništa drugo vi niste pokazali. I niste vi pokazali samo nepoštovanje oko 1.740.000 ljudi koji su glasali za listu „Aleksandar Vučić – Srbija pobeđuje!“, što vam je posebno teško da izgovorite. Ja sam stvarno mislila da je vaš, onako, arhineprijatelj Aleksandar Vučić, i da njegovo ime teško izgovarate, neki od vas kao šef poslaničke grupe nikada i nikako, ali nisam znala da vam je toliko teško da izgovorite Srbija, a izgleda da vam je teže da izgovorite Srbija, nego Aleksandar Vučić, to smo takođe čuli danas. Ali, dobro."
+},
+{
+"id": "g01893",
+"speaker": "Ana Brnabić",
+"kind": "govor",
+"day": 3,
+"text": "Dakle, niste samo 1.740.000 ljudi koje je glasalo za listu „Aleksandar Vučić – Srbija pobeđuje“, odnosno „Ujedinjena Srbija“, Poslaničku grupu „Srbija pobeđuje!“. Nego, za još plus, minus oko 100.000 ljudi koji su pripadnici nacionalnih manjina u Republici Srbiji i koji su glasali za manjinske liste. Dakle, ono što ste vi ovim poručili građanima Republike Srbije – nije da ovo može biti dom svih naših građana, ne, vi ste poručili sa vaših šest kandidata plenumaških komesara, izvinite, poslušnika, pošto su komesari odredili ko će biti tih šest. Dakle, vi ste poručili da za otprilike 2.000.000 građana ove naše zemlje nema mesta u ovoj Narodnoj skupštini, da za vas ne postoje, da za vas nisu relevantni. Ja sad ne znam, možda, nisu dovoljno lepi, ali su i dalje građani ove zemlje."
+},
+{
+"id": "g01894",
+"speaker": "Ana Brnabić",
+"kind": "govor",
+"day": 3,
+"text": "To ste im poručili. I na kraju krajeva s obzirom na to da nikada do sada nismo čuli izvinjenje i ogradu od strane lepe Studentske liste, na to da se mi po fizionomiji razlikujemo od vas što jeste par ekselans, najgora i najstrašnija nacistička politička ideologija. I da to i danas čujemo i da smo juče čuli, a šta je problem u tome, što vi baštinite rasne teorije, što su iz tih rasnih teorija proistekli koncentracioni logori, onda pretpostavljam da za nas ni ubuduće pošto se po fizionomiji razlikujemo od vas i pošto valjda nismo toliko lepi, ali svakako nismo živo ovaploćenje antičkog ideala lepote, da dva miliona građana Srbije više pod terorom Studentske liste, nemaju nikakva prava u ovoj zemlji, i kako ste ukinuli demokratiju, i kako ste ukinuli slobodu govora da očekujemo polako i ukidanje i svih ostalih prava upravo onako kako ste obećavali u izbornoj kampanji. Neće moći, prevara vam je uspela i mnogo novca je uloženo u to i mnogi znaju i odakle i zbog toga mi moramo da trpimo da naši narodni poslanici dobiju opomenu kada pomenu ime Radoja Zvicera, to ne sme, i sve u svemu borba će biti teška, biće poštovani građani verovatno duga, ali ne borimo se mi danas za jednu politiku ni za ideologiju, mi se borimo za samu demokratiju i borimo se za slobodu ove zemlje koja je uvek bila slobodarska i koja prevaru koju je Studentska lista napravila, apsolutno već nazire, a tek ćete videti kako će odgovoriti slobodarski građani Srbije, na sve ovo što radite u Narodnoj Skupštini Republike Srbije. Srbija će pobediti, živela Srbija i koliko god vam je teško, Srbija, Srbija, Srbija, Srbija."
+},
+{
+"id": "g01895",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Sledeći reč ima narodni poslanik Marijan Rističević."
+},
+{
+"id": "g01896",
+"speaker": "Marijan Rističević",
+"kind": "govor",
+"day": 3,
+"text": "Dame i gospodo narodni poslanici, u toploj nadi da neću biti segregiran prilikom ovog govora, moram da svoje izlaganje, s obzirom na situaciju u kojoj biramo predsednika, potpredsednike, na ukupnu situaciju posle 25.oktobra, kada ste po meni postali vlast, sa pravom, da kažem i citiram Cicerona i on je rekao „ Ludost je pustila duboko korenje“. To je izreka. Dakle, zbog izreke ne bi trebalo da budem kažnjen. Dakle, ja mogu sada da tvrdim da je Ciceron bio vidovit čovek i da je video ono upravo sada što se događa u Srbiji. Onda ću da citiram Gandija."
+},
+{
+"id": "g01897",
+"speaker": "Marijan Rističević",
+"kind": "govor",
+"day": 3,
+"text": "Gandi je rekao da se demokratija ne da naturiti spolja, da ona mora da izniče iznutra i zato vas ja pozivam u ime Gandija i demokratije, otkačite taj plenum koji ste spolja želeli, a ja mislim da su to neke spoljne sile i da dolazi iz inostranstva, da otkačite taj plenum i da sa pravom vladate zato što ste izabrani na listi na kojoj jeste i koja je pobedila. Dame i gospodo, ne treba da vas podsećam da vi ne trebate da budete jedna lista neokomunista, evo ima gospodin koji će se s tim složiti. Dakle, demokratija je pravo većine, a vi ste to vladavina većine, ali i pravo manjine, a to smo mi. Ima i konstatacija koja kaže ovako – da se stepen demokratije u jednoj zemlji meri po pravu nacionalnih manjina koje imaju u toj zemlji. Manjine znaju da smo se mi trudili da to pravo maksimalno imaju i to pravo bi trebali da imaju i kod vas."
+},
+{
+"id": "g01898",
+"speaker": "Marijan Rističević",
+"kind": "govor",
+"day": 3,
+"text": "Mi smo bili dovoljno mudri da na izborima nacionalnih manjina damo 35% više glasova, da svaki glas nacionalne manjine vredi 35%. Ne znam zašto ste vi, razume se, agregaciju protiv nas da mi nemamo pravo da sedimo u prvom delu autobusa, već moramo da idemo u onaj drugi deo. Ja to razumem, ali nemojte da šaljete i nacionalne manjine. Ja sam gledao ovu listu, predloženih kandidata i strpljivo i naporno tražio na ovoj vašoj listi studente. Evo, spisak za potpredsednike nema nijednog studenta."
+},
+{
+"id": "g01899",
+"speaker": "Marijan Rističević",
+"kind": "govor",
+"day": 3,
+"text": "Ali, gle čuda, na našem predlogu ima jedan student. Znači, od pet predloga ili šest predložili smo ipak jednog studenta što vama nije palo na pamet. S obzirom da ste Studentska lista, ja očekujem da glasate za gospođu studenta, koji je na našoj listi iz Žitorađa. Ja vas molim da to učinite, jer to opravdava vaš naziv „Studenska lista“. Ja bih voleo i da izaberete i gospodina Đukanovića, moram da kažem našto o njemu."
+},
+{
+"id": "g01900",
+"speaker": "Marijan Rističević",
+"kind": "govor",
+"day": 3,
+"text": "Čovek me je učio da niko nema pravo da me napadne na ulazu u Narodnu skupštinu. Da niko nema pravo i da svako treba da bude surovo kažnjen zbog napada, a mi na ulazu Skupštini imamo status službenih lica. Ali, gle čuda – tužioci koji nama nisu nakloni, sudije su pravosnažno oslobodile svih 15 napadača na mene, ali i pored toga ja nisam odustao, gospodine Đukanoviću od demokratije. Gospodin Đukanović me je učio i koliko su nezakoniti mediji koji su dve godine promovisali po meni nasilje, proteste itd. On me je učio koliko luksemburški mediji u Srbiji lažu."
+},
+{
+"id": "g01901",
+"speaker": "Marijan Rističević",
+"kind": "govor",
+"day": 3,
+"text": "Dakle, rekao je da je proverio da su oni samo registrovani fiktivno u Luksemburgu, da tamo ne emituju program za širu javnost i da nema ovde šta da istovremeno preuzimamo što je definicija o navodnom reemitovanja bez emitovanja. Znači, učio me je i to da po Zakonu o oglašavanju ta vrsta medija, da postoje dve vrste one koje su registrovane u Srbiji, koje plaćaju porez i tako dalje, i koje koriste marketinška prava domaćih reklama, a da ovi drugi koji navodno reemituju program nemaju to pravo, ali su uporno to kršili i on je naučio da je demokratija čudna biljka i da mi moramo da tolerišemo manjinu, pa da priznamo i piratske medije na kojima su emitovani programi protiv nas. Moram da zahvalim i gospodinu Vučeviću, koji je takođe kandidat, ja bi voleo da glasate za njega, jako pametan čovek i puno me naučio. Dakle, on je rekao da smo mi grešili i ja sam se sa njim složio. To je čovek koji je dao ostavku zbog jednog incidenta."
+},
+{
+"id": "g01902",
+"speaker": "Marijan Rističević",
+"kind": "govor",
+"day": 3,
+"text": "On je rekao da su pale dve naše vlade da bi se učinilo manjini, da je predsednik Republike dao ostavku, da bi se učinilo manjini i da je raspisao izbore godinu dana pre roka da bi se učinilo manjini i zahvaljujući tome „Studenska lista“ je pobedila. On me je podučio da smo grešili, ali mi je rekao i da je srpski narod napravio veliku grešku time što je izabrala vas, ne lično što ste izabrani, već zato što ste izabrani posredstvom plenuma koji je sastavio listu i kojima morate da podnosite odgovornost za ono što radite ovde. Moj poziv je da vladate. Uzmite vlast i vladajte, negujte investitore i strane i domaće, pomirite se sa njima, nemojte da ih plašite, to je devizni priliv, to je rast BDP-a. Kada investicija u Inđiju koja neće biti, probajte da zamolite kineske investitore da ipak bude, jer ona je vredna 150 miliona evra, naravno, poštujem sve, dakle, ona je vredna, vi zamolite, eto to su mene učili kandidati sa ovog dela izborne liste."
+},
+{
+"id": "g01903",
+"speaker": "Marijan Rističević",
+"kind": "govor",
+"day": 3,
+"text": "Takođe, na kraju, gospodine Vučević mi je rekao - Marjane mi nismo izgubili izbore, mi smo bili prepreka u rušenju Srbije, to mi je rekao gospodin Vučević, kao što su Srbi bili prepreka u rušenju Jugoslavije isti protagonisti su nas tretirali kao tada Srbe da ova vlast koja je čuvala nacionalni interes Srbije, da je ona prepreka koju treba ukloniti da bi se ono što je Murat rekao – Srbija raskomadala. Živela Srbija!"
+},
+{
+"id": "g01904",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Zahvaljujem. Reč ima narodna poslanica Nataša Jovanović. Izvolite."
+},
+{
+"id": "g01905",
+"speaker": "Nataša Jovanović",
+"kind": "govor",
+"day": 3,
+"text": "Poštovani građani Srbije, skupštinska većina koju čini Studentska lista je prevazišla i komuniste i to one najogoljenije metode od 1945. godine i onaj Narodni front koji je, verovatno, najbliži po revolucionarnim metodama – hapsi, ubijaj, proganjaj, koji je najbliži šefu vaše poslaničke grupe i mnogima od vas, pa čak i one komuniste koji su se pravili da glume nekakav pluralizam od 1974. do 1990. godine, pa su govorili – imamo mi različite predstavnike u Skupštini SFRJ u ovoj istoj ovde zgradi, u ovoj zgradi gde mi sedimo, OUR, SOUR sindikati, boračke organizacije i naravno, za sve njih je morala da se donese odluka od strane centralnog komiteta, odnosno od vašeg nevidljivog plenuma. To nije nikakav nevidljivi plenum, već su to nevladine organizacije, strani centri moći, špijuni poput Maršavelskog i ostalih koji su vas instalisali ovde. Vi apsolutno ništa, počev od danas izabranog predsednika Narodne skupštine do ovih kandidata ne znate ni o demokratiji, ni o razvoju demokratije, ni o višestranačju, jer da znate vi biste morali da budete svesni toga da je Narodna skupština kao najviše predstavničko telo veza između svih nas ovde i građana. Vi kažete da, nas su izabrali građani i studenti, najpre vi ste sve te studente u najvećem delu prevarili. Da, oni za vas idu po kiši, snegu, da voze bicikle, ne znam šta da rade, a vi ovde došli iz raznih propalih DOS-ovskih političkih stranaka, mnogi su od vas više njih promenili i sada hoćete da nam glumite ovde da ste vi neka jaka, novouspostavljena vlast, a u stvari, vi kršite Ustav."
+},
+{
+"id": "g01906",
+"speaker": "Nataša Jovanović",
+"kind": "govor",
+"day": 3,
+"text": "Kako to zamišljate, gospodine Čupiću, valjda ste se nešto pripremali. Vi ste visokouman čovek, morali ste da proučite Ustav, pa da vidite da Ustav kaže da ovo predstavničko telo je predstavničko telo, nije to predsedničko telo da samo vi predstavljate građane, predstavljaju građane i poslanici naše poslaničke liste koji su nas birali, njih milion i sedamsto trideset hiljada i vi nećete da ih imate u redovima potpredsednika. Da li vi znate da postoji, valjda su vas naučili, da postoji Kolegijum Narodne skupštine, a potpredsednici čine i taj Kolegijum. Pa, sa kime ćete vi da se konsultujete? Sami sa sobom, između sebe."
+},
+{
+"id": "g01907",
+"speaker": "Nataša Jovanović",
+"kind": "govor",
+"day": 3,
+"text": "O čemu ćete vi da pričate. Vi ćete da sazovete Kolegijum, pa da kažete – aha, dobili smo predloge zakona od neke Vlade koju će opet da bira ko zna ko i onda morate da pitate taj centralni komitet, nazovi plenum, odnosno špijune i nevladine organizacije, šta može da se usvoji, a šta ne može. Zato vama ne trebaju potpredsednici iz najveće opozicione političke stranke zato što su oni morali kao vaši kandidati, jer jedna je ovde danas rekla – oni imaju blistave biografije. Šta su ti ljudi nama rekli o onome što je njihova Ustavna obaveza? Šta kaže Ustav Republike Srbije?"
+},
+{
+"id": "g01908",
+"speaker": "Nataša Jovanović",
+"kind": "govor",
+"day": 3,
+"text": "Narodna skupština Republike Srbije donosi i utvrđuje strateške dokumente za ovu zemlju, utvrđuje nacionalnu politiku, nacionalnu bezbednost, spoljnu politiku, prostorni plan, razvoj Srbije. Šta znaju o tome vaši kandidati za potpredsednika? Da li mogu oni nama da kažu kakva je to njihova politika? Da li će da se ukine Vojska, kao što je to bilo i da se unizi pod Ponošem i DOS-ovskom vlašću? Hoće, već su nam to najavili i to nam je rekao neki dečak tamo koji ne zna već ko mu je to napisao, saopštava kako ćemo mi da prekidamo naše strateške vojne ugovore sa Izraelom."
+},
+{
+"id": "g01909",
+"speaker": "Nataša Jovanović",
+"kind": "govor",
+"day": 3,
+"text": "Šta oni nama znaju da kažu o spoljnoj politici ove zemlje? Šta znaju da nam kažu o tome šta piše u preambuli i da li će se držati toga da je Kosovo i Metohija sastavni i neotuđivi deo Republike Srbije? Ništa, ni reč o tome, nego naučni radovi, kongresi, ne znam šta. Koga to interesuje kada je država u pitanju? Država je u pitanju."
+},
+{
+"id": "g01910",
+"speaker": "Nataša Jovanović",
+"kind": "govor",
+"day": 3,
+"text": "Da li će da nas zgazi neko ko nam ne želi dobro, koji želi da nam ovde nametne kakve ćemo da vodimo politike, da uništavamo sve ono što je s teškom mukom gradio Aleksandar Vučić kao državnik, njegova politika, vlade koje su bile u njegovim mandatima i svi mi zajedno koji smo odgovorno radili za narod? I, na kraju da vam kažem, pošto ste sve to pogazili, vas to i ne zanima. Vi ste tu samo lutkica na koncu kojim upravljaju oni koji su vas ovde doveli. Pitala nas je, takođe, ta ista osoba – što ne kažete nešto o vašim kandidatima, o Milošu Vučeviću, o Vladimiru Đukanoviću, Marini Raguš, Arno Gujonu, Lidiji Vukićević, kao i o mladoj koleginici Mariji Stanković, šta mi da kažemo? Pa, čitava patriotska Srbija zna da su to časni ljudi, da su to ljudi koji su uvek bili i borili se za državu i narod, boriće se i dalje kao opozicioni poslanici, ali ljudi koji znaju koje su najviše demokratske vrednosti."
+},
+{
+"id": "g01911",
+"speaker": "Nataša Jovanović",
+"kind": "govor",
+"day": 3,
+"text": "Da ohrabrimo i tih 1.730.000 koje vi želite sada da tlačite na razne narode i sve druge građane Srbije koji će pre ili kasnije da uvide da ste vi oni koji su uništili Srbiju, koji ćete tek da je uništavate i koji ništa ne želite dobro ovom narodu za njenu budućnost. Na kraju, pored ovih kandidata da se osvrnem i na ovu drugu našu mladost, počev od Vladimira Balaća, preko kolege Vučićevića, pa ostalih, do mladog kolege Laloševića i kolege Pavlovića. Ta mladost i ta budućnost Srbije će nastaviti da se bori posle nas. Ja sam ovde gotovo 30 godina, ali biću spokojna i znaću da i kada ne budem ovde, ovi ljudi će biti na braniku otadžbine i boriće se da Srbija pobedi. Srbija pobeđuje."
+},
+{
+"id": "g01912",
+"speaker": "Nataša Jovanović",
+"kind": "govor",
+"day": 3,
+"text": "Živela Srbija!"
+},
+{
+"id": "g01913",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Zahvaljujem. Reč ima narodni poslanik Aleksandar Mirković."
+},
+{
+"id": "g01914",
+"speaker": "Aleksandar Mirković",
+"kind": "govor",
+"day": 3,
+"text": "Hvala. Poštovane koleginice narodne poslanice i kolege narodni poslanici, poštovani građani Srbije, gospodine Čupić, nije dobro počelo. Nije dobro počelo ni ovo zasedanje prvog dana, a ni vaš mandat kao predsednika Narodne skupštine, jer otkad ste seli na to mesto dali ste dve pauze od pet, pa 15 minuta, sedam opomena izrekli. Ni sat vremena vašeg mandata nije prošlo, a desilo se nešto za šta je u drugim i prethodnim mandatima bilo potrebno nekoliko meseci ili mnogo teži i veći incidenti da ne dođemo možda do prvog koraka. Kako je počelo sve to u utorak, tako se nastavlja danas i plašim se šta će nas sačekati u budućnosti."
+},
+{
+"id": "g01915",
+"speaker": "Aleksandar Mirković",
+"kind": "govor",
+"day": 3,
+"text": "Aleksandar Vučić je o tome odlično govorio kada je rekao da je vaš krajnji cilj da njega ućutkate, da njemu oduzmete reč, ali vidimo sada da ne prezate ni od toga da niko iz naše poslaničke grupe nema pravo da govori, već da ovde dođete, iščitate ono što je usvojeno na plenumu, da se pokupite i da idete kući i da na taj način, kao što reče neko od vaših poslanika, sačuvate resurse, ali, u suštini, da ugasite svaki glas koji se ne slaže sa vama. Izbor potpredsednika je jednako važan u pogledu svega onog što će se u narednom periodu dešavati, jer vaši potpredsednici će predsedavati, sedeti tu zajedno sa vama, ali i biti u određenim odborima. Ono što je najveći paradoks i na šta vam sada ukazujem koliko grešite što kršite jedno pravilo koje je postojalo više od 30 godina. Imamo odbor u Narodnoj skupštini koji je pomenula jedna od vaših koleginica, po mom mišljenju jedna od možda najvažnijih odbora - Odbor za prava deteta. Kao što i sami znate, vi ste kao predsednik Skupštine na čelu tog odbora."
+},
+{
+"id": "g01916",
+"speaker": "Aleksandar Mirković",
+"kind": "govor",
+"day": 3,
+"text": "Za građane, da vidite kakav paradoks oni uvode ovim što ne daju opoziciji ni jedno jedino mesto ili manjinama. Odbor za prava deteta se obrazuje kao posebno stalno radno telo. Predsednik odbora je predsednik Narodne skupštine, dakle vi. Pored predsednika Narodne skupštine, odbor čine potpredsednici Narodne skupštine. Dakle, vi sa vaše liste i još šest, to je sedam; predstavnici poslaničkih grupa, dakle osam; predsednik Odbora za rad, dakle devet, jer nam nećete dati ni da budemo možda u tim odborima, a sigurno da budemo predsednici nekog odbora ili tog odbora i jedini koji će moći da bude je predsednik poslaničke grupe ili predstavnik naše poslaničke grupe."
+},
+{
+"id": "g01917",
+"speaker": "Aleksandar Mirković",
+"kind": "govor",
+"day": 3,
+"text": "Dakle, od deset članova u jednom od najvažnijih odbora u našoj Skupštini, vi ćete imati odnos devet prema jedan. To je kolegijum i to je šta? Samostalno odlučivanje, kao što sve ono što radite ovde i ja vas sada pitam - da li je vama normalno da o pravima deteta diskutujete vi sami sa sobom? To možete da radite u svojim poslaničkim kancelarijama, ljudi. Kako ćemo uspeti da sačuvamo našu decu, decu ljudi koji ne misle isto kao i vi, koje ste nazivali ćaci, ćacad, kojima ste branili da idu u školu, na fakultete, u vrtiće, koje ste maltretirali i kinjili na svakom mestu?"
+},
+{
+"id": "g01918",
+"speaker": "Aleksandar Mirković",
+"kind": "govor",
+"day": 3,
+"text": "Ne možda direktno neki od vas, ali vidim ljude koji su to lično radili. Vaši sledbenici su maltretirali našu decu, a o pravima naše dece mi možemo da se borimo u odnosu 1:9. Poštovani građani, to je ono o čemu je govorio Aleksandar Vučić i kada ih je pozivao da izađu na duel sa njim i 1:2 i 1:3, nisu smeli, nisu hteli, ali sad im nije dovoljno ni 1:5, nego mora 1:9. Svako ko gleda ovaj prenos mora da se zapita da li će on moći možda da postavi pitanje tom odboru o pravima svog deteta ako nije glasao za vas ili vas ne podržava, jer nas uvodite u to da i u tako osetljivom pitanju, jednom od najvažnijih odbora, vi nemate običnu većinu, prostu većinu, već imate većinu od devet prema jedan. Vas su predstavljali, i verujem, porodičan čovek, otac šestoro dece."
+},
+{
+"id": "g01919",
+"speaker": "Aleksandar Mirković",
+"kind": "govor",
+"day": 3,
+"text": "Dakle, vas je u kući osam. Ne možete da me ubedite da ne slušate i ono najmlađe dete ako ima nešto protiv onog što radite ili se ne slaže sa vama. Kako mislite onda da budete predsednik Skupštine, gde imate opoziciju i terate je da od najosetljivijim pitanjima bude potčinjena devet prema jedan? Nemojte to da radite. Poslušajte Aleksandra Vučića."
+},
+{
+"id": "g01920",
+"speaker": "Aleksandar Mirković",
+"kind": "govor",
+"day": 3,
+"text": "Ne morate Balintu Pastoru da date to mesto, dajte bilo kome, ali dajte da se čuje neko drugo mišljenje u odnosu na vašu listu. Pitajte plenum, mi imamo vremena. Pozovite plenum, neka razmisle. Ako ne želite to da posmatrate kod potpredsedničkih mesta, ako ne želite da posmatrate to kroz ostale odbore, hajde da to posmatramo samo kroz ovaj odbor. Vi ste od danas, to jest od pre nekoliko sati najodgovornija osoba u ovoj zemlji."
+},
+{
+"id": "g01921",
+"speaker": "Aleksandar Mirković",
+"kind": "govor",
+"day": 3,
+"text": "Ne daj bože rata, da nas neko napadne, elementarne nepogode. Šaljete poruku 1.700.000 ljudi da neće smeti da se sklone u skloništa ili da ćete za vaše ljude i sledbenike imati i skloništa i zidove i sigurnost, a da će ljudi koji ne dele mišljenje sa vama biti prepuštena na milost i nemilost. Nemojte to da radite. Ljudi, imate svu vlast. Formirajte vladu, radite šta god hoćete, ali u Narodnoj skupštini uvažite i 1.700.000 ljudi koji su glasali za nas."
+},
+{
+"id": "g01922",
+"speaker": "Aleksandar Mirković",
+"kind": "govor",
+"day": 3,
+"text": "Potrudio sam se da vam na ovom primeru najplastičnije objasnim šta radite, šta radite sa Narodnom skupštinom na najosetljivijem pitanju na koji se pozvala vaša koleginica, ali za sam kraj, završiću, može da bude i 1:5 i 1:9 i 1:100, politika Aleksandra Vučića će pobediti jer zajedno sa Aleksandrom Vučićem Srbija pobeđuje. Živela Srbija!"
+},
+{
+"id": "g01923",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Reč ima narodni poslanik Nebojša Bakarec."
+},
+{
+"id": "g01924",
+"speaker": "Nebojša Bakarec",
+"kind": "govor",
+"day": 3,
+"text": "Gospodine predsedniče Skupštine, dame i gospodo narodni poslanici, poštovani građani, Džordž Orvel je rekao: „Ako sloboda uopšte išta znači, onda znači pravo da ljudima kažete ono što ne žele da čuju“ i još je rekao jednu značajnu stvar u delu „1984“ – sloboda, to je sloboda reći da su dva i dva četiri. Ako je to dato, sve je dato. Dakle, ova rasprava o izboru potpredsednika Skupštine je normalno rasprava o dobrim i parlamentarnim običajima, i to je rasprava o svakom kandidatu. To bi trebalo da bude i dijalog sa kandidatima koji sigurno da imaju pravo nešto da kažu. Ja ću obrazložiti zašto se protivim izboru Jelene Petrović, Lidije Dimitrijević, Marije Bjelobrk, Sare Valentik, Tibora Lazara i Adema Mavrića."
+},
+{
+"id": "g01925",
+"speaker": "Nebojša Bakarec",
+"kind": "govor",
+"day": 3,
+"text": "Protivim se zbog toga što nisu dorasli funkciji. To je rasprava o kandidatima i da to obrazložim. Da nisu dorasli ovoj funkciji pokazao je njihov rad u poslednje dve godine kada su svi oni podržali 23.000 nezakonitih blokada i nezakonite blokade svih državnih fakulteta tokom 11 meseci. A ovo da je 23.000 blokada, to vam je zvaničan podatak. Evo, daću vam."
+},
+{
+"id": "g01926",
+"speaker": "Nebojša Bakarec",
+"kind": "govor",
+"day": 3,
+"text": "Direktor policije Dragan Vasiljević izjavio je 19. avgusta 2025. godine da je u Srbiji u prethodnih devet meseci zabeleženo 23.373 neprijavljenih javnih okupljanja od čega je na 12.000 lokacija bio blokiran saobraćaj. Dakle, protivim se izboru ovih šest kandidata koje sam naveo zbog toga što nisu osudili nijedan od 1.000 napada na prostorije SNS tokom 2025. i 2026. godine koje su uništene, 40 je potpuno spaljeno. Nisu osudili upucavanje i teško ranjavanje Milana Bogdanovića, člana SNS. Nisu osudili pokušaj da se spali 100 ljudi u prostorijama SNS u Novom Sadu. Nisu osudili pokušaj, odnosno pucanje u policiju i u prostorije SNS u Vrnjačkoj banji u junu 2025. godine."
+},
+{
+"id": "g01927",
+"speaker": "Nebojša Bakarec",
+"kind": "govor",
+"day": 3,
+"text": "Nisu osudili povređivanje preko 200 policajaca, ukupno, u ove dve godine i preko 100 članova SNS. Niko nikada sa Studentske liste nije osudio izjavu tri kandidatkinje za poslanike Studentske liste. Dakle, jedna kandidatkinja je rekla – mi se po fizionomijama razlikujemo od njih. Druga kandidatkinja je izjavila – razvila sam sposobnost da po fizionomiji lica mogu da zaključim da li je neko SNS-ovac; isključen ton na televiziji, bacim pogled i znam da li je njihov, kraj citata. Treća kandidatkinja je 7. oktobra 2026. godine izjavila – ja želim da mi iščistimo taj birački spisak i želim da u Srbiji glasaju zaista živi ljudi, radno sposobni ljudi, kraj citata."
+},
+{
+"id": "g01928",
+"speaker": "Nebojša Bakarec",
+"kind": "govor",
+"day": 3,
+"text": "Dakle, svi drugi ne. Dakle, ništa za radno nesposobne ljude. Inače, da kažem, svih ovih šestoro kandidata SNS-a su i dostojni i dorasli i oni su sudili ne samo ovo nasilje koje sam pomenuo, nego svo drugo nasilje koje se desilo tokom ove dve godine. Dakle, mora jasno da se zna, to je važno, imaće posledice. Među šest potpredsednika koje je predložio režim, dakle, nema pripadnika manjina u zakonskom pogledu."
+},
+{
+"id": "g01929",
+"speaker": "Nebojša Bakarec",
+"kind": "govor",
+"day": 3,
+"text": "Svih šest kandidata su sa režimske liste. Dakle, u pogledu zakona, Ustava i evropskih normi. Jedini zvanični zakonski predstavnici manjina u ovoj skupštini su sedam poslanika stranaka manjina. Evo vas pitam, predsedniče Skupštine, pošto se vama sve vreme obraćam, jer je to po Poslovniku, želim da znam kakav je stav kandidata za potpredsednike Skupštine svih? Kakav je njihov stav o tome što je Studentska lista…"
+},
+{
+"id": "g01930",
+"speaker": "Nebojša Bakarec",
+"kind": "govor",
+"day": 3,
+"text": "Kada govorim o ovim dobrim demokratskim običajima, Studentska lista je saopštila da neće poštovati te dobre demokratske običaje. Pričam o najavljenom neizboru bilo koga od naših šest kandidata. Mi danas znamo da je nezakoniti i protivustavni entitet koji se zove plenum odlučio da jedinoj, pazite – jedinoj, opozicionoj stranci u Skupštini, SNS, ne pripada ni jedno mesto potpredsednika i da nijednom od ovih sedam stranaka manjina ne pripada barem to jedno potpredsedničko mesto za koje ste dobili apel jedno deset puta, da vas molimo da to njima date. Podsetili smo vas, tokom 14 godine SNS je uvek poštovala te dobre demokratske običaje. Upozoriću vas, i to je za kraj, na međunarodne posledice ovoga što radite i štetu po Srbiju koja će izazvati ovakvo ponašanje režima Studentske liste."
+},
+{
+"id": "g01931",
+"speaker": "Nebojša Bakarec",
+"kind": "govor",
+"day": 3,
+"text": "Po dosadašnjem ponašanju OEBS-a, ODIHR-a, Saveta Evrope i Evropskog parlamenta… Dakle, ovo što radi Studentska lista u pogledu konstituisanja parlamenta će naneti veliku štetu Srbije. Da vas podsetim, ODIHR, Kancelarija za demokratske institucije i ljudska prava je glavna, specijalizovana institucija OEBS-a za jačanje demokratije, vladavine prava i ljudskih prava. U Srbiji postoji stalna Misija OEBS-a, Glavne uloge i nadležnosti ODIHR-a , e, to je važno da čujemo, su jačanje demokratskih institucija."
+},
+{
+"id": "g01932",
+"speaker": "Nebojša Bakarec",
+"kind": "govor",
+"day": 3,
+"text": "Mi imamo gaženje institucija ovde u skupštini, te institucije. Glavi posao ODIHR-a je izgradnja odgovornih institucija, a na delu je razgradnja institucija. Posao ODIHR-a je zaštita ljudskih prava i vladavina prava, a ugrožena su sva ljudska prava jedine opozicione stranke i ovih sedam poslanika manjina. Uloga i nadležnosti ODIHR-a su i tolerancija i nediskriminacija. I mi imamo na delu totalnu netoleranciju režima Studentske liste prema jedinoj opozicionoj parlamentarnoj stranci i prema jedinih sedam poslanika manjina."
+},
+{
+"id": "g01933",
+"speaker": "Nebojša Bakarec",
+"kind": "govor",
+"day": 3,
+"text": "Imamo na delu i totalnu diskriminaciju 103 poslanika SNS sa partnerima i ovih sedam poslanika manjina. Gospodine predsedniče Skupštine, vi ste, ja sam bio tu, slušao sam vaš govor posle vašeg izbora, vi ste rekli – dijalog, tolerancija, ravnopravnost, pažljivost, učtivost, osećaj stida i snaga argumenata kao glavne stvari za koje ćete se vi boriti. Da li su dijalog tolerancija, ravnopravnost, pažljivost, učtivost, osećaj stida i snaga argumenata to kada Studentska lista diskriminiše celu opoziciju i sve pripadnike manjina. I na kraju, Roza Luksemburg je rekla – sloboda, inače, ona je levičarka, setite se toga ko je to, uvek je i isključivo sloboda za onoga ko misli drugačije. Živela Srbija."
+},
+{
+"id": "g01934",
+"speaker": "Nebojša Bakarec",
+"kind": "govor",
+"day": 3,
+"text": "Hvala vam."
+},
+{
+"id": "g01935",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Sledeći reč ima narodni poslanik Miroslav Petrašinović."
+},
+{
+"id": "g01936",
+"speaker": "Miroslav Petrašinović",
+"kind": "govor",
+"day": 3,
+"text": "Poštovani gospodine predsedniče, koleginice i kolege narodni poslanici, uvaženi građani Republike Srbije, na početku izlaganja, gospodine predsedniče Narodne skupštine, vama čestitke na izboru. Želim da vas podsetim odmah šta ste izjavili kada ste seli na tu poziciju predsednika Narodne skupštine Republike Srbije, kada ste govorili o kontrolnom mehanizmu, rekli ste da je kontrola preventiva i lek za sve nas, naročito ako smo na poziciji zvanične javne funkcije, kontrola nas čini ozbiljnim i odgovornim i zato ćemo je podsticati. Kako, gospodine predsedniče, podstičete kontrolu kada birate za šest potpredsednika Narodne skupštine sve ljude sa vaše izborne liste? O kakvoj kontroli to govorimo, gospodine predsedniče Narodne skupštine? Kako ćete tih šestoro sa vaše izborne liste da kontroliše vas koji ste bili njihov predlog za predsednika Narodne skupštine?"
+},
+{
+"id": "g01937",
+"speaker": "Miroslav Petrašinović",
+"kind": "govor",
+"day": 3,
+"text": "Ovde smo se okupili danas na ovoj sednici Narodne skupštine kako bismo mogli da diskutujemo, da razgovaramo, da razmenjujemo mišljenja, ideje, da sučeljavamo naše argumente, a šta imamo sa druge strane? Vaši poslanici se ne javljaju da diskutuju o tačkama dnevnog reda. Tačnije, pojedini da, možda dvoje-troje njih. Ostali se javljaju po povredi Poslovnika. Šta nam to govori, gospodine predsedniče?"
+},
+{
+"id": "g01938",
+"speaker": "Miroslav Petrašinović",
+"kind": "govor",
+"day": 3,
+"text": "Hoćemo ovde da podstičemo dijalog, da osnažujemo dijalog, da utičemo na to da rasprava bude kvalitetna, demokratska ili ćemo da gledamo da kratimo raspravu, da samo diskutuju naši poslanici, a onda kada se vaši poslanici prepoznaju u rečima – kriminal, kriminalne grupe, finansiranje od strane kriminalnih grupa, onda tada ide Poslovnik i ide upozorenje sa vaše strane da to ne možemo i ne smemo da govorimo? I to je jako bitno da građani Republike Srbije vide kako vlast, kako vladajuća većina bojkotuje raspravu u ovom parlamentu i beži od rasprave u ovom parlamentu. Vi na ovaj način uspostavljate nešto što se svakako može nazvati anarhizmom. Mi ovde imamo odsustvo demokratije. Mi ovde možemo da čujemo da se odluke donose van ove zgrade, da se odluke koje su bitne za funkcionisanje Narodne skupštine Republike Srbije donose u nekom organu, nečemu što se zove „plenum“."
+},
+{
+"id": "g01939",
+"speaker": "Miroslav Petrašinović",
+"kind": "govor",
+"day": 3,
+"text": "I mnogo smo puta slušali o tome ovde da ne znamo ni šta je, ni ko je, ni ko tamo sedi, ni kako ima mandat, ni kako se postaje član i kako se donose odluke. Ali to je vaš izbor, i to građani treba da znaju. Sada ste preuzeli vlast u ovoj zemlji, sada građani trebaju da znaju da opet ne poštujete te institucije za koje ste nam govorili svima nama da ćete ih tako poštovati i kako braniti od Ustava do institucija i svih organa u Republici Srbiji. Čuli smo da imate predstavnike za šest potpredsedničkih mesta koji dolaze iz svih okruga u našoj zemlji. Ali čuli smo nešto, ja želim to vama da kažem, a verujem da vi to znate kao što znaju i vaše kolege, da u Republici Srbiji postoji 27 upravnih okruga, da u centralnoj Srbiji postoji njih 17."
+},
+{
+"id": "g01940",
+"speaker": "Miroslav Petrašinović",
+"kind": "govor",
+"day": 3,
+"text": "Postoji Raški upravni okrug gde je administrativni centar grad Kraljevo. Čuli smo neki termin Sandžak. Ja ne znam da u Ustavu i u zakonu postoji kao okrug Sandžak. To mi nije bilo baš najjasnije. Kada ste stupili na ovu dužnost valjda ste imali neki ideal kako ovaj parlament treba da izgleda."
+},
+{
+"id": "g01941",
+"speaker": "Miroslav Petrašinović",
+"kind": "govor",
+"day": 3,
+"text": "Obično čovek kada stupi, kada počne da obavlja neki posao, stupi na neku dužnost ima neki uzor da li u liku, da li u delu, da li u instituciji koju će da vodi. Je l' možemo da se složimo da je britanski parlament osnov demokratije, modernog parlamentarizma, modernog doba, da to možemo da uzmemo kao neki osnov, kao neki uzor gde treba da teži svaki parlament jer ga uzimamo i kao kolevku parlamentarizma. Je l' znate, a verujem da znate i verujem da znaju i vaše kolege koje su prekoputa, ali zarad građana Republike Srbije, u tom britanskom parlamentu, u donjem domu britanskog parlamenta od tri potpredsednička mesta dva potpredsednička mesta pripadaju poslanicima iz redova opozicije. Zamislite Englezi. Britanci u donjem domu od tri potpredsednička mesta dva daju opozicionim predstavnicima."
+},
+{
+"id": "g01942",
+"speaker": "Miroslav Petrašinović",
+"kind": "govor",
+"day": 3,
+"text": "Šta mislite o tome? To mene zanima šta mislite vi, šta misle kandidati koje ste predložili za potpredsednike. I mi smo, pošto vi nemate ovde među poslanicima ni jednog studenta, a zovete se Studentska lista, mi smo predložili jednog studenta i to kakvog studenta, gospođicu Mariju Stanković koja na Medicinskom fakultetu ima prosečnu ocenu 9,24, koja je završila medicinsku školu „Dr Aleksa Savić“ u Prokuplju kao đak generacije, koja je osnovnu školu završila kao đak generacije. Pa šta smeta i zašto ne možete da date glas da makar ta osoba, jedna od šest odličnih kandidata koje smo predložili za potpredsednike Narodne skupštine se nađe na ovom mestu i bude potpredsednik Narodne skupštine? Šta smeta?"
+},
+{
+"id": "g01943",
+"speaker": "Miroslav Petrašinović",
+"kind": "govor",
+"day": 3,
+"text": "Smeta što je ćaci, smeta što je ćacad, to smeta a govorili ste da će stručnost da bude ispred svega. Je l' imate stručnijeg studenta ovde koji ima veću prosečnu ocenu od nje, koji je bio đak generacije u srednjoj školi, koji je bio đak generacije u osnovnoj školi? Naravno da nemate, naravno da je sve bila farsa počevši od priče borba za Ustav, borba za institucije, borba za slobodu, borba za pravo, borba za pravdu. Ali ne brinite, građani Republike Srbije, mi ćemo sa našim šefovom poslaničke grupe Aleksandrom Vučićem uspeti da se izborimo i za pravo i za pravdu i za slobodu u našoj zemlji. Živela Srbija."
+},
+{
+"id": "g01944",
+"speaker": "Miroslav Petrašinović",
+"kind": "govor",
+"day": 3,
+"text": "Živela oslobođena i napredna Srbija. Hvala."
+},
+{
+"id": "g01945",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Samo mi recite, Ljubica Oparnica da li ste se slučajno? Izvinite. Reč ima narodni poslanik Vladimir Balać."
+},
+{
+"id": "g01946",
+"speaker": "Vladimir Balać",
+"kind": "govor",
+"day": 3,
+"text": "Uvaženi predsedniče Narodne skupštine, poštovane kolege poslanici, na našoj listi za kandidata za potpredsednika Narodne skupštine se nalazi moja draga koleginica Marija Stanković, devojka koja se kroz dve godine, koliko traje ova društveno politička kriza u društvu, ova obojena revolucija, borila samo za njena Ustavom zagarantovana prava, borila se kao i ostale kolege studenti koji su ovde sa nama u Narodnoj skupštini dok na vašoj listi tzv. Studentskoj listi nema ni jednog studenta. U utorak kada je bila zakazana konstitutivna sednica Narodne skupštine vi ste rekli da je 17. novembar Dan studenata i zamerili ste što studenti nisu na galeriji. Studenti su ovde. Vi to i te kako dobro znate. Neki govornici od vas su govorili, obraćali su se studentima."
+},
+{
+"id": "g01947",
+"speaker": "Vladimir Balać",
+"kind": "govor",
+"day": 3,
+"text": "Ja sve kada se obratite studentima gledam ovde u nas, okrećem se, gledam kolege. Znači, nama se obraćate. Hvala vam na tome. Ono što hoću da kažem je da je moja draga koleginica, kao i mi svi ovde studenti koji se nalazimo u ovom domu, preživela užasnu torturu, preživela i torturu na dan kada je dolazila na konstitutivnu sednicu, kao i kandidati, kao i ostali kandidati za potpredsednike Narodne skupštine. Tu je ispred mene i Arno Gujon kome su vaše pristalice govorile da je fašista."
+},
+{
+"id": "g01948",
+"speaker": "Vladimir Balać",
+"kind": "govor",
+"day": 3,
+"text": "Čovek koji je uradio više za Kosovo i Metohiju od svih vas ovde. Njemu su vaše pristalice govorile da je fašista. Ono što ja želim da čujem, želim da čujem stav vaših kandidata za potpredsednike Narodne skupštine, njihov stav želim da čujem o Kosovu i Metohiji. Oni se nijednog momenta nisu izjasnili, kao ni vi, a u prethodna dva dana, oprostićete mi, molim vas, niste se ni vi izjašnjavali po pitanjima koja su vam bila postavljena. Pored toga, želim da čujem stav vaših kandidata za potpredsednike Narodne skupštine o tome da li je Aleksandar Malšavelski, član obaveštajne službe Hrvatske, saradnik, radnik, šta god, da li je pomagao vašoj listi da dođe na vlast."
+},
+{
+"id": "g01949",
+"speaker": "Vladimir Balać",
+"kind": "govor",
+"day": 3,
+"text": "Pored toga, videli smo, poštovani predsedniče Narodne skupštine, kako ste započeli vaš mandat. Započeli ste ga opomenama gde su vaši poslanici, poslanici sa liste kojoj pripadate nazivali poslanike liste i poslaničke grupe „Aleksandar Vučić – Srbija pobeđuje“ nazivali su ih kriminalcima i nazivali su naše porodice kriminalcima. Da li je kriminalac moj dragi kolega Miloš Pavlović? Da li je kriminalac moj dragi kolega Luka Lalošević? Da li je kriminalac moja draga koleginica Marija Stanković?"
+},
+{
+"id": "g01950",
+"speaker": "Vladimir Balać",
+"kind": "govor",
+"day": 3,
+"text": "Da li je kriminalac moja draga koleginica Lidija Vukićević kojoj su vaše pristalice polile jogurt na glavu? I evo već treći dan nismo čuli nijedno – izvinite. Niste uputili izvinjenje jednoj ženi, jednoj majci za to što su vaše pristalice uradile. Poštovani predsedniče Narodne skupštine, vi ste danas po mojoj oceni nevešto pokušali da sperete ljagu sa vaše liste, ali bezuspešno. Niste uputili nijedno – izvinite."
+},
+{
+"id": "g01951",
+"speaker": "Vladimir Balać",
+"kind": "govor",
+"day": 3,
+"text": "Niste uputili – izvini čoveku koga su vaše pristalice nazivale da je fašista, a pristalice Studentske liste su maltene dve godine blokirale ovu državu, blokirali ste sve fakultete. Nas ste isterivali sa fakulteta. Niste nam dozvolili da se naš glas čuje. I samo na jednom mestu koje se nalazi prekoputa Narodne skupštine, u Pionirskom parku su se okupile pristalice koje drugačije misle, pristalice koje su protiv blokada. Molim vas, dozvolite mi da govorim."
+},
+{
+"id": "g01952",
+"speaker": "Vladimir Balać",
+"kind": "govor",
+"day": 3,
+"text": "Video sam da pokušavate da me prekinete. Pristalice koje su protiv blokada su se samo na jednom mestu okupile i bile su nazivane najpogrdnijim imenima. A sada smo čuli da su pristalice Studentske liste imale preko 23.500 blokada u Srbiji. A ono što je još jedan podatak koji je iznet u javnost je da je taj broj mnogo veći, da je taj broj preko 27.000. Ono to hoću da kažem je to da smo mi naše konferencije za novinare održavali iz Pionirskog parka i tu smo tražili samo naša Ustavom zagarantovana prava, dok ste vi sve vreme kršili Ustav i pod lažni plaštom da poštujete Ustavom zagarantovana prava, ovde nama pričate o moralu, a vi ste ga sve vreme kršili."
+},
+{
+"id": "g01953",
+"speaker": "Vladimir Balać",
+"kind": "govor",
+"day": 3,
+"text": "Naše pristalice koje su bile okupljene u Pionirskom parku nisu naređivale institucijama…"
+},
+{
+"id": "g01954",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Ja se izvinjavam što vas prekidam, ali molim vas da se vratite ipak na temu."
+},
+{
+"id": "g01955",
+"speaker": "Vladimir Balać",
+"kind": "govor",
+"day": 3,
+"text": "Ja sam u temi."
+},
+{
+"id": "g01956",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Niste. Molim vas i upozoravam vas."
+},
+{
+"id": "g01957",
+"speaker": "Vladimir Balać",
+"kind": "govor",
+"day": 3,
+"text": "Hvala vam na uvredama. Sada niste opomenuli narodnog poslanika koji mi je dobacio da sam \"ćaci\"."
+},
+{
+"id": "g01958",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Razgovarao sam sa vama. A ko vam je dobacio?"
+},
+{
+"id": "g01959",
+"speaker": "Vladimir Balać",
+"kind": "govor",
+"day": 3,
+"text": "Ne, ja ću samo da vas ispravim. Ja jesam \"ćaci\"."
+},
+{
+"id": "g01960",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Molim vas, nemojte se tako izjašnjavati. Zaista nisam video, inače bih uputio upozorenje."
+},
+{
+"id": "g01961",
+"speaker": "Vladimir Balać",
+"kind": "govor",
+"day": 3,
+"text": "Ja imam pravo da se izjasnim kako želim. Nemojte mi govoriti kako ću da se izjasnim, ja imam pravo da se izjasnim kako želim."
+},
+{
+"id": "g01962",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Izvinjavam se, imate pravo, u pravu ste. Imate pravo da se izjasnite kako god želite."
+},
+{
+"id": "g01963",
+"speaker": "Vladimir Balać",
+"kind": "govor",
+"day": 3,
+"text": "Hvala vam što ste to priznali, po prvi put. Čak i ako ste za sat vremena ovde delili ljudima opomene i mom uvaženom kolegi narodnom poslaniku Samiru Tandiru ste dali opomenu samo zato što je pitao vaše pristalice da se izjasne o podršci kavačkog klana vašoj listi. I njemu ste dali opomenu. Dve opomene, oprostite. Dali ste dve opomene mom uvaženom kolegi Milošu Stojkoviću samo zato što je ukazao na neke, po meni, kontradiktornosti."
+},
+{
+"id": "g01964",
+"speaker": "Vladimir Balać",
+"kind": "govor",
+"day": 3,
+"text": "Evo, ja želim da pitam vašeg kandidata za potpredsednika Narodne skupštine da se izjasne o navodima o tome da su vas vaše kolege narodni poslanici lažno predstavljali, predstavljali su vas kao profesora a vi niste profesor, niste zvanično odabrani u zvanje profesora i ne možete tako da se predstavljate. Mogu od milja da vas zovu kako žele, ali ne mogu bez…"
+},
+{
+"id": "g01965",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Molim vas, bez dobacivanja."
+},
+{
+"id": "g01966",
+"speaker": "Vladimir Balać",
+"kind": "govor",
+"day": 3,
+"text": "Mogu od milja da vas zovu kako žele, nemojte mi upadati u reč, samo ih opomenite, kao što ste mene opominjali i sve je u redu. Želim da se vaši kandidati izjasne o tome zašto nisu prikazali u vašoj biografiji, a vi ste predstavljate kao skroman i verujuć čovek, zašto nisu prikazali da ste navodno vlasnik devet nekretnina, od toga sedam stanova i dve garaže? Želim i o tome da se izjasne. Zato što vaš glas u prethodna dva dana nismo čuli. Ovo je treći dan kako ja prvi put čujem vaš glas, i to kada ste postali predsednik Narodne skupštine."
+},
+{
+"id": "g01967",
+"speaker": "Vladimir Balać",
+"kind": "govor",
+"day": 3,
+"text": "Vi do vašeg izbora niste se ni jednom obratili. Ja bih, eto, postavio ta pitanja vašim kandidatima i sa time bih završio. Hvala vam."
+},
+{
+"id": "g01968",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "PREDSEDNIK: Zahvaljujem. Reč ima predlagač, narodni poslanik Aleksandar Vučić."
+},
+{
+"id": "g01969",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Poštovani narodni poslanici, mir, stabilnost i demokratija su od presudnog značaja za građane Srbije. Naravno, kada o tome govorim, da biste sve to imali, morate da imate ekonomski napredak, ekonomsku sigurnost i zato je važna vest da u trećem kvartalu imamo rekordnu stopu rasta na evropskom nivou od 4% i srećan sam što smo uspeli takve uslove da napravimo i što je važno za ljude, što će obezbediti lakšu isplatu i penzija i plata i omogućiti dalji rast investicija u infrastrukturne projekte i verujem da ćete bar nešto od toga želeti da iskoristite u narednoj godini. Zašto sam ovo pomenuo? Zato što svaka vrsta lošeg signala koji dolazi iz Narodne skupštine Republike Srbije koja svojim nedemokratskim ili antidemokratskim odlukama može da utiče i na mir i na stabilnost i na demokratska pravila i procedure, ali i na ekonomski rast, je od presudnog značaja. Zato sam smatrao, i nekoliko puta ponovio, da je važno da promenite svoju odluku o jednopartijskom prisustvu za ovim gornjim stolom, da budu samo potpredsednici režimskih partija."
+},
+{
+"id": "g01970",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "To ima i svoje dve druge posledice. Siguran sam da ste videli, gospodine Čupiću, da se kolegijum Narodne skupštine sastoji od predsednika Narodne skupštine, potpredsednika Narodne skupštine i šefova poslaničkih grupa, što bi u ovom trenutku, dok ne dođe do formiranja različitih poslaničkih grupa, značilo da imamo osmoro predstavnika režimske partije i samo jednog, mene ili nekog koga ovlastim, sa druge strane. Osam prema jedan nije realan odnos, realan odnos je pet prema četiri u Narodnoj skupštini, po brojevima. Osam prema jedan, baš nikakvog smisla nema. Pri tome, mi nemamo ništa protiv i veoma ćemo kratko govoriti po pitanju izbora sekretara, možda ću se ja obratiti u deset minuta i nećemo diskutovati posebno o tome, da vam to olakšam, ali samo želim da vam ukažem na ovu činjenicu, posebno što tu ženu poznajem mnogo godina i nisam je video od kad je u penziji, ali, znam šta je sve radila i kako je radila."
+},
+{
+"id": "g01971",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Ali, ovo je toliko važno. Dakle, pridružuje se ili sekretar ili zamenik sekretara kolegijumima Narodne skupštine, što će reći – devet ili deset prema jedan. To nikakvog smisla nema, ukoliko uopšte mislite da održavate kolegijume i ukoliko uopšte mislite da se konsultujete sa drugima u Narodnoj skupštini. Dakle, posledica vaše današnje odluke, uz sve to što ja mogu da govorim i politički da koristim, što nije neistina, dakle, želimo limuzine, želimo tinu-ninu, želimo ovo, želimo ono, sve to razumem, ali, ovo je mnogo ozbiljnija posledica, kolegijum Narodne skupštine, u odnosu osam prema jedan od deset prema jedan, nema baš mnogo smisla. Ista je posledica i za Odbor za prava deteta."
+},
+{
+"id": "g01972",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "U Odboru za prava deteta bi odnos bio devet prema jedan i opet bih samo ja bio iz opozicije. Svih devetoro drugih ljudi, u skladu sa tim kako je Poslovnikom predviđeno, bili bi predstavnici vlasti. I nešto što moram da pitam, što je logično – a šta, izvinite, radite sa šestoro predstavnika iste partije koji su vam zamenici ili potpredsednici? Kakav je smisao? Što nije dvoje ili troje?"
+},
+{
+"id": "g01973",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Nego da se zadovolje nekakvi unutarpartijski interesi ili interesi unutar liste da svako po nešto dobije i da dobije tu limuzinu. Nikakvog smisla nema. Ako želite da vas menja, da vas zamenjuje u nekom trenutku neko u koga imate poverenja, pa odredite dvoje ili troje. Ne morate ni opoziciju, ali što dajete šest potpredsednika? Pa vi ste nam govorili o efikasnosti i govorili ste nam o nižim troškovima."
+},
+{
+"id": "g01974",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Pa što Skupštini namećete najviše troškove, najveće troškove, a da pri tome baš nikakvog smisla nema? Ne postoji opravdanje. Sve vreme razmišljam o tome i, kao što vidite, potpuno mirno i civilizovano postavljam ta pitanja. U čemu je razlika da imate, ako već imate iz iste partije, da imate samo tri potpredsednika? Kad kažem samo tri, to nije samo."
+},
+{
+"id": "g01975",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Da imate dva. Evo da imate tri. Šta će nam šest? Da bi imali veće plate, da bi imali više limuzina, veće troškove i ni za šta drugo. Ničemu drugom to ne služi."
+},
+{
+"id": "g01976",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Pri tome nikakvu reprezentativnost niste ustanovili. I na ovo što postavljam pitanje i vi znate i ja znam da nema odgovora. Postoje pitanja na koja u politici prosto ne postoje odgovori, nego pusti, čekaj da prođe i baš vas briga za to. Jer na ovo ne postoji odgovor. Nema racionalnog, normalnog i razumnog odgovora na ovo."
+},
+{
+"id": "g01977",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Nemoguće ga je pronaći. Uvek sam se trudio da u politici pronađem odgovor na sve. Nekad vam je teže, nekad vam je lakše. Ja se sećam, jedanput smo mi, bio je problem, nije on bio kriv za to, iako bih to najlakše mogao da kažem, toga se, Vjerice, sećaš, oko troškova Nemanje Šarovića u Vranju. To sam se mučio mesec dana da pronađem odgovor za to i nisam mogao da pronađem, a zaista nije bila njegova krivica."
+},
+{
+"id": "g01978",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Radio je neki stranački posao i naši protivnici su to bili iskoristili. Za određene stvari u politici ne možete da nađete rešenje. Ovde ne postoji ništa što biste vi mogli na racionalan i efikasan način da objasnite građanima Srbije. Zašto vam ovo govorim? Vratiću se na ovo oko mira, stabilnosti, nepravljenju zidova i tranšeja između ljudi koji drugačije i različito misle."
+},
+{
+"id": "g01979",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Čovek sa kojim sam se pozdravio pa je pobegao kao đavo od krsta da ga neko ne vidi da se rukovao sa mnom je, ja to nisam mogao da verujem, sada sam pogledao, dakle, to je čovek koji kaže da mi nismo u stanju ni da opsujemo onako kako je on u stanju da opsuje, jer smo nesposobni i za psovke, a on je u stanju da vam kaže – j.... ti dete u detetu. Je l', ljudi, stvarno mislite da to treba da bude suština našeg političkog odnosa? O ovoj monstruoznoj rečenici neću ni da govorim. Ima i druga – dabogda te pet kolena pojele metastaze raka. Samo sam vam citirao, i to sa zvaničnog naloga."
+},
+{
+"id": "g01980",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Ja mislim stvarno da atmosfera u Skupštini, atmosfera između ljudi mora da bude drugačija i sa neuporedivo više poštovanja. Ja sam danas uzvraćao i u tom uzvraćanju sam u bar dva ili tri navrata prekršio Poslovnik dok vi niste došli na to mesto. Neki drugi su to prekršili deset puta. Ako ništa, nijednog trenutka nisam povisio ton, nisam vikao, bio sam staložen i miran, ali sam dovoljno svestan da sam u određenim trenucima preterao jer sam uzvraćao na isti način. Ono što je nama potrebno, to je potreban razgovor i sve drugo."
+},
+{
+"id": "g01981",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Koliko sam ja vas razumeo, čekamo završetak i glasanje oko potpredsednika, ide se odmah posle toga na izbor sekretara, a onda se u utorak nastavlja sednica oko, ako sam ja dobro shvatio, odbora. Dobro. Ne zaboravite samo da ti potpredsednici i da opozicija u Parlamentu ima ulogu kontrolora ne samo izvršne vlasti, već i režimske većine u Skupštini, dakle i zakonodavne vlasti. Mi ovim, sem na plenumima… Ovo je jedini plenum koji postoji, jedini plenum koji je ustavna kategorija, to je ovaj plenum kojem mi prisustvujemo, to je skupštinska sednica ili, kako smo mi nekada to nazivali – plenum, drugo ne postoji što može da bude ustavna kategorija."
+},
+{
+"id": "g01982",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Dakle, i tu mora da postoji kontrolni proces od strane opozicionih stranaka. Mi ne tražimo većinu, mi ne tražimo preko hleba pogače, tražili smo samo ono što nam po Ustavu, zakonu i po broju glasova, po volji naroda pripada. I pošto ljudi misle, pogrešno misle, oko jedne stvari, oni misle da kada mi pričamo o potpredsednicima, mnogi ljudi u Srbiji, sad ja to lako pogledam ponekad, pa vidim i poruku koju dobijem. Ljude, naravno, baš briga za sve nas, i za vas i za nas, baš briga ljude za poslanike, baš briga ljude i za članove Vlade, ljudi brinu o sebi. I oni ne mogu da se nađu u našoj koži i ne mogu da razumeju šta je to što se nama dešava i zašto se mi borimo i zašto se mi bunimo."
+},
+{
+"id": "g01983",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "A moja poruka svim tim ljudima je da to nije pitanje poslanika, da to nije pitanje hoće li se Ana Brnabić, Marina Raguš ili Bilja Pilja osećati bolje ili ne. To je pitanje elementarnih sloboda, to je pitanje elementarnog provođenja demokratskih principa i pravila, to je pitanje sloboda za građane Srbije, ne za nas, mi smo tu samo njihovi predstavnici. Da li nas vole ili ne vole, da li smo ružni ili lepi, da li smo hetero ili homoseksualci, šta god, kako god, to je pitanje samo za ljude da li oni za koje su oni glasali mogu na najbolji način da reprezentuju interese ljudi. I vidite, kad govorimo o toj kampanji, ja sam se malopre prisetio kada je govorio, i neću uopšte da govorim o vama, samo ću da vas podsetim na jednu još priču strašnih laži i to kriminalizovanje ljudi koji vam se ne dopadaju. I priča je o našem ministru finansija Siniši Malom."
+},
+{
+"id": "g01984",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Jel se sećate vi priče, kao što se ja sećam priče o Jovanjici, „Sarajevo safariju“, svemu drugom, gde ste mi ispričali kako imam pušku, pa onda se vidi da ste mi okačili veštačkom inteligencijom, jer je to valjda neko mnogo pametan bio pa mi je na levo rame okačio, valjda bolje znaju jesam li ili nisam. Sećate se priče o 24 stana Siniše Malog? I o tome su pisale novine dva ili tri meseca. Pri tome, Siniša Mali je imao samo jedan stan u Bugarskoj, i ima samo jedan stan u Bugarskoj, koji je zaradio mnogo pre politike. Samo je zgrada u kojoj je imao taj jedan stan imala ukupno 24 stana."
+},
+{
+"id": "g01985",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "I ovo sam vam samo ispričao, ne zbog toga da bih nekoga zaštitio, jer se niko te teme više ni ne seća, već da bih ukazao na mehanizam laži. Da bismo mogli da kontrolišemo i da bismo mogli da tu svoju ustavnu ulogu odigravamo, ja mislim da je velika, velika greška ovo što ste uradili sa potpredsedničkim mestima i ljudi koji su o tome razmišljali i promišljali u vašim plenumima unutar vaše poslaničke grupe, bilo gde, bilo kuda, najlakše je viknuti – dža-bu, odseci glavu nekome. Politika mora da bude promišljena, u politici svaki potez mora da se izračuna i mora da bude neuporedivo drugačiji odnos prema političkim protivnicima. A ovo je pokazivanje mišića, ne prema nama, nas baš briga, nama ste olakšali posao. A i nemojte da kašljete, nemojte da kašljete, stvarno je bezobrazno i bezobzirno."
+},
+{
+"id": "g01986",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "I još vam neko kaže da ćemo brže da vas pustimo, da poslanici neće ni da diskutuju, možemo do pet ujutru da vas držimo, i vama ništa ne vredi. Dobro sam se ja pitao ko vas je našao i gde vas je našao, ko vas je našao i gde vas je našao, gde su vas nahvatali takve, ali neverovatno. Dakle, moja molba je još jedanput, da ne bismo imali ovakav skandalozan odnos i u Kolegijumu Narodne skupštine, koji je zvanični organ, zvanično telo, da ne bismo imali ovakav odnos i u Odboru za prava deteta, a očigledno je da ćemo da imamo takav odnos i u drugim odborima, a to direktno zavisi od mesta potpredsednika. Dakle, da mi ne kažete da pričam o nečemu što dolazi u utorak, pričam o onome što je tema večeras. Dakle, ja vas molim da pre glasanja još jedanput razmislite, pa makar uzeli jednog poslanika s naše liste, jednog s manjinske, pa čak i da to ne bude proporcionalnost, da to ne bude reprezentativnost, mislim da biste ljudima u Srbiji olakšali i omogućili da na nešto drugačiji način prihvate naš rad u poslednja tri dana i da razumeju da je moguće, ako ništa drugo, da razgovaramo i da Srbiju ne uvodimo u mnogo veće tenzije."
+},
+{
+"id": "g01987",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Što se mene tiče, mislim da bi to za Srbiju bilo dobro, kao neko ko je uvek o tome pre svega razmišljao, mislim da je to važno. A što se tiče interesa naše stranke, i o tome sam razgovarao i sa predsednikom Vučevićem, i sa Anom, i Milenkom i svima drugima, vama hvala na tom poklonu. Hvala vam zato što niko nikada opoziciji tako čist penal, penal bez golmana nije omogućio. Jer o ovome možemo da pričamo mesecima i godinama i o ovome možemo da govorimo svakome kome budete govorili o poštovanju vladavine prava, jer vam je ovo dokaz par ekselans da vladavine prava nema. I još jedan detalj na koji želim da vam ukažem."
+},
+{
+"id": "g01988",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Malopre ste požurili i pohitali da aplaudirate jednom poslaniku koji je napao Briselski sporazum. Lako je to uraditi. Samo je teško voditi ozbiljnu i odgovornu politiku koja treba da sačuva mir i živote naših ljudi na Kosovu i Metohiji. I ovo sam vam rekao zato što će ovo, to što ste uradili i izgovorili, aplaudirali večeras, završiti u svim svetskim centrima moći. I ljudi su dobili jasnu i nedvosmislenu poruku i da ste protiv Evrope i da ste protiv sporazuma potpisanih i da ih tretirate kao veleizdaju."
+},
+{
+"id": "g01989",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Nemam nikakav problem sa tim jer znam da sam uradio najbolje, čak i ne potpisavši to. Evo, prihvatam da sam ja, da vam to odmah olakšam, da sam radio najbolje i u najvišem interesu ove zemlje i posebno našeg naroda na Kosovu i Metohiji. Hajde prekini da kašlješ više. Govorim vam nešto čega ćete sami da budete svesni za mesec dana, ako niste danas svesni, pa ćete drugačije da govorite. A ovo sam vam rekao zato što biste i od naših potpredsednika mogli to da čujete, pa makar na Kolegijumu da to čujete, i da ponekad i šef vaše poslaničke grupe i vaši potpredsednici mogu da čuju neki trezven, otrežnjujući, racionalan, ozbiljan i odgovoran stav."
+},
+{
+"id": "g01990",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "To je moja molba za vas. Još jednom ću se pet minuta na kraju diskusije javiti, tako da možete da računate da u narednih, koliko mi još imamo minuta, još dvadesetak minuta."
+},
+{
+"id": "g01991",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Osamnaest minuta imate još."
+},
+{
+"id": "g01992",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Računajte u narednih 30 minuta da ćemo završiti raspravu o potpredsednicima, ukoliko se vi ne budete javljali, i onda ćemo veoma kratko… A kako vas nije bre nije sramota ljudi?"
+},
+{
+"id": "g01993",
+"speaker": "Aleksandar Mirković",
+"kind": "upadica iz klupe",
+"day": 3,
+"text": "Ljudi, da li je ovo moguće"
+},
+{
+"id": "g01994",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Kako vas nije sramota? Ja moram da budem koncentrisan ceo dan da nijednu tešku reč ne izgovorim, da vodim računa o svemu. Ne radite ništa, sedite tamo, okupirate restoran pola dana i dođete da kašljete sve vreme i ništa drugo ne radite pod milim Bogom."
+},
+{
+"id": "g01995",
+"speaker": "Biljana Pantić Pilja",
+"kind": "upadica iz klupe",
+"day": 3,
+"text": "Jel može bez dobacivanja?"
+},
+{
+"id": "g01996",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "A dobacujte slobodno. Dobacujte slobodno, volim ja to. Naučio sam ja na pritisak. Onaj ko nije u stanju pod pritiskom radi i da se pod pritiskom bori nemoj da se bavi ovim poslom. Samo vas ne razumem da ste tako nevaspitani i nepristojni."
+},
+{
+"id": "g01997",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Znate, to je kao da meni neko kaže na mitingu – hajde zviždi ili viči ili laj, što ste vi radili. Ja to ne mogu da uradim. Meni neko da kaže – kašlji, ja bih mu rekao – jesi li ti normalan bre? Ja bih mu rekao – jesi li si čist u glavu? Ja da kašljem nekome zato što mi je neki plenum odredio, ne znam šta?"
+},
+{
+"id": "g01998",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Ja sam, bre, normalan čovek, imam svoje dostojanstvo. Neću da kašljem, neću da lajem, neću ništa od toga, hoću da se ponašam ko normalan čovek, da vas čujem, slušam i da odgovaram i da razgovaram i da se borim protiv vas. Pa, to je Parlament. To je suština, a ne da kašljem i da lajem. Hvala vam najlepše što ste me saslušali."
+},
+{
+"id": "g01999",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Izvinite još jednom."
+},
+{
+"id": "g02000",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Reč ima narodna poslanica Nataša Tasić Knežević."
+},
+{
+"id": "g02001",
+"speaker": "Nataša Tasić Knežević",
+"kind": "govor",
+"day": 3,
+"text": "Poštovani predsedniče Narodne skupštine, poštovane koleginice i kolege, poštovani građani Srbije, ovo je moje prvo obraćanje sa ove govornice. Iskreno, volela bih da ono bude jednostavno, iskreno, jer mislim da nam je ponekad potrebno upravo samo to. Da kažem ono što mislim, i to bez velikih reči. Danas razgovaramo o izboru potpredsednika Narodne skupštine. Zato želim da kažem nešto što mi se čini veoma važnim."
+},
+{
+"id": "g02002",
+"speaker": "Nataša Tasić Knežević",
+"kind": "govor",
+"day": 3,
+"text": "Vi jeste većina, i to niko ne osporava, ali ljudi koji sede ovde, sa ove strane dobili su poverenje građana i oni imaju pravo da budu ovde, da govore, učestvuju u radu Skupštine, jer predstavljaju 1.700.000 ljudi koji su glasali za Aleksandra Vučića – Srbija pobeđuje, kao i za manjinske liste. Mi ne moramo da se slažemo oko svega, ali moramo da se poštujemo i pre svega da pokušamo da razumemo i da vidimo iskreno, srcem jedni druge. Predsednik Skupštine u svom prvom obraćanju govorio je o dijalogu, toleranciji i snazi argumenta. Sa tim se slažem i to podržavam, ali onda se pitam – kada ćemo mi zaista razgovarati? Gde je vreme za taj dijalog o kome govorimo?"
+},
+{
+"id": "g02003",
+"speaker": "Nataša Tasić Knežević",
+"kind": "govor",
+"day": 3,
+"text": "I zašto imamo Narodnu skupštinu ako u njoj nemamo vremena da čujemo, ali i da vidimo i da, pre svega, razumemo jedni druge? Mislim da je veoma važno da među potpredsednicima budu ljudi različitih vera, političkih shvatanja i mišljenja, upravo zato što mi nismo isti. Možemo jedni od drugih da učimo, da se dopunjujemo i da zajedno budemo jači, jer jednoumlje nas ne vodi nigde, ono nas vodi samo u utopiju. Kada govorimo o demokratiji i ravnopravnosti, oni se ogledaju upravo u uvažavanju različitih mišljenja i principa i poštovanju svih građana i građanki ove zemlje i time bismo pokazali šta zaista možemo, a možemo zaista mnogo samo onda kada se međusobno uvažavamo i kada poštujemo volju 1.700.000 ljudi koji su glasali za to da Srbija pobedi. Potrebni su nam potpredsednici koji imaju hrabrosti da kažu i ono što možda ne želite da čujete."
+},
+{
+"id": "g02004",
+"speaker": "Nataša Tasić Knežević",
+"kind": "govor",
+"day": 3,
+"text": "I mislim da je to mnogo važnije nego da imate ljude koji samo klimaju glavom i potvrdno tapšu po leđima. To su poltroni, izdaće vas prvom prilikom. A zašto vam ovo govorim? Ja sam jedna od onih, i to jako dobro znaju kolege, koja je kritikovala i predstavnike vlasti i predstavnike opozicije, i to javno, u novinama. Ja sam neko ko je stao iza svakog građanina i građanke ove zemlje i nije se nikada, ali zaista nikada skrivao ni iza koga, već je stao svojim imenom i prezimenom."
+},
+{
+"id": "g02005",
+"speaker": "Nataša Tasić Knežević",
+"kind": "govor",
+"day": 3,
+"text": "I mene je prihvatila ova grupa takvu kakva ja jesam, svoja, buntovna, iskrena. I ja nikada nisam izdala ljude koji su mi dali poverenje da ih predstavljam, niti ću ikada izdati tih 1.700.000 ljudi koji su mi pružili ovo poverenje. I nikad neću izdati nekoga ko je bio i protiv nas, zato što smo mi svi građani Srbije. Mi svi predstavljamo ovu Srbiju. Kada govorimo o nacionalnim manjinama, mi kao nacionalne manjine želimo isto da budemo jednaki i želimo iskreno da govorimo o svemu onome što nas tišti."
+},
+{
+"id": "g02006",
+"speaker": "Nataša Tasić Knežević",
+"kind": "govor",
+"day": 3,
+"text": "Želimo da tražimo pravo da budemo vidljivi i da se ne skrivamo ni iza koga. Mene su Romi pitali, na mrežama, da li sam podržala SNS ili Studentsku listu, ja sam im rekla da sam podržala ljudskost, čoveka u svakome od nas. Zato što kad sam bila narodna poslanica u 13. mandatu ja sam imala sastanke sa svima, i sa predstavnicima opozicije i sa nevladinim sektorom. Evo, zna i predsednik, gospodin Vučević, i Ana koliko puta sam ih molila za milion stvari koje su nam bile neophodne. Ja sam rekla, u to vreme na sastanku, gde su bili predstavnici Roma, kada su Romi kasnili priključcima za električne energije i sa legalizacijom, oni su mi rekli – kasne Romi."
+},
+{
+"id": "g02007",
+"speaker": "Nataša Tasić Knežević",
+"kind": "govor",
+"day": 3,
+"text": "Ja sam im rekla – ja najbolje igram za produžecima. I dobili smo produžetke. Deset dana produžetaka za sve pripadnika romske nacionalne manjine i za sve ljude koji su živeli u nehigijenskim naseljima, da imaju besplatne priključke tada. Zato što sam bila prisutna tu. Bila sam neko ko je primio i razgovarao sa Romskom ženskom mrežom, ko je aktivno učestvovao u zakonu koji je bio vezan za sprečavanje ranih i maloletničkih brakova i nisam gledala ko je ko, niti ko je gde, niti bilo šta."
+},
+{
+"id": "g02008",
+"speaker": "Nataša Tasić Knežević",
+"kind": "govor",
+"day": 3,
+"text": "Hoću vama da kažem, ja sam sa mojom profesorkom sa Saobraćajnog fakulteta, jer sam ja bila na Saobraćajnom fakultetu, studirala sam taj fakultet, nisam ga završila, ali ga jesam studirala, upisala sam Akademiju, otvorena razgovarala, iako je ona podržala Studensku listu. Tad je bio 13. mandat. Rekla mi je da imate ogroman problem sa asistentima, vezanim za laboratorije. I razmišljala sam na koji način možemo da podstaknemo studente da upisuju i nastavničke smerove. I tada sam, takođe kada sam bila narodna poslanica, zajedno u Ministarstvu prosvete razgovarala sa ministrom i sa članovima Kabineta i došli smo do toga da se dobiju specijalne stipendije koje će biti afirmativne za upisivanje nastavničkih smerova."
+},
+{
+"id": "g02009",
+"speaker": "Nataša Tasić Knežević",
+"kind": "govor",
+"day": 3,
+"text": "A šta bi bilo da ja nisam bila tu? Šta bi bilo da niko od ovih ljudi nije bio tu? Šta bi bilo da nije bilo te različitosti u parlamentu? Ne bismo bili nigde. Zaista nigde."
+},
+{
+"id": "g02010",
+"speaker": "Nataša Tasić Knežević",
+"kind": "govor",
+"day": 3,
+"text": "Unutar svake zajednice postoje oni koji različito misle, kao i unutar svake porodice. Pa opet, porodica se ne rastura zato što neko drugačije misli, već se porodica čuva. Čuva se to jedinstvo. Koga mi ovde imamo? Imamo pripadnike različitih nacionalnih manjina."
+},
+{
+"id": "g02011",
+"speaker": "Nataša Tasić Knežević",
+"kind": "govor",
+"day": 3,
+"text": "Rome, Slovake, Mađare, Rumune. Znači – hvala na rumunskom. Znači – dobar dan na romskom. Mislim da je Srbija zemlja svih nas i da moramo čvrsto da stanemo uz nju takvi kakvi jesmo, a previše smo se navikli da gledamo jedni na druge, ko je za koga glasao, ko je čiji, ko je sa kim, zaboravili smo osnovno načelo ljudskog bića, a to je da smo svi mi jedna porodica. Kada kaže šta je čovek?"
+},
+{
+"id": "g02012",
+"speaker": "Nataša Tasić Knežević",
+"kind": "govor",
+"day": 3,
+"text": "Čovek je neko ko je pre svega iskren prema svima nama. Čovek ima sve brige, radosti, svoje greške i svoje dostojanstvo, i svaki čovek ima pravo da pogreši i da svoje greške ispravi, pa ponovo pogreši, ponovo ispravi, i to je ljudska priroda i hvala gospodu Bogu na tome da svako od nas, jer se svima daje prilika da budemo bolji. I zašto kažem, da je bitno šta je čovek, zato što svi mi u sebi, i jedni i drugi moramo da vidimo to ljudsko, čovečje. I zato bih volela da se malo manje osuđujemo da vidimo, zaista da vidimo ljude onakvima kakvi oni zaista jesu i da volimo bližnjeg svoga kao samoga sebe, a u poslanici Apostola Jakova piše – gospod se protivi gordima, smirenima daje blagodet. To sam naučila u crkvi."
+},
+{
+"id": "g02013",
+"speaker": "Nataša Tasić Knežević",
+"kind": "govor",
+"day": 3,
+"text": "Ja od svoje sedme godine pevam za pevnicom zajedno sa sestrama. Ako sam se nečim naučila to je strpljenje i molitvi i tome da se nikada ne pogordim, i da prihvatim kritiku i kada nešto pogrešim da mi se to kaže i da onda ponovo uradim nešto i da bude bolje. I, samo tada uspevamo kada prihvatimo kritiku i kada ispravljamo sebe da ego spustimo i tek tada dobrota može da nastane. Mi lično ne moramo da se slažemo, ne moramo čak ni da se dopadamo jedni drugima, ali ne smemo da gubimo poštovanje, jer gde će se onda izgubiti ako izgubimo to poštovanje. Milion i 700 hiljada ljudi koje je glasalo za Aleksandra Vučića - Srbija pobeđuje i preko 100 hiljada ljudi koje je glasalo za manjinske stranke i mi ih onda nećemo vidite, ali moramo da poštujemo i te ljude, da ih se svakog puta setimo."
+},
+{
+"id": "g02014",
+"speaker": "Nataša Tasić Knežević",
+"kind": "govor",
+"day": 3,
+"text": "A kada sam rekla da moramo da vidimo dobro jedni u drugima mislim da zaista vidimo jedni druge. Možemo jedni druge sada da pogledamo i jedni drugima da kažemo da samo ako zaista želimo dobro Srbiji, a to stvarno mislim, ne možemo bez ovih milion i 700 hiljada ljudi i bez ove poslaničke grupe, ni bez ovih manjinskih grupa, jer ko će onda da pita nekoga – izvini, a gde sam tada ja, gde smo tada mi, a gde smo tada svi, postaćemo utopija i izdaće nas prvom prilikom, baš onaj koji nas je tapšao po ramenu. Hvala vam puno."
+},
+{
+"id": "g02015",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Željko, možda ste slučajno uključili."
+},
+{
+"id": "g02016",
+"speaker": "Željko Hubač",
+"kind": "govor",
+"day": 3,
+"text": "Ja bih hteo samo nešto da kažem. Ja se izvinjavam predsedavajući."
+},
+{
+"id": "g02017",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Po kom osnovu? Morate da kažete po kom osnovu."
+},
+{
+"id": "g02018",
+"speaker": "Željko Hubač",
+"kind": "govor",
+"day": 3,
+"text": "Ja ću samo formalno reći da je povreda Poslovnika 103."
+},
+{
+"id": "g02019",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Ne može, morate ponovo da se prijavite da bih vam dao reč."
+},
+{
+"id": "g02020",
+"speaker": "Željko Hubač",
+"kind": "govor",
+"day": 3,
+"text": "Ja ću reći sada zbog toga što pravno pratim normative, reći ću povreda Poslovnika, priča van teme, ali Nataša, molim vas gospodo, molim vas, molim vas Nataša."
+},
+{
+"id": "g02021",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Ja želim da dozvolim da počne priča kolega, da vidimo gde će to ići. Molim vas, mislim da će biti pomirljivo i da će to biti korisno za ovaj dom. Ja ću dozvoliti."
+},
+{
+"id": "g02022",
+"speaker": "Željko Hubač",
+"kind": "govor",
+"day": 3,
+"text": "Ja vas molim, želim da kažem nešto Nataši Tasić koju znam. Oprostite, želeo sam da reagujem."
+},
+{
+"id": "g02023",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Ne možete direktno."
+},
+{
+"id": "g02024",
+"speaker": "Željko Hubač",
+"kind": "govor",
+"day": 3,
+"text": "Oprostite, primam upozorenje. Izvinite, želeo sam zaista da reagujem na ovo izlaganje u kontekstu sledećem, a to je da svi problemi romske zajednice, pošto živim u naselju gde ima puno Roma, svi problemi romske zajednice bi trebalo da se rešavaju izvan partijskih okvira i u tom kontekstu ako mogu kao narodni poslanik Studentske liste bilo šta da pomognem, saslušaću sve ono što Nataša ima da kaže. Izvinite, ovo sam najiskrenije, bez imalo cinizma izgovorio, u najboljoj nameri. Oprostite ako sam na bilo koji način zloupotrebio Skupštinu. Hvala vam najlepše."
+},
+{
+"id": "g02025",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Morate ponovo da se javite. Nataša želi da se javi. Izvolite Nataša."
+},
+{
+"id": "g02026",
+"speaker": "Nataša Tasić Knežević",
+"kind": "govor",
+"day": 3,
+"text": "Hvala vam puno na svemu. Htela bih samo jednu stvar da vam kažem, a to je i ono što sam rekla u svom izlaganju. Rom znači čovek, u romskom jeziku ne postoji reč mržnja, u romskom jeziku postoji reč ljubav i baš zato sam i započela svoje prvo izlaganje na romskom jer želim da ljubav vlada ovde. Želim da ljubav ponovo zacari u Srbije, želim da Srbija bude jaka kao što je nekada bila i želim da svi jedni druge pogledamo iskreno, od srca. Hvala."
+},
+{
+"id": "g02027",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Zahvaljujem se na ovom emotivnom i iskrenom izlaganju. Poslednji govornik za večeras je poslanik Aleksandar Marković. Poslanik Aleksandar nije tu. Onda predstavnik predlagača ima reč."
+},
+{
+"id": "g02028",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Zahvaljujem. Ja sam srećan kada postoji neka vrsta saglasja po važnim pitanjima, voleo bih da ste pokazali takvu vrstu pažnje i prema Romima i romskom pitanju, ali i po sastavu vaše poslaničke grupe i po drugim pitanjima. Jasno je taman i po broju Srba sa Kosova i Metohije koliko vam je do toga suštinski stalo. I bez obzira na to, dobro je da imamo slične stavove po bilo kojem pitanju. Ja ću pokušati da izvučem jedan krunski dokument ali i krunski argument da vas ubedim da razumete koliko je važno da promenite odluku oko potpredsednika."
+},
+{
+"id": "g02029",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Naime, sećate se izbora 2020. godine kada je najveći deo opozicije bojkotovao ove izbore i mi smo tada imali zajedno sa svima, većina je bila skoro 180 poslanika. Od šest potpredsednika Narodne skupštine, a predsednike Narodne skupštine bio je Ivica Dačić iz Socijalističke partije Srbije, tada Srpska napredan stranka kao ubedljivo najveća i najmoćnija imala je samo jednog potpredsednika i to je bio Vladimir Orlić. Dakle, samo jednog potpredsednika smo imali. Od predsednika i šest potpredsednika imali smo samo jednog potpredsednika. Zašto je to važno?"
+},
+{
+"id": "g02030",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Zato što čak i kada glasate zajedno sa nekim, važno je da podstičete različitosti, važno je da podstičete kontrolne mehanizme, a u svim drugim mandatima gde je opozicija učestvovala, imali smo njihove predstavnike, tu za ovim stolom gde vi sedite i gde bi trebalo da sedite zajedno sa potpredsednicima Narodne skupštine. Negde devedesetih godina politika je bila – izvuci potpredsedničko mesto, imaćeš jednog aktivistu na terenu koji će moći da koristi automobil. Manje se putovalo, siromašna je zemlja bila, teško je stanje bilo i ko god se izbori za to potpredsedničko mesto, ti se sećaš toga, baš je tako bilo, taj je bio zadužen da obilazi dva, tri, četiri okruga, jer bi imao besplatno gorivo, imao bi vozača i sve drugo. Danas to vreme nije tako. Možete da ih imate deset, neće vam to mnogo pomoći, kao što ni nama neće mnogo odmoći to što nemamo nijedno."
+},
+{
+"id": "g02031",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Ono što će nam odmoći svima, to je što ste napravili vašom voljom, vašom željom, takvom atmosferom da smo mi kužni i ružni, a da ste vi ćaci ili ćacad, kako neki kažu, a da ste vi Bogom dani da budete sami, da odlučujete o svemu, da nikoga ništa ne pitate, da nikoga ništa ne slušate i da vas niko nigde ne kontroliše. Kada se u to uđe, onda su sve dalje političke aktivnosti uvek, metaforički govorim, na ivici noža, jer mi nismo divljaci i ne služimo se ni noževima, ni petardama, ni suzavcima, topovskim udarima, niti bilo čim drugim. Ali, kada vam je atmosfera na ivici nož, onda ste uvek više i bliže vaninstitucionalnom delovanju nego institucionalnom. Zato smatram da je od presudnog značaja da tu odluku promenite, da razumete šta je to što smo vam govorili. Namerno nismo hteli da upadnemo u zamku i da govorimo nešto o vašim pojedinim kandidatima."
+},
+{
+"id": "g02032",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Imali smo pripremljeno, mogli smo da kritikujemo … Prekinite više da kašljete. Prekinite i kada vam neko čini uslugu, prekinite, naučite se elementarnom redu da poštujete onoga ko govori. Ako vi nemate potrebu da govorite, bar ćutite. Dakle, mislim da je veoma važno …"
+},
+{
+"id": "g02033",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Nikad ovo nisam video u svom životu. I vi ste profesori univerziteta, e majko rođena, nije ni čudo što nam deca ništa ne znaju. Dakle, ja bih vas zamolio još jednom i zbog Kolegijuma Narodne skupštine i zbog Odbora za prava deteta, zamolio bih zbog bolje atmosfere u celom društvu, zamolio bih zbog više poštovanja koje bismo morali da pokazujemo jedni prema drugima zato što bismo imali priliku i da češće razgovaramo. Svaki razgovor je lekovit i blagorodan. Zamolio bih vas i zbog toga što će ovo značiti da pošaljemo dobar signal i Evropi, ali i celom svetu da možemo da razgovaramo i da možemo u budućnosti da čuvamo mir i stabilnost."
+},
+{
+"id": "g02034",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Ne zaboravite, od svega ovog što sam vam rekao mnogo mi je važnije nešto drugo. Danas, Nacionalna služba za zapošljavanje dobila je najveći broj najava u poslednjih tri ili četiri godine od ljudi sa terena gde im je potrebna pomoć u pronalaženju novog posla. To je zato što svi zajedno šaljemo signale nesigurnosti, nestabilnosti. Vide ljudi da u zemlji vladaju nekakvi vračarci, ovakvi ili onakvi, ko god, neki kriminalci, vide ljudi da mi nismo u stanju da se usaglasimo ni oko čega, čak ni oko potpredsedničkih mesta. Time razumeju da će biti velika volatilnost i velike političke turbulencije u budućnosti."
+},
+{
+"id": "g02035",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "U takvo okruženje niko ne želi da dođe. U takvo okruženje, u takav poslovni ambijent niko ne želi da dođe. Znam da mnoge od vas to ne interesuje, ali me saslušajte, jer sam učestvovao u dovođenju stotine investitora u ovu zemlju. Znam šta je to što pravi najveći problem. Kada ljudi vide političku nesigurnost, kada ljudi osete političku nestabilnost, nigde se to brže i jasnije ne oseti kao ekonomiji, a posebno u dovođenju investitora."
+},
+{
+"id": "g02036",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "I već imamo probleme sa odlaskom dela radno intenzivnih investitora odbijanjem dela kapitalnih intenzivnih investitora, da ostanu pri projektima u ovoj zemlji. Stvarno bi trebalo da vas bude sramota, ali ne interesuje ih uopšte. Baš je tužno, koliko god se čovek trudio da bude pristojan, i da vam kaže nešto što ne može da vam smeta, uopšte vas ne kritikujem ne napadam, ne govorim, vidite gospodine Čupiću, deset minuta traje ovo kašljanje, nakašljavanje, iskašljavanje, i ja nisam znao da je ovo dom i centar za tuberkulozu, nego sam mislio da je ovo Narodna skupština."
+},
+{
+"id": "g02037",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Ja se izvinjavam, dakle, ja moram da se umešam u ovom trenutku i zaista je suv vazduh i meni se kašlje, suzdržavam se koliko god mogu, izvinite molim vas, moram da završim. Dakle, nije bilo sinhronizovanih kašljanja, toga je bilo na žalost prethodnog dana, bilo je sporadičnog i ja zaista ne vidim nikakvu lošu nameru u tome i molim vas da budemo efikasni i da završimo ovu raspravu, i imamo poštovanje i prema svom vremenu i prema vremenu naših građana."
+},
+{
+"id": "g02038",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Da vam ja kažem kako to ide, i kako je sinhronizovano i kako je sinhronizovano, nema kašljanja i niko nema problem sa suvim vazduhom i ja imam problem sa nedostatkom vode, a od njih niko nema problem sa suvim vazduhom kada vi govorite, jer nijedan kašalj niste čuli u ovih 30 sekundi. Kako počnem da govorim, tako su svi dobili tuberkulozu i niko nema problem sa suvim vazduhom. Ja imam problem sa nedostatkom vode, niko od njih nema problem sa suvim vazduhom kada vi govorite, jer nijedan kašalj niste čuli u ovih 30 sekundi. Kako počnem da govorim, tako su svi dobili tuberkulozu istog sekunda i to najteži oblik tuberkuloze, ne bi li samo prekinuli ono što govorim, ali dobro, to je nešto na šta smo navikli i to je deo onoga o čemu smo pričali u odnosu prema institucijama i poštovanju prema političkim protivnicima, i svemu drugom. Ja vama želim uspeh u vašoj nakani da ukinete, u vašoj nameri da ukinete demokratiju u Srbiji, da ukinete nešto što je postojalo kao običajno pravo, tradicija, demokratska procedura, 35 godina u Srbiji."
+},
+{
+"id": "g02039",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Posle 35 godina, a obećali ste narodu izgradnju institucija, posle 35 godina srušili ste konsultacije, osnovne elementarne temeljne dogovore unutar Narodne Skupštine Republike Srbije, koje nikome u tih 35 godina nije palo na pamet da sruše. Čestitam vam na tome i uspeli ste u životu, mnogo uspeha vam želim, a nama ostaje samo da vaše odluke prihvatimo i da nastavimo da se borimo. Vama čestitam što ćete na kolegijumu imati, ako ga uopšte bude zbog onog jednog osam prema jedan, do deset prema jedan i što ćete u odboru za prava deteta imati devet prema jedan, i to je onako baš prava demokratska praksa i siguran sam usklađena sa evropskom praksom, pa dobro. Čuli smo, ali u krajnjoj liniji što bi vam sve to trebalo, vi ste naučili da govorite one vocap grupe, vajber grupe, šta će vam Skupština, odbori, šta će vam potpredsednici koji drugačije misle. Vama hvala na tome što ste nas uz sve to kašljanje na kraju krajeva saslušali i ponekad vas to dekoncentriše, posebno kada ste umorni, ali ja to volim i volim izazove i pritiske i hvala što ste saslušali i što niste psovali dok sam govorio i mi to umemo da poštujemo i naravno da nećemo psovati i želim vam uspeh u izglasavanju sopstvenog, pogrešno je da kažemo sopstvenog, može i sopstvenog političkog ubistva, ili ti političkog samoubistva, preciznije i želim vam mnogo uspeha i nastavite u tome."
+},
+{
+"id": "g02040",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Živela Srbija. Samo pogledajte kako sam završio, nijedan kašalj se nije čuo, samo da imate u vidu."
+},
+{
+"id": "g02041",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Reč ima narodni poslanik Jovo Bakić."
+},
+{
+"id": "g02042",
+"speaker": "Jovo Bakić",
+"kind": "govor",
+"day": 3,
+"text": "Poštovani predsedniče, poslanice i poslanici, samo ću odgovoriti kratko na nekoliko stvari koje su se čule. Ne znam ko je sve ispoljavao zadovoljstvo i sreću što je Studentska lista pobedila. To mogu biti Radoje Zvicer i supruga Veljka Belivuka, ali što se njih tiče oni nemaju podršku Studentske liste. Oni mogu podržati koga god hoće ali Studentska lista njih podržati neće. Druga stvar, što se tiče veroispovesti i Crkve."
+},
+{
+"id": "g02043",
+"speaker": "Jovo Bakić",
+"kind": "govor",
+"day": 3,
+"text": "Svaka vera u Boga je dozvoljena, Crkva će imati normalan rad kao i do sada, tu nema nikakvih promena. Svi vernici mogu biti potpuno spokojni, ništa se neće promeniti u njihovom životu. Kritika patrijarha nije isto što i kritika Crkve. Izvinite ali to je moj stav. Što se tiče demokratije, institucija, znate da je neko drugi govorio o tome ja bih imao puno poverenje ali sa obzirom na četrnaestogodišnje iskustvo i naročito na iskustvo poslednje dve godine kada je vođen rat protiv prosvete i mladosti jedne zemlje, to teško može da se prihvati."
+},
+{
+"id": "g02044",
+"speaker": "Jovo Bakić",
+"kind": "govor",
+"day": 3,
+"text": "Inače, sve ovo što ste vi načelno govorili mogao bih da potpišem. Problem je što se nije tako postupalo sa pozicija vlasti. Kada govorimo o nacionalnim manjinama, Studentska lista je ubedljivo pobedila i u Novom Pazaru i u Sjenici. Dakle, Bošnjaci su mahom glasali za Studentsku listu, a takođe je pobeđena i SNS. Prema tome, to je jedna stvar kada je reč o Bošnjacima."
+},
+{
+"id": "g02045",
+"speaker": "Jovo Bakić",
+"kind": "govor",
+"day": 3,
+"text": "Druga stvar kada je reč o Mađarima, Savez vojvođanskih Mađara je čini mi se imao šest poslanika prethodno, sada ima dva. Drugim rečima Studentska lista je ubedljivo pobedila i među Mađarima. Naposletku, tri četvrtine Slovaka glasalo je za Studentsku listu. Drugim rečima kao ubedljivi pobednici među manjinskim narodima u Srbiji smatramo da treba odati poštovanje ljudima iz tih zajednica koji su glasali za Studentsku listu. Sada, jednu stvar da kažem."
+},
+{
+"id": "g02046",
+"speaker": "Jovo Bakić",
+"kind": "govor",
+"day": 3,
+"text": "Mene je duboko ganulo izlaganje, ovo govorim iz srca, gospođe Tasić Knežević. U ime naše poslaničke grupe obećavam da ćemo uvek biti otvoreni za probleme Romske zajednice i da uvek može da nam se obrati. Mi ćemo sa zadovoljstvom sarađivati sa gospođom Tasić Knežević. Naposletku još nešto. Problem je ne samo u poslednjih 14 godina nego od početka višestranačja u jednom potpuno naopakom političkom sistemu koji je stvoren, političkom sistemu koji je zasnovan na duboko ukorenjenom klijentelizmu gde se patronažno klijentelistički odnosi prostiru kroz društvo blagodareći postojećim političkim strankama."
+},
+{
+"id": "g02047",
+"speaker": "Jovo Bakić",
+"kind": "govor",
+"day": 3,
+"text": "Nije slučajno što su stranke političke doživele brodolom na ovim izborima. One su doživele brodolom jer su svojom političkom praksom pokazale da su otuđene od naroda. U takvoj situaciji mi moramo da nalazimo drugačije mehanizme. Potpuno razumem da se vi osećate povređenim i razumem vas zbog čega je to tako ali mi moramo da stvorimo drugačiji politički sistem i tada će opet političke stranke biti sasvim dobrodošle kada se same restrukturišu. Možda će se pojavljivati nove, možda će se neke stare revitalizovati, to ćemo videti."
+},
+{
+"id": "g02048",
+"speaker": "Jovo Bakić",
+"kind": "govor",
+"day": 3,
+"text": "Što se tiče tajkuna, znate Siniša Mali je ipak jedan tajkun, Nenad Popović je ipak jedan tajkun, Karići su takođe tajkuni, pa onda veze koje imate sa Stankom Subotićem Canetom to je, takođe tajkun. Vi ste pustili da to suđenje zastari, da se on vrati u zemlju. Održava s vama najbolje odnose."
+},
+{
+"id": "g02049",
+"speaker": "Ana Brnabić",
+"kind": "upadica iz klupe",
+"day": 3,
+"text": "Na šta ovo liči?"
+},
+{
+"id": "g02050",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Ja se izvinjavam, u pravu ste. Molim poslanika Bakića da se vrati na temu. To je upozorenje."
+},
+{
+"id": "g02051",
+"speaker": "Jovo Bakić",
+"kind": "govor",
+"day": 3,
+"text": "Pa, onda Jovanjica, pa Konjuh, pa to su afere koje su vezane za vaš režim, meni je žao. To su tone i tone skanka i marihuane."
+},
+{
+"id": "g02052",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Gospodine Bakiću, izričem vam opomenu."
+},
+{
+"id": "g02053",
+"speaker": "Jovo Bakić",
+"kind": "govor",
+"day": 3,
+"text": "Zbog čega?"
+},
+{
+"id": "g02054",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Zato što se niste u dogledno vreme vratili na temu. Znamo šta je tema. Taman smo je završili. Ja se molim da se ne udaljavate."
+},
+{
+"id": "g02055",
+"speaker": "Jovo Bakić",
+"kind": "govor",
+"day": 3,
+"text": "Ja sam objašnjavao zbog čega mi biramo potpredsednike sa naše liste, a ne i sa drugih lista. Ovo je sve bilo u kontekstu toga, a vaše je pravo da me kaznite kao i druge. Zahvaljujem se. E, da, otkud nadimak Oskar?"
+},
+{
+"id": "g02056",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Reč ima predlagač, narodni poslanik, gospodin Vučić. Izvolite."
+},
+{
+"id": "g02057",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Ja vam se zahvaljujem. Nisam imao ništa protiv reči koju je izgovarao gospodin Bakić u odnosu na jutrašnji histerični istup, neko mu je rekao da popije Bromazepam, pa da deluje malo mirnije večeras, pa će to da bude drugačije. Kaže gospodin Bakić – kritika patrijarha nije kritika crkve. Moram da vam kažem, patrijarh predstavlja našu crkvu, a nije samo pitanje kritike, već je pitanje pogrdnih naziva koji ste koristili za našeg patrijarha nazivajući ga profitije, čime ste želeli da kažete da je orijentisan ka mahinacijama finansijskim manipulacijama i da mu je važniji profit od onoga što je njegov posao u odnosu prema pastvi, prema narodu i prema crkvi. To mnogo više govori o vama nego o našem svetom Patrijarhu."
+},
+{
+"id": "g02058",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Dovoljno govori o odnosu Studentske liste prema crkvi i dobro je da to ljudi čuju. Ako mogu samo da vas zamolim za malo pažnje. Rekli ste da ne govorim ja o demokratijama i institucijama mogli biste to sve da potpišete. Videli govori vam čovek za čije vreme u 14 godina ni jedna televizija nije ugašena, a vi ste za 14 dana tri puta pokušali da ugasite jednu televiziju i još nekoliko zato što niste 14 dana, a ne 14 godina u stanju da trpite drugačije mišljenje. Kažete posebno zbog poslednje dve godine kada smo izvršili veliki napad na prosvetu."
+},
+{
+"id": "g02059",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Bio je toliko strašan napad na prosvetu da ste formirali partijske stranačke odbore na našim fakultetima, na našim školama, a mi povećali plate prosveti i visokom obrazovanju od 22%, ono što nikada nisu imali kao toliko i tako veliko povećanje. Tu sad ima još jedna važna stvar. Vidite, ovi vaši poslušnici podrepaši, pokorne sluge iz tužilaštava i policije, gone ljude zbog sigurnih glasova. Nikad nisam razumeo šta je tu problem i šta je tu protivzakonito? Hapsite ljude zbog sigurnih glasova."
+},
+{
+"id": "g02060",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Kažete – skupljali su se u toj i toj instituciji. Ljudi, vi ste nam okupirali fakultete, vi ste nam blokirali škole, vi ste nam decu izvukli iz škola. Na fakultetima se ne uči nego se vodi politika, što je suprotno Ustavu Srbije. I sve to mi smo pustili. Kao i više od 30 hiljada kriminalnih blokada ulica, trgova i svega drugog u našoj zemlji."
+},
+{
+"id": "g02061",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Pustili, demokratski čuvali ljude i gledali da im se nigde ništa ne dogodi. Najveći deo napada je išao sa te strane, najpre prema organima reda, a kasnije prema svima drugima. Prema svima drugima, videli ste i napad na gospodina Bogdanovića, koji je upucan sa dva metka, nekoliko ljudi je nožem ranjeno i uvek je to bio slučaj takav da je jedan od pripadnika studentsko-blokaderskog pokreta to uradio onome koji drugačije misli. Toliko o demokratiji. Kada govorite o principima ovde u Narodnoj skupštini, uvek smo imali potpredsednike iz opozicije, uvek."
+},
+{
+"id": "g02062",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "A vaše objašnjenje, samo da vidite koliko je netačno, i ne tražim vam izvinjenje, srećan sam jer vidim da se niste bavili analizom izbora, vi ste pobedili, vi se bavite analizom progona a ne analizom izbora, u Sjenici niste pobedili vi, u Sjenici smo pobedili mi. Mi smo bili najsnažnija politička stranka, zatim vi, zatim lista gospodina Zukorlića. I mi nemamo nikakav problem, iako smo pobedili u Sjenici. Verovatno smo dobili gotovo sve srpske glasove i nešto bošnjačkih glasova, još nismo kompletnu analizu napravili. Ali, moje pitanje je – a kakve to veze ima?"
+},
+{
+"id": "g02063",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Što gospodin Zukorlić ne bi dobio svog predstavnika ovde? O čemu vi govorite? Kažete – mi smo tu pobedili pa ćemo mi da damo naše poslušnike, sa naše liste, da budu tu kao potpredsednici. Vi morate da napravite reprezentativnost. Mi smo vas pobedili u sedamdeset i nešto opština i vi nećete da date ni jednog potpredsednika za to, ni jednog potpredsednika za to nećete da date."
+},
+{
+"id": "g02064",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Ni to nije dovoljno. Ništa nije dovoljno, zato što ste vi rešili da vi menjate politički sistem i tu dolazimo do vaše najopasnije izjave, ovo sve ostalo su petparački trikovi koje je lako objasniti, a to je kada ste rekli da je narod nezadovoljan političkim partijama. Da, tačno je. Vodi se ta kampanja protiv partija. Ono što ste vi napravili, kad govorite o tajkunima, i o tome ću nekoliko reči, vi ste, ljudi, istinski tajkunsko-parazitski sloj."
+},
+{
+"id": "g02065",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Vas 95% ljudi radi u državi. Niko vas dirao nije. Hranili smo vas i tetošili i čuvali kao malo vode na dlanu, lepo živeli i svi bogato živeli. Ovde imate one, pobeže onaj što je 300 hiljada evra klepio, nešto ga sramota pa otišao negde…"
+},
+{
+"id": "g02066",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Izvinite, ja moram i vas da upozorim, kao i gospodina Bakića."
+},
+{
+"id": "g02067",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Hvala vam, pogrešio sam oko ove jedne reči, vodeću računa dalje. Samo želim da odgovorim na sve. Govorili ste o nekim imenima. Za neke ste ljude u pravu. Siniša Mali nije nikakav tajkun, Siniša Mali je svoj novac zaradio do 2012. godine a od 2012. godine je radio najodgovornije poslove, časno i pošteno, iako ja znam da ste dobili nalog da mu pronađete nešto zbog čega bi morao da bude uhapšen, jer to kod vas ide po nalogu a ne po zakonu, ne po tome da li je to neko uradio ili ne."
+},
+{
+"id": "g02068",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Zato su išle te laži od 24 stana u Bugarskoj i o mnogo drugih stvari. A za ove druge, tačno je. Nego da vas pitam, kad već pričamo o tome, a što nam niste predstavljali, iako ja to nikada ne bih rekao, gospodina Čupića kao tajkuna? Što nam niste predstavili vašeg budućeg premijera kao tajkuna? Ovog koji vas je finansirao kao najveći finansijer kampanje Nordeus, Branko."
+},
+{
+"id": "g02069",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Što nam to niste rekli? Čovek nije platio 30-40 miliona evra poreza ovde u zemlji, nego otišao u Irsku. Vi govorite nekome o tajkunima? Pa, vi ste upravo tajkunsko-parazitska lista. Baš to i ništa drugo."
+},
+{
+"id": "g02070",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Što se tiče, završavam, ne brinite, Stanko Subotić Cane, inače, u svojoj zvaničnoj izjavi je obelodanio, i ja to imam negde, koliko je novca dao vašim kolegama iz Demokratske stranke. Mislim da je napisao, ubite me, pet ili 10 miliona evra. To je bilo njegovo zvanično saopštenje. Ja ne znam, pojma nemam, koliko godina ni traga, ni glasa nisam čuo od tog gospodina. E, toliko da imate u vidu kakve vi istine govorite."
+},
+{
+"id": "g02071",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "A što se tiče Oskara, da biste vi razumeli o čemu je reč, pošto ste to, primetili ste, dragi prijatelji, to je onako sa posebnim značajem naglasio, pošto oni teatralno, jutros je glumatao histeričnu tetku, a sad onako sav miran – a gde nam je Oskar? Nemam pojma. Nikad nisam bio ni na „Skaju“, ni na „Skajpu“. Nemam pojma ni o čemu od svega toga, niti me interesuje, a glavna optužba im je bila oduvek, podsetiću vas – dogovorio je Vučić da ovaj ne sme da leži, Šarić glavni, ne mogu imena da se setim, Darko, ne sme da mu bude kazna deset godina ili tako nešto. Eno, čovek je u zatvoru 14 godina i teško da je iko mogao da predvidi da će toliko dugo da bude u zatvoru, imajući u vidu da mu se do tog trenutka nisu stavljala na teret ubistva koja mu se stavljaju na teret tek od 2022. godine ili 2023. godine, na osnovu te komunikacije."
+},
+{
+"id": "g02072",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Šta je to što vi, u stvari, meni govorite? Govorite mi da pojma nemate o čemu pričate. Vi ne znate ni sami šta biste. Nisam nikad video tog čoveka, a nisam mu video nikada ni brata. Nikada nisam video ni Luku Bojovića."
+},
+{
+"id": "g02073",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Nikada nisam video ni Veljka Belivuka i nikada ni sa kim od njih nisam razgovarao. I nemojte da zaboravite da su ti ljudi u zatvoru zato što sam ih ja pohapsio, a ne vi i u tome je razlika između mene i vas i zato oni navijaju za vas, a ne za nas. E u tome je razlika."
+},
+{
+"id": "g02074",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Ja se izvinjavam, deset minuta niste u temi. Ja sam dopustio repliku, ali ovo je zaista prevršilo svaku meru."
+},
+{
+"id": "g02075",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "U pravu ste, privodim kraju. Nekako čudno mi je. On je to noćas sve komšije uznemirio kada je vežbao onaj jutrošnji nastup. Zamislite sada mene da kažem – a kako li je to zaboravio po drugi put danas da pomene vračarski klan? To su oni koji danas upravljaju Srbijom."
+},
+{
+"id": "g02076",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "To su oni koji danas pale teretane, to su oni koji danas reketiraju naše mesare, tesare, klesare i sve biznismene po Srbiji. Kako to da ta kriminalna grupa koja upravlja Srbijom u ime Studentske liste je opet zaboravljena i ponovo ih nisu pomenuli. To je inače, da vam kažem ime glavnog tog čoveka, Džoni Vušović. Mi tražili njegovo izručenje na Dominikani. Ovo je interesantno za vas, da znate."
+},
+{
+"id": "g02077",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Bio je na Dominikani ili Dominikanskoj Republici, ubijte me. Mi tražimo izručenje i čekamo u 06.00 ujutru. U 03.30 ga jedna od najmoćnijih svetskih agencija otima i nikada nam ga ne isporučuje zato što je važne poslove obavljao za jednu od najmoćnijih svetskih agencija. Samo da to imate u vidu, ali to ćete sve da savladate. Doći će vreme."
+},
+{
+"id": "g02078",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Ali mi je čudno kako to da izbegavate da pominjete vračarski klan. Kako to da vam nikad ne padne na pamet? Kakve su to tajne veze između Studentske liste i vračarskog klana, osim što sam video četvoricu juče…"
+},
+{
+"id": "g02079",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Ja se izvinjavam, uz sav rizik, moram..."
+},
+{
+"id": "g02080",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Izvinite, završio sam ovo. Da završim oko potpredsednika."
+},
+{
+"id": "g02081",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Ja ću ovde preuzeti na sebe. Zaista bih vam izrekao opomenu, ali to neću uraditi, molim vas na potpredsednike i da završavamo, molim vas."
+},
+{
+"id": "g02082",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Kokanoviću, nemoj da vičeš, nemoj da vičeš i nemoj da pretiš. Je l' si me čuo, e? Je l' vidite, da ste napravili drugačiju atmosferu u Skupštini sa više poštovanja, da ste nas poslušali da izaberete potpredsednike, drugačiji bi odnos bio, a ovako vam je lepo kada dobacujete, možete da vičete šta god hoćete, a mislite da odgovor neće da dobijete. Odgovor ćete da dobijete uvek i tako demokratija funkcioniše. Zato vas još jedanput pre glasanja molim da razmotrite ovu svoju katastrofalnu odluku, da je promenite, da sagledate i rezultate i izbora u Sjenici, gde ste izgubili, a ne pobedili, dakle, i da onda donesete odluku u skladu sa interesima građana Srbije."
+},
+{
+"id": "g02083",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Ne molim vas ja ovo zbog sebe, ja vas ovo molim zbog građana Srbije. Ako hoćete – hoćete, nećete – nećete. Mi ćemo svoj posao da nastavimo da radimo, borićemo se. Hvala vam što ste mi dozvolili da odgovorim na teške optužbe, ovog puta drugačijim stilom iznete. I ja mislim da je to demokratski."
+},
+{
+"id": "g02084",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Mislim da je bilo pogrešno da dobijete opomenu. Meni ništa ne smeta. Ja uživam kad razgovaram sa vama. Vi mi pružite priliku da odgovorim na sve ono što ste lagali svih ovih godina. Hvala vam."
+},
+{
+"id": "g02085",
+"speaker": "Aleksandar Vučić",
+"kind": "govor",
+"day": 3,
+"text": "Živela Srbija!"
+},
+{
+"id": "g02086",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Ja se izvinjavam, ali ja ću iskoristiti priliku da pozovem sve narodne poslanike, mi smo svi jedna izborna jedinica, narodni poslanici svih građana Srbije, da u ime osećaja za meru više ne ulazimo u ovakve rasprave. Javio se narodni poslanik Balint Pastor. Po kom osnovu?"
+},
+{
+"id": "g02087",
+"speaker": "Balint Pastor",
+"kind": "upadica iz klupe",
+"day": 3,
+"text": "Replika."
+},
+{
+"id": "g02088",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Znači, replika?"
+},
+{
+"id": "g02089",
+"speaker": "Balint Pastor",
+"kind": "govor",
+"day": 3,
+"text": "Predsedniče, replika šefu poslaničke grupe „Studentske liste“, pošto je spomenuo Savez vojvođanskih Mađara u kontekstu da smo mi imali šest mandata u Narodnoj skupštini, a sada imamo dva. To je tačno. Nekada smo imali više, nekada smo imali manje. Sada imamo dva, i po tome smo stranka broj tri u ovom sazivu Narodne skupštine Republike Srbije, pošto „Studentska lista“ ima 140 poslanika, „Srbija pobeđuje“ ima 103 narodna poslanika, Savez vojvođanskih Mađara ima dva narodna poslanika, a svi ostali imaju jednog ili nijednog. U ovom izbornom cunamiju 25. oktobra neke stranke, mnoge stranke nisu preživele koje su ovde postojale 35 ili 36 godina."
+},
+{
+"id": "g02090",
+"speaker": "Balint Pastor",
+"kind": "govor",
+"day": 3,
+"text": "Savez vojvođanskih Mađara je preživeo. I ono što je bitno, rekao sam, mi smo snaga broj tri ovde u Narodnoj skupštini, ma koliko to groteskno i apsurdno zvučalo, sa dva mandata, a potpredsedničkih mesta ima šest. Kako onda stranka broj tri nema pravo na potpredsedničko mesto kada ih ima šest? To sam ja rekao u raspravi u više navrata. Ja ne očekujem ni za sebe, ni za Borisa Bajića, za SVM, ali sam očekivao za manjinske predstavnike."
+},
+{
+"id": "g02091",
+"speaker": "Balint Pastor",
+"kind": "govor",
+"day": 3,
+"text": "I još nešto da vam kažem, ne znam kako možete da znate da je „Studenska lista“ pobedila među vojvođanskim Mađarima? Kako to možete da glasate po nacionalnom osnovu – ko je za koga glasao? Ali u toj referendumskoj atmosferi, ja znam da je, nažalost, puno Mađara glasalo za Aleksandra Vučića jer su hteli da bude premijer, a mnogi su zaista glasali za „Studentsku listu“. Tačno je. Ali smo dve nedelje nakon toga imali izbore za nacionalne savete nacionalnih manjina."
+},
+{
+"id": "g02092",
+"speaker": "Balint Pastor",
+"kind": "govor",
+"day": 3,
+"text": "Na izborima..."
+},
+{
+"id": "g02093",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Vreme."
+},
+{
+"id": "g02094",
+"speaker": "Balint Pastor",
+"kind": "govor",
+"day": 3,
+"text": "Znam da sam prekoračio. Još dve rečenice, molim vas, predsedniče. Za izbore za Nacionalni savet Mađara su se takmičile dve liste. Jednu listu je podržao Savez vojvođanskih Mađara. Drugu listu je podržao narodni poslanik Tibor Lazar koga ste vi predložili za potpredsednika; 28. oktobra je on učestvovao i govorio na pres-konferenciji suparničke liste kao izbrani narodni poslanik."
+},
+{
+"id": "g02095",
+"speaker": "Balint Pastor",
+"kind": "govor",
+"day": 3,
+"text": "Ta lista je osvojila 10 mandata, tj. 30%, a ona ista koju je SVM podržala je osvojila 25, znači 70% mandata za Nacionalni savet mađarske nacionalne manjine. Tako da ostajem pri stavu da bi se trebalo vratiti, još uvek ima mogućnosti, 35-godišnjoj praksi da opozicija i stranke nacionalnih manjina imaju potpredsednička mesta. Hvala lepo."
+},
+{
+"id": "g02096",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Zahvaljujem. Zaključujem pretres i pre nego što pređemo na izbor potpredsednika Narodne skupštine, potrebno je da Narodna skupština prethodno utvrdi broj potpredsednika Narodne skupštine. Stavljam na glasanje predlog da Narodna skupština utvrdi da ima šest potpredsednika. Molim narodne poslanike da pritisnu odgovarajući taster na poslaničkoj jedinici. Zaključujem glasanje i saopštavam: za – 136, protiv – nula, uzdržano – nula, nije glasalo – 98, od ukupno – 234 prisutna poslanika."
+},
+{
+"id": "g02097",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Konstatujem da je Narodna skupština većinom glasova donela odluku da ima šest potpredsednika. Nastavljamo rad i prelazimo na izbor potpredsednika Narodne skupštine. Dozvolite mi da, saglasno članu 16. stav 5. Poslovnika, utvrdim listu kandidata za potpredsednike Narodne skupštine, i to po azbučnom redu prezimena. Prema podnetom predlogu, utvrđujem sledeću listu kandidata za potpredsednike Narodne skupštine: dr Marija Bjelobrk, Sara Valentik, Lidija Vukićević, Miloš Vučević, Arno Gujon, prof. dr Lidija Dimitrijević, Vladimir Đukanović, mr Tibor Lazar, Adem Mavrić, Jelena Petrović, Marina Raguš i Marija Stanković. Podsećam vas da prema članu 17. stav 1. Poslovnika, pre pristupanja izboru potpredsednika, Narodna skupština na predlog predsednika odlučuje da li će se glasati tajno ili javno."
+},
+{
+"id": "g02098",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Ako Narodna skupština odluči da se glasa javno, glasa se prozivkom narodnih poslanika. Predlažem da se izbor potpredsednika Narodne skupštine obavi javnim glasanjem – prozivkom narodnih poslanika. Stavljam na glasanje ovaj predlog. Zaključujem glasanje i saopštavam: za – 133, protiv – nula, uzdržanih – nula, nije glasalo – 100, od ukupno – 233 prisutna narodna poslanika. Konstatujem da je Narodna skupština većinom glasova odlučila da se izbor potpredsednika Narodne skupštine obavi javnim glasanjem – prozivkom narodnih poslanika."
+},
+{
+"id": "g02099",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Pošto je Narodna skupština odlučila da se izbor potpredsednika Narodne skupštine obavi javnim glasanjem, u tom slučaju članom 17. stav 2. Poslovnika propisano je da ako Narodna skupština odluči da se javno glasa, glasa se prozivkom. Prema odredbi člana 17. stav 3. Poslovnika, glasati se može najviše za onoliko kandidata koliko se i bira potpredsednika i to između kandidata čija su imena navedena na listi kandidata. Pre prelaska na glasanje prozivkom, podsećam vas da je članom 131. Poslovnika utvrđen postupak sprovođenja javnog glasanja – prozivkom i da, shodno toj odredbi: generalni sekretar, odnosno zamenik generalnog sekretara, proziva narodne poslanike po azbučnom redu prezimena; narodni poslanici koji pristupaju glasanju izgovaraju puno ime i prezime kandidata za koje glasaju – dakle, ponavljam, kandidata za koje glasaju; predsednik ponavlja ime i prezime narodnog poslanika koji je glasao i njegovu izjavu, odnosno utvrđuje da je odsutan ili da ne želi da glasa; generalni sekretar, odnosno zamenik generalnog sekretara, zapisuje izjavu narodnog poslanika ili njegovu odsutnost uz njegovo ime i prezime na spisku. Napominjem da Narodna skupština prema članu 104. stav 1. Ustava Republike Srbije bira potpredsednike Narodne skupštine većinom glasova svih narodnih poslanika. Imajući to u vidu, stavljam na glasanje predlog da se za potpredsednike Narodne skupštine izaberu: dr Marija Bjelobrk,"
+},
+{
+"id": "g02100",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Sara Valentik, Lidija Vukićević, Miloš Vučević, Arno Bujon, prof. dr Lidija Dimitrijević, Vladimir Đukanović, mr Tibor Lazar,"
+},
+{
+"id": "g02101",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Adem Mavrić, Jelena Petrović, Marina Raguš Marija Stanković. Molim generalnog sekretara, odnosno zamenika generalnog sekretara da obavi prozivanje narodnih poslanika po azbučnom redu prezimena i evidentira njihovo izjašnjavanje."
+},
+{
+"id": "g02102",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Napominjem da svaki narodni poslanik treba da izgovori puno ime i prezime kandidata za koje glasa (član 103. stav 4. Poslovnika). Pristupamo glasanju prozivkom narodnih poslanika."
+},
+{
+"id": "g02103",
+"speaker": "Ana Brnabić",
+"kind": "govor",
+"day": 3,
+"text": "Neću da učestvujem u ovoj farsi. Ubili ste 35 godina staru demokratiju u ovoj Narodnoj skupštini, ponizili dva miliona građana Republike Srbije i neka je pokoj duši demokratiji u Narodnoj skupštini dok je terora Studentske liste. Hvala vam."
+},
+{
+"id": "g02104",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Ja imam jedan predlog, da bar vi ne izgovarate sva imena, ili mogu ja da vam izgovorim. Jasno je, samo kažite celu listu, ja ću vam onda ovde celu listu. Ne može? Dobro, ako se ne slažete. U redu, izvinjavam se."
+},
+{
+"id": "g02105",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Loša ideja."
+},
+{
+"id": "g02106",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Molim vas da sačekate rezultate, imaćemo još jednu tačku, to je izbor generalnog sekretara. Trebalo bi da bude brzo gotovo. Deset minuta pauza."
+},
+{
+"id": "g02107",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Molim za pažnju. Pošto smo obavili glasanje za izbor potpredsednika Narodne skupštine –prozivkom, zaključujem glasanje i pristupamo utvrđivanju rezultata glasanja. Utvrdili smo rezultate glasanja za izbor potpredsednika Narodne skupštine, dozvolite mi da saopštim rezultate glasanja. Predloženi kandidati dobili su sledeći broj glasova: 1. dr Marija Bjelobrk– 136 glasova;"
+},
+{
+"id": "g02108",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "2. Sara Valentik – 136 glasova; 3. Lidija Vukićević – šest glasova; 4. Miloš Vučević – šest glasova; 5. Arno Gujon – šest glasova; 6. prof. dr Lidija Dimirijević – 136 glasova;"
+},
+{
+"id": "g02109",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "7. Vladimir Đukanović – šest glasova; 8. mr Tibor Lazar – 136 glasova; 9. Adem Mavrić – 137 glasova, 10. Jelena Petrović – 136 glasova; 11. Marina Raguš – šest glasova i"
+},
+{
+"id": "g02110",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "12. Marija Stanković – šest glasova. Pošto su kandidati dr Marija Bjelobrk, Sara Valentik, prof. dr Lidija Dimitrijević, mr Tibor Lazar, Adem Mavrić i Jelena Petrović dobili većinu glasova svih narodnih poslanika, konstatujem da su izabrani za potpredsednike Narodne skupštine Republike Srbije. Dozvolite mi da u vaše i u svoje ime čestitam potpredsednicima Narodne skupštine na izboru i molim da zauzmu mesta pored predsednika Narodne skupštine Republike Srbije. Otvaram 4. tačku dnevnog reda - IMENOVANjE GENERALNOG SEKRETARA NARODNE SKUPŠTINE Primili ste predlog predsednika Narodne skupštine da se za generalnog sekretara Narodne skupštine imenuje Mirjana Radaković."
+},
+{
+"id": "g02111",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Podsećam vas da, shodno članu 97. Poslovnika Narodne skupštine, ukupno vreme rasprave za poslaničke grupe iznosi pet časova, kao i da se ovo vreme raspoređuje na poslaničke grupe srazmerno broju narodnih poslanika, članova poslaničke grupe. Molim poslaničke grupe, ukoliko to već nisu učinile, da odmah podnesu prijave za reč sa redosledom narodnih poslanika, član 96. stav 4. Poslovnika. Otvaram pretres o predlogu kandidata za imenovanje generalnog sekretara Narodne skupštine. Da li predsednici, odnosno predstavnici poslaničkih grupa žele reč? Obaveštavam vas da su, saglasno članu 96. stav 4. Poslovnika Narodne skupštine, do otvaranja pretresa prijave za reč u pisanom obliku sa redosledom narodnih poslanika podnele poslaničke grupe Usame Zukorlić i niko više."
+},
+{
+"id": "g02112",
+"speaker": "Usame Zukorlić",
+"kind": "upadica iz klupe",
+"day": 3,
+"text": "Nezavisni."
+},
+{
+"id": "g02113",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Izvinite, molim vas. Izvolite, imate reč."
+},
+{
+"id": "g02114",
+"speaker": "Usame Zukorlić",
+"kind": "govor",
+"day": 3,
+"text": "Poštovani narodni poslanici, hvala, predsedniče. Ja neću uzimati puno vremena. Znam da svi žure. Jako je kasno. Međutim, za sedam minuta nastupa 20. novembar, Dan Sandžaka, pa želim da iskoristim priliku da svim Bošnjacima koji žive u regiji Sandžaka, kako u severnom delu u Srbiji, tako i u južnom delu u Crnoj Gori da čestitam Dan Sandžaka."
+},
+{
+"id": "g02115",
+"speaker": "Usame Zukorlić",
+"kind": "govor",
+"day": 3,
+"text": "Predsedavajući, vama i budućoj generalnoj sekretarki želim da ukažem na jednu stvar. S obzirom da se danas Sandžak spominjao ja mislim desetak puta i žao mi je što kolege sa moje leve strane nisu prisutni jer će se, koliko vidim, i u narednom periodu jako puno govoriti u Sandžaku i možda već na narednoj sednici će se neko buniti što sam čestitao Dan Sandžaka. Međutim, ja imam potrebu vama, predsedniče, da ukažem jer ćete se susretati sa ovom temom aktivno, pa će neko reći da ovo što sam danas čestitao nije ustavno, da nije u skladu sa Ustavom, međutim moja čestitka je u skladu sa Ustavom Republike Srbije. Ja sam čestitao dan koji je Savet Republike Srbije za nacionalne manjine 2005. godine proglasio danom za koji imaju pravo Bošnjaci da obeležavaju u Republici Srbiji u skladu sa Ustavom, član 79. koji se odnosi na pravo na svoju osobnost, pravo nacionalnih manjina na svoju osobnost. Još dve rečenice i brzo ću završiti."
+},
+{
+"id": "g02116",
+"speaker": "Usame Zukorlić",
+"kind": "govor",
+"day": 3,
+"text": "Bošnjaci obeležavaju taj dan jer je 20. novembra 1943. godine osnovano Zemaljsko antifašističko veće narodnog oslobođenja Sandžaka. To je dan kada su se Sandžaklije organizovale u borbi protiv antifašizma i ostvarile pobedu u toj organizaciji. Svako ko bude govorio u ovom mandatu protiv Sandžaka, nepoštovanje izraženo prema Sandžaku je nepoštovanje izraženo, pod jedan, prema Bošnjacima i, pod dva, prema Ustavu Republike Srbije. Hvala."
+},
+{
+"id": "g02117",
+"speaker": "Zoran Đajić",
+"kind": "upadica iz klupe",
+"day": 3,
+"text": "Da li mogu ja?"
+},
+{
+"id": "g02118",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Morate da se prijavite. Reč ima narodni poslanik Zoran Đajić. Po kom osnovu se javljate?"
+},
+{
+"id": "g02119",
+"speaker": "Zoran Đajić",
+"kind": "govor",
+"day": 3,
+"text": "Samo da se zahvalim. I ja sam iz Sandžaka."
+},
+{
+"id": "g02120",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Dobro. Pošto na listama poslaničkih grupa više nema prijavljenih za reč, pre zaključivanja pretresa, pitam da li žele reč predsednici, odnosno predstavnici poslaničkih grupa ili još neko ko nije iskoristio svoje pravo iz člana 96. Poslovnika? Zaključujem pretres. Pre prelaska na glasanje, podsećam vas da je, prema članu 21. stav 3. Poslovnika, generalni sekretar Narodne skupštine imenovan ako je za predlog glasala većina od ukupnog broja narodnih poslanika."
+},
+{
+"id": "g02121",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Stavljam na glasanje predlog da se za generalnog sekretara Narodne skupštine imenuje Mirjana Radaković. Molim narodne poslanike da pritisnu odgovarajući taster na poslaničkoj jedinici. Zaključujem glasanje i saopštavam: za – 138, protiv – niko, uzdržanih – nema, nije glasao – niko, ukupno - 138 poslanika. Konstatujem da je Narodna skupština jednoglasno imenovala Mirjanu Radaković za generalnog sekretara Narodne skupštine. Dozvolite mi da u vaše i u svoje ime čestitam Mirjani Radaković na imenovanju za generalnog sekretara Narodnog skupštine."
+},
+{
+"id": "g02122",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Molim generalnog sekretara Narodne skupštine preuzme dužnost i zauzme svoje mesto. Ovim bih zaključio današnje zasedanje. Želim da se zahvalim svim narodnim poslanicama i poslanicima na strpljenju. Možda nismo napravili neki nebeski skok ili kvantni, ali mislim da krećemo u jednom dobrom smeru. Sledeće zasedanje zakazujem za utorak, 24. novembar, kada ćemo nastaviti sa tačkama dnevnog reda, u 10.00 časova."
+},
+{
+"id": "g02123",
+"speaker": "Aleksandar Čupić",
+"kind": "govor",
+"day": 3,
+"text": "Hvala i građanima na strpljenju."
+}
+]

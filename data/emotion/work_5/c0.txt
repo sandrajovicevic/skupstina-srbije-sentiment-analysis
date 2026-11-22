@@ -1,0 +1,35 @@
+g01416 none
+g01417 contempt s d
+g01418 none d
+g01419 none d
+g01420 none
+g01421 contempt s i d
+g01422 contempt d
+g01423 none
+g01424 none
+g01425 none
+g01426 none
+g01427 none
+g01428 none
+g01429 none
+g01430 none
+g01431 gratitude
+g01432 none
+g01433 none
+g01434 none
+g01435 none
+g01436 none
+g01437 none
+g01438 none
+g01439 none
+g01440 none
+g01441 none
+g01442 anger d
+g01443 anger d
+g01444 anger d
+g01445 none
+g01446 anger
+g01447 fear
+g01448 contempt
+g01449 hope
+g01450 none
