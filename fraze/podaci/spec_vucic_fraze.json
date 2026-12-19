@@ -1,0 +1,146 @@
+[
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Šta vam je smešno?“",
+  "rx": "\\b(?:šta|što|čemu) (?:vam|vas|ti) je (?:to |tu |tako |sad |sada |sve )?smešno\\b|\\bsmešno (?:vam|vas) je\\b|\\bvam je (?:to |tu |tako |sve )?smešno\\b"
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Hvala vam najlepše“",
+  "rx": "\\bhvala vam najlepše\\b|\\bnajlepše vam hvala\\b"
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Hvala vam na tome“",
+  "rx": "\\bhvala vam (?:mnogo |puno |najlepše )?na tome\\b"
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Siguran sam“",
+  "rx": "\\bsiguran sam\\b|(?<!ni)\\bsam siguran\\b"
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Baš vas briga“ / „šta vas briga“",
+  "rx": "\\bvas (?:je )?(?:baš )?briga\\b|\\bbriga vas\\b"
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Kako god / šta god hoćete“",
+  "rx": "\\b(?:kako|šta|koliko|kad|gde|ko) god (?:vi )?hoćete\\b"
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Da vas obavestim“",
+  "rx": "\\bda vas obavestim\\b"
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Da (to) imate u vidu“",
+  "rx": "\\bimate u vidu\\b"
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Baš ništa“",
+  "rx": "\\bbaš ništa\\b"
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„(Ko) Boga vas molim“",
+  "rx": "\\bboga vas molim\\b"
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Mi iz opozicije“",
+  "rx": "\\biz opozicije\\b"
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Ne interesuje me / vas“",
+  "rx": "\\bne interesuje\\b"
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Ne razumem“",
+  "rx": "\\bne razumem\\b"
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Lagali ste“",
+  "rx": "\\bste lagali\\b|\\blagali ste\\b"
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„To niste rekli“",
+  "rx": "\\bto niste rekli\\b"
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Ako se ne varam“",
+  "rx": "\\bako se ne varam\\b"
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Nemate pravo“",
+  "rx": "\\bnemate pravo\\b"
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Još jedanput“",
+  "rx": "\\bjoš jedanput\\b"
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„(Nemojte) da vičete“",
+  "rx": "\\bda vičete\\b"
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Da razumete“",
+  "rx": "\\bda razumete\\b"
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„… i sve drugo“",
+  "rx": "\\bsve drugo\\b|\\bsvemu drugom\\b"
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Nemam nikakav problem“",
+  "rx": "\\bnikakav problem\\b|\\bnikakvog problema\\b"
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Je l’ tako?“",
+  "rx": "\\bje l['’]? tako\\b|\\bjel tako\\b"
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Da vam kažem“ / „ja vam kažem“",
+  "rx": "\\b(?:da|ja) vam kažem\\b"
+ }
+]

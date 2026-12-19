@@ -27,6 +27,7 @@ Zbog toga su ocene tačnosti navedene odvojeno po analizi: samo za emocije posto
 - **Izveštaj o kontroli kvaliteta** (hešovi dokumenata, revizije modela, validacije, ispravke imena, mapiranje govornika u blokove, šta nije urađeno): [`deliverables/izvestaj_kontrola_kvaliteta.md`](deliverables/izvestaj_kontrola_kvaliteta.md)
 - **Svi rezultati u CSV formatu**, da svako može sam da proveri: [`data/processed/`](data/processed/) i [`data/validation/`](data/validation/)
 - **Skripte** koje prave sve od preuzimanja do slajdova: [`scripts/`](scripts/)
+- **Dodatak: ponavljane fraze i motivi** (4 slajda, skripte i podaci): [`fraze/`](fraze/)
 
 ## Glavni nalazi (sa ogradama)
 

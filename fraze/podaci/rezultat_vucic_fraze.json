@@ -1,0 +1,456 @@
+[
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Šta vam je smešno?“",
+  "rx": "\\b(?:šta|što|čemu) (?:vam|vas|ti) je (?:to |tu |tako |sad |sada |sve )?smešno\\b|\\bsmešno (?:vam|vas) je\\b|\\bvam je (?:to |tu |tako |sve )?smešno\\b",
+  "d17": 6,
+  "d18": 14,
+  "d19": 4,
+  "total": 24,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[17] …Samo ne znam šta vam je smešno, gospođo?…",
+   "[17] …Samo ne znam šta vam je smešno.…"
+  ]
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Hvala vam najlepše“",
+  "rx": "\\bhvala vam najlepše\\b|\\bnajlepše vam hvala\\b",
+  "d17": 3,
+  "d18": 10,
+  "d19": 13,
+  "total": 26,
+  "others": 11,
+  "others_top": [
+   [
+    "Željko Hubač",
+    11
+   ]
+  ],
+  "samples": [
+   "[17] …Hvala vam najlepše.…",
+   "[17] …Hvala vam najlepše.…"
+  ]
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Hvala vam na tome“",
+  "rx": "\\bhvala vam (?:mnogo |puno |najlepše )?na tome\\b",
+  "d17": 3,
+  "d18": 12,
+  "d19": 7,
+  "total": 22,
+  "others": 2,
+  "others_top": [
+   [
+    "Stojan Radenović (predsedavajući)",
+    1
+   ],
+   [
+    "Vladimir Balać",
+    1
+   ]
+  ],
+  "samples": [
+   "[17] …Dakle, dovoljno je bilo nekoliko rečenica da pokažete svoju prirodu i hvala vam na tome, veoma vam hvala na tome.…",
+   "[17] …Dobro, hvala vam na tome.…"
+  ]
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Siguran sam“",
+  "rx": "\\bsiguran sam\\b|(?<!ni)\\bsam siguran\\b",
+  "d17": 15,
+  "d18": 6,
+  "d19": 11,
+  "total": 32,
+  "others": 1,
+  "others_top": [
+   [
+    "Željko Hubač",
+    1
+   ]
+  ],
+  "samples": [
+   "[17] …alih i koje ne morate da cenite po političkoj pripadnosti, već po znanju i stručnosti, ja sam siguran da ćete građanima Srbije to i ovoga puta pokazati i glasati…",
+   "[17] …evolucija, tako je bilo i 5. oktobra, mada su 5. oktobra, da vam to ukažem, jer ovde ima, siguran sam, među vama i stručnih ljudi i ljudi koji drže do nekih prin…"
+  ]
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Baš vas briga“ / „šta vas briga“",
+  "rx": "\\bvas (?:je )?(?:baš )?briga\\b|\\bbriga vas\\b",
+  "d17": 1,
+  "d18": 10,
+  "d19": 10,
+  "total": 21,
+  "others": 2,
+  "others_top": [
+   [
+    "Miloš Vučević",
+    2
+   ]
+  ],
+  "samples": [
+   "[17] …šim biračima da izađu na glasanje, a onda svi za Beograd, kako bi izazivali nerede, i baš vas briga što ste lagali.…",
+   "[18] …Ma, šta vas briga za to!…"
+  ]
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Kako god / šta god hoćete“",
+  "rx": "\\b(?:kako|šta|koliko|kad|gde|ko) god (?:vi )?hoćete\\b",
+  "d17": 5,
+  "d18": 4,
+  "d19": 8,
+  "total": 17,
+  "others": 1,
+  "others_top": [
+   [
+    "Aleksandar Mirković",
+    1
+   ]
+  ],
+  "samples": [
+   "[17] …I kod nas nećete imati problem da kažete šta god hoćete, kako god hoćete, uvek ćemo vas saslušati i za mene će da b…",
+   "[17] …Možda čak i niste preuzeli, možda su se sami ponudili, kako god hoćete, potpuno je svejedno.…"
+  ]
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Da vas obavestim“",
+  "rx": "\\bda vas obavestim\\b",
+  "d17": 3,
+  "d18": 8,
+  "d19": 6,
+  "total": 17,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[17] …Došli su sa bejzbol palicama, inače iz Valjeva, da vas obavestim.…",
+   "[17] …Evo da vas obavestim, pošto još imamo određena saznanja i ljude koje smo postavi…"
+  ]
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Da (to) imate u vidu“",
+  "rx": "\\bimate u vidu\\b",
+  "d17": 4,
+  "d18": 5,
+  "d19": 8,
+  "total": 17,
+  "others": 1,
+  "others_top": [
+   [
+    "Uroš Radulović",
+    1
+   ]
+  ],
+  "samples": [
+   "[17] … ne volite da to čujete, ali sve su skuplji ovi lekovi za upale ručnog zgloba, samo da to imate u vidu, tako da vas molim da obratite pažnju na to.…",
+   "[17] …Samo da to imate u vidu, kakav je naš odnos bio, pa gledajte kakav je vaš danas odn…"
+  ]
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Baš ništa“",
+  "rx": "\\bbaš ništa\\b",
+  "d17": 8,
+  "d18": 5,
+  "d19": 2,
+  "total": 15,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[17] …a, dame i gospoda, ceo dan ćutali, reč vam nismo ni dobacili, ništa vam nismo ni tražili, baš ništa.…",
+   "[17] …ava, a tiče se objava – uzmi ličnu kartu dedi i babi, ne daj im da izađu na glasanje, ama baš ništa nije smešno.…"
+  ]
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„(Ko) Boga vas molim“",
+  "rx": "\\bboga vas molim\\b",
+  "d17": 1,
+  "d18": 5,
+  "d19": 6,
+  "total": 12,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[17] …e Ustava i zakona ko pijan plota i nerazume šta su mu poručili studenski zborovi, nego ko boga vas molim, vi požurite, mi ćemo sutra prepodne da završimo sa ovim, p…",
+   "[18] …elje i da kaže - hajde molim vas, izglasajte nekog blokadera i ako niko nije za njega, ko boga vas molim dajte mu vlast u ruke na fakultetu samo da bi me pustili iz…"
+  ]
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Mi iz opozicije“",
+  "rx": "\\biz opozicije\\b",
+  "d17": 2,
+  "d18": 7,
+  "d19": 4,
+  "total": 13,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[17] …o pet odbora, sa sve predsednicima koje su sami birali, imali smo i po tri potpredsednika iz opozicije i nikada nismo imali problem da to opozicionim strankama po…",
+   "[17] …i i kužni, nikad svoje račune nisu hteli da plate, kao i neke druge partije i iz vlasti i iz opozicije koje su dužne po pet, sedam, osam, deset miliona evra i nik…"
+  ]
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Ne interesuje me / vas“",
+  "rx": "\\bne interesuje\\b",
+  "d17": 5,
+  "d18": 3,
+  "d19": 3,
+  "total": 11,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[17] …tku velikih vrednosti, a koje znače vladavinu prava, to znači nikakva nas vladavina prava ne interesuje, ili slobodan prevod je „sila bez zazora“ kako ste malopre …",
+   "[17] …Hvala što ste rekli građanima da vas ni to ne interesuje, da vas ne interesuje ni Kosovo i Metohija, da vas ne inter…"
+  ]
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Ne razumem“",
+  "rx": "\\bne razumem\\b",
+  "d17": 0,
+  "d18": 6,
+  "d19": 5,
+  "total": 11,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[18] …Nikako ne razumem, što mislite da je važno da neko bude profesor ako nije?…",
+   "[18] …Samo se ne sekirajte, uopšte ne razumem tu nervozu i ne razumem tu vrstu dobacivanja.…"
+  ]
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Lagali ste“",
+  "rx": "\\bste lagali\\b|\\blagali ste\\b",
+  "d17": 1,
+  "d18": 15,
+  "d19": 3,
+  "total": 19,
+  "others": 1,
+  "others_top": [
+   [
+    "Ana Brnabić",
+    1
+   ]
+  ],
+  "samples": [
+   "[17] …a izađu na glasanje, a onda svi za Beograd, kako bi izazivali nerede, i baš vas briga što ste lagali.…",
+   "[18] … topa, ili ćete morati da ih obavestite za mesec, dva ili tri, pa da im konačno kažete da ste lagali sve vreme za zvučni top.…"
+  ]
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„To niste rekli“",
+  "rx": "\\bto niste rekli\\b",
+  "d17": 0,
+  "d18": 6,
+  "d19": 4,
+  "total": 10,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[18] …Pa što nam to niste rekli jutros, što nas niste obavestili, nego sam slučajno morao d…",
+   "[18] …i takođe vređali, neću da vam govorim ni o svojoj majci koju ste napali fizički, pa ni na to niste rekli izvinite, neću da govorim ni o malom detetu za koje ste vi …"
+  ]
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Ako se ne varam“",
+  "rx": "\\bako se ne varam\\b",
+  "d17": 5,
+  "d18": 2,
+  "d19": 3,
+  "total": 10,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[17] …Čovek se preziva čudno, duže prezime iz Novog Sada na M, ako se ne varam.…",
+   "[17] …To su bili vanredni izbori u maju, ako se ne varam, 1992. godine.…"
+  ]
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Nemate pravo“",
+  "rx": "\\bnemate pravo\\b",
+  "d17": 5,
+  "d18": 3,
+  "d19": 2,
+  "total": 10,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[17] …Nemate pravo da ponižavate bilo koga, kao što vam mi nećemo dozvoliti da…",
+   "[17] …A ako to ne radite, ako nas izbacite odavde i kažete – nemate pravo da govorite nemate pravo na potpredsednike, nemate pravo na…"
+  ]
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Još jedanput“",
+  "rx": "\\bjoš jedanput\\b",
+  "d17": 4,
+  "d18": 2,
+  "d19": 4,
+  "total": 10,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[17] …Samo da vas još jedanput podsetim, iako sam bio, demantujte me ako možete, nepomenik…",
+   "[17] …Ono što je bila naša molba, još jedanput da ponovim da razmislite pošto ste vi vlasnici svojih manda…"
+  ]
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„(Nemojte) da vičete“",
+  "rx": "\\bda vičete\\b",
+  "d17": 3,
+  "d18": 2,
+  "d19": 8,
+  "total": 13,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[17] …Ja govorim sada i ne možete da vičete.…",
+   "[17] …Možete da vičete sto godina povreda Poslovnika, ja moram da završim pa onda …"
+  ]
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Da razumete“",
+  "rx": "\\bda razumete\\b",
+  "d17": 3,
+  "d18": 4,
+  "d19": 9,
+  "total": 16,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[17] …Nemojte da se ljutite zašto moram ovo da govorim, siguran sam da vi možete to da razumete.…",
+   "[17] …Ne možete da razumete koliko su ljudi u Srbiji užasnuti tim.…"
+  ]
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„… i sve drugo“",
+  "rx": "\\bsve drugo\\b|\\bsvemu drugom\\b",
+  "d17": 6,
+  "d18": 13,
+  "d19": 15,
+  "total": 34,
+  "others": 1,
+  "others_top": [
+   [
+    "Ana Brnabić",
+    1
+   ]
+  ],
+  "samples": [
+   "[17] … između 500.000 i 1.000.000, onih najostrašćenijih, onih ekstremista koje je baš briga za sve drugo, već samo kako ćemo da se napijemo krvi nekome.…",
+   "[17] …Šta vam padne na pamet to možete da uradite koga briga za istinu, koga briga za sve drugo.…"
+  ]
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Nemam nikakav problem“",
+  "rx": "\\bnikakav problem\\b|\\bnikakvog problema\\b",
+  "d17": 3,
+  "d18": 6,
+  "d19": 10,
+  "total": 19,
+  "others": 8,
+  "others_top": [
+   [
+    "Milenko Jovanov",
+    4
+   ],
+   [
+    "Željko Hubač",
+    4
+   ]
+  ],
+  "samples": [
+   "[17] …Nikakav problem, samo i to što ste radili govori o vama, a ne o nama.…",
+   "[17] …Šalu na stranu, ja nemam nikakav problem ni sa čim, suviše sam iskusan i navikao na sve.…"
+  ]
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Je l’ tako?“",
+  "rx": "\\bje l['’]? tako\\b|\\bjel tako\\b",
+  "d17": 0,
+  "d18": 0,
+  "d19": 1,
+  "total": 1,
+  "others": 1,
+  "others_top": [
+   [
+    "Milenko Jovanov",
+    1
+   ]
+  ],
+  "samples": [
+   "[19] …nismo podržali predstavnike manjina, i jedne i druge, da budu u telima Narodne skupštine, jel tako?…"
+  ]
+ },
+ {
+  "group": "V-fraze",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Da vam kažem“ / „ja vam kažem“",
+  "rx": "\\b(?:da|ja) vam kažem\\b",
+  "d17": 10,
+  "d18": 17,
+  "d19": 15,
+  "total": 42,
+  "others": 19,
+  "others_top": [
+   [
+    "Stojan Radenović (predsedavajući)",
+    6
+   ],
+   [
+    "Milenko Jovanov",
+    3
+   ],
+   [
+    "Željko Hubač",
+    2
+   ]
+  ],
+  "samples": [
+   "[17] …Ja ću odmah da vam kažem, neću nimalo da opstruišem, mogao sam pet dana na ovakav na…",
+   "[17] …Odmah da vam kažem, tužilac je i danas, samo da vidite kakva vam je divna prav…"
+  ]
+ }
+]
