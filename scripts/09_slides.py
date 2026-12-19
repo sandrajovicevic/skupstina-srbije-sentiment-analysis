@@ -327,9 +327,6 @@ for yi, (lab, d) in zip(yy, rowsE):
 ax.set_yticks(yy); ax.set_yticklabels([f'{l.strip()}  (n={len(d)})' if not l.startswith(' ') else f'   {l.strip()}  (n={len(d)})' for l, d in rowsE], fontsize=14)
 ax.set_xlim(0, 1); ax.set_xticks([0, .25, .5, .75, 1]); ax.set_xticklabels(['0', '25', '50', '75', '100 %'])
 ax.tick_params(axis='y', length=0); ax.spines['left'].set_visible(False)
-for i, (k, c) in enumerate(EC.items()):
-    ex, ey = 0.20 + (i % 3) * 0.145, 0.69 - 0.028 * (i // 3) if False else 0
-lx7 = [(0.20, 0.806), (0.285, 0.806), (0.20, 0.786), (0.20, 0.766), (0.30, 0.766)]
 leg_pos = [(0.20, 0.688), (0.30, 0.688), (0.40, 0.688), (0.20, 0.665), (0.40, 0.665)]
 for (k, c), (px, py) in zip(EC.items(), leg_pos):
     fig.patches.append(Rectangle((px, py), 0.009, 0.014, color=c, ec='#b9b6ab' if c == '#ece9e0' else c, transform=fig.transFigure, figure=fig))
@@ -343,7 +340,7 @@ xg = np.arange(3)
 for j, (b_, col) in enumerate(bl):
     d = EM[EM.bloc == b_]
     vals = [d[f].mean() for f, _ in flags]
-    ax.bar(xg + (j - 1) * 0.27, vals, width=0.25, color='#9d9a90' if False else col, edgecolor=SURF, lw=1.5, alpha=0.9, label={'AV – Srbija pobeđuje': 'AV', 'Studentska lista': 'SL', 'Predsedavajući': 'Pred.'}[b_])
+    ax.bar(xg + (j - 1) * 0.27, vals, width=0.25, color=col, edgecolor=SURF, lw=1.5, alpha=0.9, label={'AV – Srbija pobeđuje': 'AV', 'Studentska lista': 'SL', 'Predsedavajući': 'Pred.'}[b_])
     for xi, v in zip(xg, vals): ax.text(xi + (j - 1) * 0.27, v + 0.015, f'{v*100:.0f}', ha='center', fontsize=12, color=INK)
 ax.set_xticks(xg); ax.set_xticklabels([l for _, l in flags], fontsize=12); ax.set_ylim(0, 0.9); ax.set_yticks([0, .25, .5, .75]); ax.set_yticklabels(['0', '25', '50', '75 %'])
 ax.grid(axis='y', color=GRID); ax.set_axisbelow(True); ax.legend(frameon=False, fontsize=12, ncol=3, loc='lower left', bbox_to_anchor=(0, 1.0))

@@ -1,0 +1,14 @@
+# Python 3.13. Verzije kojima je analiza rađena. Za CPU: pip install torch --index-url https://download.pytorch.org/whl/cpu
+# Potrebno i: pandoc (https://pandoc.org), npr. 3.1.3
+torch==2.15.0
+transformers==5.24.0
+sentence-transformers==6.3.0
+huggingface_hub==2.4.0
+pandas==3.0.5
+numpy==2.5.3
+scikit-learn==1.9.1
+scipy==1.18.1
+matplotlib==3.11.2
+lxml==6.1.3
+openpyxl==3.1.5
+pillow==12.3.0

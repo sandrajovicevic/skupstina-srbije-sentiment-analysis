@@ -35,7 +35,7 @@ Ostalo: PyTorch 2.15.0 (CPU), transformers 5.24.0, sentence-transformers 6.3.0. 
 
 **Sentiment (400 rečenica, stratifikovano dan × blok, izvučeno PRE predviđanja):** xlm-r-parlasent tačnost 0.635, macro-F1 0.583; BERTić tačnost 0.640, macro-F1 0.575. Matrica konfuzije xlm-r (redovi=ručno, kolone=model; neg/neu/poz): [[137, 25, 6], [40, 91, 73], [1, 1, 26]]. Udeli: vidi `data/validation/sentiment_model_vs_manual_shares.csv`. Pozitivno je precenjeno (model ≈ 21 %, ručno ≈ 5 %); razlike među danima (50–57 % negativnih) su unutar greške i nisu prikazane kao nalaz. 95 % bootstrap intervali: `data/processed/sentiment_shares_bootstrap.csv`.
 
-**Teme (150 segmenata, naslepo):** slaganje 0.487, Cohenov κ 0.422. Izbor k=12 po stabilnosti: `data/interim/topic_k_selection.csv`.
+**Teme (150 segmenata, naslepo):** slaganje 0.487, Cohenov κ 0.422. Izbor k=12 po stabilnosti: `data/interim/topic_k_selection.csv` (nastaje skriptom 06; nije u repozitorijumu).
 
 **Emocije (ljudska provera, svih 100 segmenata; redovi 22 i 93 su naknadno popunjeni):** slaganje čovek–model 69 %, Cohenov κ = 0.587 (95 % bootstrap interval 0.47–0.70); po valenci (negativna/pozitivna/bez) κ = 0.708, slaganje 84 %. Po grupama: predsedavajući κ = 0.74 (n=26), ostali κ = 0.45 (n=74), AV κ = 0.50 (n=63), SL κ = 0.18 (n=10, premalo). Da/ne oznake: sarkazam κ = 0.46, direktno obraćanje κ = 0.22 (model 46 % prema vašim 23 %), uvreda κ = -0.05 (model 3 % prema 10 %). Udeo ljutnje/prezira u proveri, AV: vi 73 %, model 70 % (n=63). Greške: u 11 slučajeva model je dao „bez emocije“ gde vi vidite emociju (pretežno ponos); najčešća zamena je ljutnja ↔ prezir (10 puta ste označili ljutnju, a model prezir). Ponovljeni prolaz modela (100 segmenata, odvojeni agent): κ = 0.76; referentni model te-sla: κ = 0.02. Podaci: `data/validation/emotion_human_vs_model.csv`, `emotion_human_validation_metrics.json`.
 
@@ -81,7 +81,7 @@ Pripadnost: javno glasanje prozivkom 19. 11. za predsednika Skupštine (Čupić 
 | Miloš Vučević | AV – Srbija pobeđuje | odsutan | odsutan pri prozivci; d2p186 "mi sa liste Aleksandar Vučić – Srbija pobeđuje"; kandidat te liste za potpredsednika (d3p731) | 78 |
 | Vladimir Đukanović | AV – Srbija pobeđuje | Stojan Radenović | prozivka 19.11: glasao/la za Stojana Radenovića | 92 |
 | Aleksandra Štimac | Studentska lista | Aleksandar Čupić | prozivka 19.11: glasao/la za Aleksandra Čupića | 67 |
-| Nataša Tasić Knežević | AV – Srbija pobeđuje | Stojan Radenović | potvrdila korisnica: pripadnica SNS; glasala za Radenovića u prozivci; d3p1740 brani birače liste Aleksandar Vučić – Srbija pobeđuje | 73 |
+| Nataša Tasić Knežević | AV – Srbija pobeđuje | Stojan Radenović | glasala za Radenovića; d3p1740 brani "1.700.000 ljudi koji su glasali za Aleksandra Vučića"; pripadnica SNS (potvrdila korisnica) | 73 |
 | Uglješa Mrdić | AV – Srbija pobeđuje | Stojan Radenović | prozivka 19.11: glasao/la za Stojana Radenovića | 70 |
 | Biljana Pantić Pilja | AV – Srbija pobeđuje | Stojan Radenović | prozivka 19.11: glasao/la za Stojana Radenovića | 72 |
 | Vladimir Balać | AV – Srbija pobeđuje | Stojan Radenović | prozivka 19.11: glasao/la za Stojana Radenovića | 71 |
@@ -90,7 +90,7 @@ Pripadnost: javno glasanje prozivkom 19. 11. za predsednika Skupštine (Čupić 
 | Aleksandar Šešelj | AV – Srbija pobeđuje | Stojan Radenović | prozivka 19.11: glasao/la za Stojana Radenovića | 28 |
 | Vjerica Radeta | AV – Srbija pobeđuje | Stojan Radenović | prozivka 19.11: glasao/la za Stojana Radenovića | 48 |
 | Šaip Kamberi | Manjinske liste | Uzdržan | potvrdila korisnica: predsednik Partije za demokratsko delovanje (PDD, albanska manjinska stranka); prozivka: uzdržan; d2p488–492 govori o položaju Albanaca u Preševskoj dolini | 51 |
-| Samir Tandir | AV – Srbija pobeđuje | Stojan Radenović | potvrdila korisnica: pripadnik SNS; glasao za Radenovića u prozivci; podrška TV Informer, kritika SL | 47 |
+| Samir Tandir | AV – Srbija pobeđuje | Stojan Radenović | glasao za Radenovića; podrška TV Informer, kritika SL; pripadnik SNS (potvrdila korisnica) | 47 |
 | Miloš Stojković | AV – Srbija pobeđuje | Stojan Radenović | prozivka 19.11: glasao/la za Stojana Radenovića | 36 |
 | Petar Mitov | Studentska lista | odsutan | odsutan pri prozivci; d3p23 predsedavajući: "pripadaju ovoj opciji Studenti pobeđuju – Petar Mitov, Zoran Đajić, Dražen Drašković…" | 61 |
 | Slobodan Bubnjević | Studentska lista | Aleksandar Čupić | prozivka 19.11: glasao/la za Aleksandra Čupića | 34 |
@@ -123,7 +123,7 @@ Pripadnost: javno glasanje prozivkom 19. 11. za predsednika Skupštine (Čupić 
 - **Ljudska validacija emocija** urađena na svih 100 segmenata; uzorak ima samo 10 segmenata Studentske liste, pa se za taj blok ne može tvrditi ništa čvrsto. Oznake stila (sarkazam, direktno obraćanje, uvreda) nisu pouzdane.
 - **Pragovi ParlaSent mapiranja:** repozitorijum clarinsi/parlasent_analysis ne dokumentuje pragove (agent nije našao mapiranje; pristup GitHub repozitorijumu preko `add_repo` je odbijen). Korišćeno je mapiranje iz model card-a (`round(x)//2`).
 - **Slepe provere sentimenta (400 rečenica) i tema (150 segmenata) označio je veliki jezički model, ne ljudski anotator,** pre uvida u predviđanja. Mere doslednost sa tom ocenom, ne tvrdu tačnost.
-- **Greška u radu paralelnih agenata:** u prvom prolazu serije 2, 3, 4 i 5 su oštećene (agenti su delili pomoćne skripte; ID-jevi i oznake pomešani). Te serije su odbačene (`data/emotion/quarantine/`) i ponovo označene izolovano uz proveru poravnanja (`check_out.py`).
+- **Greška u radu paralelnih agenata:** u prvom prolazu serije 2, 3, 4 i 5 su oštećene (agenti su delili pomoćne skripte; ID-jevi i oznake pomešani). Te serije su odbačene i ponovo označene izolovano uz proveru poravnanja (`data/emotion/check_out.py`).
 - **Pozitivni sentiment** je precenjen modelom; nije prikazan kao nalaz.
 - **Pozicija ParlaCAP:** 84 % reči je u izlaganjima dužim od 512 tokena (model vidi početak); za proveru korišćena i verzija po segmentima.
 - Referentni model emocija je treniran na društvenim mrežama (128 tokena); ne slaže se sa oznakama (κ ≈ 0,02) i služi samo kao referenca.
@@ -143,7 +143,7 @@ Pripadnost: javno glasanje prozivkom 19. 11. za predsednika Skupštine (Čupić 
 | `data/processed/speakers_blocs.csv` | govornici, blok, dokaz |
 | `data/processed/conflict/*.csv` | upadice, matrica, opomene, povrede Poslovnika, replike, scenske napomene |
 | `data/validation/*.csv, *.json` | uzorci, ručne oznake i metrike |
-| `data/interim/paragraphs.csv`, `corrections_log.csv`, `rollcall_president.json` | pasusi sa trakama i vremenom, ispravke, prozivka |
+| `data/interim/paragraphs.csv`, `corrections_log.csv`, `rollcall_president.json` | pasusi sa trakama i vremenom, ispravke, prozivka (nastaju skriptama 01–03, nisu u repozitorijumu) |
 | `data/emotion/out/*.jsonl` | sirove oznake emocija po seriji |
 
 Skripte: `scripts/00`–`11` (redosled izvršavanja po broju). Slajdovi: `deliverables/slajdovi/slajd_01..09.png` (1920×1080).

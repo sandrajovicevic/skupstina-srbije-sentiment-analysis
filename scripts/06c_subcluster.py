@@ -1,3 +1,7 @@
+"""Korak 5 (istraživanje): podela velikih klastera (k-means, k=12) na podklastere i provera njihove stabilnosti (ARI između semena).
+
+Izlaz je samo ispis (ključne reči i reprezentativni segmenti), na osnovu kojeg su odabrane podele koje 06d_topics_final.py primenjuje.
+"""
 import os,sys,re,numpy as np,pandas as pd
 from sklearn.cluster import KMeans
 from sklearn.metrics import adjusted_rand_score

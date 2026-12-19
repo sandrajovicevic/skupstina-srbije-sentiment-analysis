@@ -1,2 +1,11 @@
-data/interim/*.npy
+# međufajlovi koje skripte same regenerišu
+data/interim/
+data/processed/sentences_sentiment_raw.csv
+data/processed/sentences_sentiment.csv
+data/emotion/ref_model_sentence_probs.csv
+# radni materijal paralelnih agenata za označavanje
+data/emotion/work_*/
+data/emotion/quarantine/
+# Python
 __pycache__/
+*.pyc

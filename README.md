@@ -45,11 +45,11 @@ Revizije (commit hash) svih modela su u [`data/models_revisions.json`](data/mode
 
 ## Kako ponoviti analizu
 
-Potrebno: Python 3.13, `pandoc`, mrežni pristup do `parlament.gov.rs` i `huggingface.co`, oko 5 GB prostora za modele.
+Potrebno: Python 3.13, `pandoc`, mrežni pristup do `parlament.gov.rs` i `huggingface.co`, oko 5 GB prostora za modele. Verzije biblioteka su u [`requirements.txt`](requirements.txt).
 
 ```bash
-pip install torch --index-url https://download.pytorch.org/whl/cpu
-pip install transformers sentence-transformers pandas numpy scikit-learn matplotlib lxml openpyxl pillow huggingface_hub
+pip install torch --index-url https://download.pytorch.org/whl/cpu   # CPU verzija
+pip install -r requirements.txt
 ```
 
 Skripte se pokreću redom po broju (iz korena repozitorijuma):
@@ -58,6 +58,7 @@ Skripte se pokreću redom po broju (iz korena repozitorijuma):
 python3 scripts/00_download_models.py        # modeli, fiksirane revizije
 python3 scripts/01_extract.py                # tekst iz DOCX (dva načina)
 python3 scripts/02_parse.py                  # govornici, trake, vreme, ispravke
+python3 scripts/02b_rollcall.py              # glasanje prozivkom (za blokove)
 python3 scripts/03_units.py                  # blokovi, rečenice, segmenti
 python3 scripts/04_sample_sentiment.py       # uzorak od 400 rečenica (ručne oznake su već u data/validation)
 python3 scripts/05_sentiment.py              # sentiment za sve rečenice
@@ -75,7 +76,25 @@ python3 scripts/11_emotion_merge.py          # spajanje oznaka emocija, κ
 python3 scripts/09_slides.py                 # slajdovi
 ```
 
+Međufajlovi (`data/interim/` i dva velika CSV-a u `data/processed/`) nisu u repozitorijumu; skripte ih same prave.
+
 Stenogrami su u [`data/raw/`](data/raw/) (SHA-256 u izveštaju). Ručne i slepe oznake su sačuvane kao CSV u [`data/validation/`](data/validation/). Oznake emocija velikog jezičkog modela su u [`data/emotion/out/`](data/emotion/out/); taj korak nije skripta, već ručno čitanje segmenata po serijama, pa se ne može deterministički ponoviti.
+
+## Šta je ručno, a šta generisano
+
+Većina fajlova nastaje skriptama. Sledeći su **ručno napravljeni ili ručno provereni** i nisu izlaz skripti:
+
+| Fajl | Sadržaj |
+|---|---|
+| `data/validation/sentiment_sample_400_manual.csv` | slepe oznake 400 rečenica (označio veliki jezički model, pre uvida u predviđanja) |
+| `data/validation/topics_sample_150_manual_vs_model.csv` | slepe oznake tema za 150 segmenata (isto) |
+| `data/validation/emotion_human_labels_raw.csv`, `emotion_human_vs_model.csv` | ljudske oznake 100 segmenata |
+| `data/processed/conflict/sanctions_manual.csv`, `replies_manual.csv`, `rules_breach_claims_final.csv`, `rules_breach_candidates_checked.csv` | opomene, replike i prijave povrede Poslovnika, ručno potvrđeno iz teksta |
+| `data/emotion/out/*.jsonl` | oznake emocija po serijama (čitanje segmenata, ne skripta) |
+
+## Licenca
+
+Sva prava zadržana, vidi [`LICENSE`](LICENSE).
 
 ## Izvori
 

@@ -7,6 +7,7 @@ df = pd.read_csv(f'{ROOT}/data/interim/paragraphs.csv')
 votes = json.load(open(f'{ROOT}/data/interim/rollcall_president.json', encoding='utf-8'))
 
 # ---------- ručne ispravke posle pregleda ----------
+# NAPOMENA: indeksi pasusa ispod su specifični za ove tri stenograme (utvrđeni ručnim pregledom); za druge sednice se moraju ponovo utvrditi.
 # Dan 3, pasusi 2173–2174: posle prozivke nema oznake "PREDSEDNIK:", a tekst ("Molim vas da sačekate rezultate…",
 # "Deset minuta pauza.") može izgovoriti samo predsedavajući -> pripisano Aleksandru Čupiću.
 fix = (df.day == 3) & (df.para.isin([2173, 2174]))
@@ -19,6 +20,7 @@ rl = win & df.text.astype(str).str.match(ROLLLINE) & (df.ptype.isin(['speech', '
 df.loc[rl, 'ptype'] = 'rollcall'
 df.loc[rl, 'speaker'] = 'Srđan Smiljanić'
 corr = pd.read_csv(f'{ROOT}/data/interim/corrections_log.csv')
+corr = corr[corr.kind != 'govornik']          # idempotentno: ranije dopisani redovi ove skripte se brišu pre ponovnog dopisivanja
 corr = pd.concat([corr, pd.DataFrame([dict(kind='govornik', day=3, para='2173–2174', original='bez oznake (u nastavku prozivke)',
         corrected='Aleksandar Čupić (PREDSEDNIK)', evidence='najava pauze i rezultata – ovlašćenje predsedavajućeg; sledeća oznaka 2177 PREDSEDNIK')])])
 corr.to_csv(f'{ROOT}/data/interim/corrections_log.csv', index=False)
