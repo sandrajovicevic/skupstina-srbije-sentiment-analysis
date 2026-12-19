@@ -1,0 +1,82 @@
+# Ton i sukob na konstitutivnoj sednici Narodne skupštine Srbije
+
+Analiza celog teksta stenograma **Prve (konstitutivne) sednice Narodne skupštine Republike Srbije u 15. sazivu**, održane **17, 18. i 19. novembra 2026**: sentiment, teme, emocije i pokazatelji sukoba. Obuhvaćeni su svi govornici i sva tri dana.
+
+![Sažetak](deliverables/slajdovi/slajd_01.png)
+
+## Šta je u ovom repozitorijumu
+
+- **9 slajdova** (PNG, 1920×1080, srpska latinica): [`deliverables/slajdovi/`](deliverables/slajdovi/)
+- **Izveštaj o kontroli kvaliteta** (hešovi dokumenata, revizije modela, validacije, ispravke imena, mapiranje govornika u blokove, šta nije urađeno): [`deliverables/izvestaj_kontrola_kvaliteta.md`](deliverables/izvestaj_kontrola_kvaliteta.md)
+- **Svi rezultati u CSV formatu**, da svako može sam da proveri: [`data/processed/`](data/processed/) i [`data/validation/`](data/validation/)
+- **Skripte** koje prave sve od preuzimanja do slajdova: [`scripts/`](scripts/)
+
+## Glavni nalazi (sa ogradama)
+
+| Nalaz | Pouzdanost |
+|---|---|
+| 54 % od 8.494 rečenice je negativnog tona. AV – Srbija pobeđuje: **63 %**, Studentska lista: **40 %**, predsedavajući: 24 %. Razlika među danima nije prikazana kao nalaz (unutar greške modela). | Negativan ton je pouzdan (tačnost 64 %, macro-F1 0,58 na 400 rečenica). **Pozitivan ton nije pouzdan**: model ga precenjuje. |
+| Jedan govornik (A. Vučić) izgovara **51 % svih reči**, pa brojke za blok AV velikim delom opisuju njega. | Direktno iz teksta. |
+| Najveća tema je „demokratija i uloga parlamenta“ (20 % reči); najnegativnije su napadi na SNS, kriminal i pravosuđe i mediji. | Umereno: slaganje sa slepom podelom 49 %, κ = 0,42. Teme su okvirne. |
+| Svih **22 sankcije** predsedavajućeg (8 opomena, 14 upozorenja) izrečeno je 3. dana, posle izbora predsednika Skupštine; 107 upadica, 37 prijava povrede Poslovnika. | Ručno provereno. |
+| Emocije (istraživački deo): ljutnja ili prezir u 76 % segmenata AV i 36 % Studentske liste. | κ čovek–model = 0,59 (umereno); oznake stila (sarkazam, uvreda, direktno obraćanje) nisu pouzdane. Studentska lista je u proveri zastupljena sa samo 10 segmenata. |
+
+Sentiment meri **ton rečenica**, a ne tačnost tvrdnji niti ko je u pravu.
+
+## Metod u kratkim crtama
+
+1. **Tekst:** tri DOCX stenograma sa parlament.gov.rs, izvučeni na dva nezavisna načina (XML i pandoc) uz proveru broja pasusa i reči.
+2. **Govornici i blokovi:** govor počinje oznakom „IME PREZIME:“; blokovi (AV – Srbija pobeđuje, Studentska lista, manjinske liste, predsedavajući) određeni su javnim glasanjem prozivkom za predsednika Skupštine 19. 11. i samoidentifikacijom u govorima. Dokaz za svakog govornika: [`data/processed/speakers_blocs.csv`](data/processed/speakers_blocs.csv).
+3. **Jedinice:** rečenice (sentiment) i segmenti od najviše 5 uzastopnih rečenica istog govornika (teme, emocije).
+4. **Sentiment:** [`classla/xlm-r-parlasent`](https://huggingface.co/classla/xlm-r-parlasent), 3 klase po pragovima iz model card-a; upoređen sa `classla/bcms-bertic-parlasent-bcs-ter`.
+5. **Teme:** vektori `BAAI/bge-m3`, k-means (k = 12, izabran po stabilnosti), zasebno `classla/ParlaCAP-Topic-Classifier` (CAP kategorije).
+6. **Emocije:** označavanje svakog segmenta velikim jezičkim modelom (8 emocija + 3 da/ne oznake), provera na 100 segmenata koje je ljudski označila autorka analize; referentni model `te-sla/serbian-emotion-teslaxlm` (ne slaže se, κ ≈ 0,02).
+7. **Pokazatelji sukoba:** upadice, opomene, povrede Poslovnika, replike i scenske napomene brojani su direktno iz teksta, bez modela, uz ručnu proveru obrazaca.
+
+Revizije (commit hash) svih modela su u [`data/models_revisions.json`](data/models_revisions.json) i u izveštaju.
+
+## Ograničenja
+
+- Stenogrami su **privremeni** (neredigovani i neautorizovani).
+- Slepe provere za sentiment (400 rečenica) i teme (150 segmenata) označio je **veliki jezički model**, ne ljudski anotator; one mere doslednost, ne tvrdu tačnost. Emocije su proverene ljudski (100 segmenata).
+- Za pozitivan sentiment, teme i oznake stila rezultati su orijentacioni; vidi slajd 9.
+- Blok „Manjinske liste“ je mali (207 rečenica), pa se za njega ne mogu izvoditi čvrsti zaključci.
+- Analiza je rađena uz pomoć veštačke inteligencije (Claude, Anthropic), uključujući pisanje koda i deo označavanja podataka. Zato su sve ocene tačnosti prijavljene odvojeno, po analizi.
+
+## Kako ponoviti analizu
+
+Potrebno: Python 3.13, `pandoc`, mrežni pristup do `parlament.gov.rs` i `huggingface.co`, oko 5 GB prostora za modele.
+
+```bash
+pip install torch --index-url https://download.pytorch.org/whl/cpu
+pip install transformers sentence-transformers pandas numpy scikit-learn matplotlib lxml openpyxl pillow huggingface_hub
+```
+
+Skripte se pokreću redom po broju (iz korena repozitorijuma):
+
+```bash
+python3 scripts/00_download_models.py        # modeli, fiksirane revizije
+python3 scripts/01_extract.py                # tekst iz DOCX (dva načina)
+python3 scripts/02_parse.py                  # govornici, trake, vreme, ispravke
+python3 scripts/03_units.py                  # blokovi, rečenice, segmenti
+python3 scripts/04_sample_sentiment.py       # uzorak od 400 rečenica (ručne oznake su već u data/validation)
+python3 scripts/05_sentiment.py              # sentiment za sve rečenice
+python3 scripts/05b_sentiment_validation.py  # poređenje sa ručnim oznakama
+python3 scripts/06_topics_embed.py           # vektori i izbor broja tema
+python3 scripts/06b_topics_inspect.py 12     # klasteri k = 12, ključne reči
+python3 scripts/06d_topics_final.py          # konačne teme (imena su dodeljena ručno u skripti)
+python3 scripts/06e_topic_outputs.py         # udeli, ton, govornici po temi
+python3 scripts/06f_quotes.py                # citati po temi
+python3 scripts/07_parlacap.py               # CAP teme po izlaganju
+python3 scripts/07b_parlacap_segments.py     # CAP teme po segmentu (provera)
+python3 scripts/08_conflict.py               # pokazatelji sukoba
+python3 scripts/10_emotion_ref_model.py      # referentni model emocija
+python3 scripts/11_emotion_merge.py          # spajanje oznaka emocija, κ
+python3 scripts/09_slides.py                 # slajdovi
+```
+
+Stenogrami su u [`data/raw/`](data/raw/) (SHA-256 u izveštaju). Ručne i slepe oznake su sačuvane kao CSV u [`data/validation/`](data/validation/). Oznake emocija velikog jezičkog modela su u [`data/emotion/out/`](data/emotion/out/); taj korak nije skripta, već ručno čitanje segmenata po serijama, pa se ne može deterministički ponoviti.
+
+## Izvori
+
+Stenografske beleške: [Narodna skupština Republike Srbije, Prva sednica u Petnaestom sazivu](https://www.parlament.gov.rs/Prva_sednica_Narodne_skup%C5%A1tine_Republike_Srbije_u_Petnaestom_sazivu.54099.941.html) (odeljak „Povezana dokumenta“).
