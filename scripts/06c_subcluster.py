@@ -7,6 +7,7 @@ from sklearn.cluster import KMeans
 from sklearn.metrics import adjusted_rand_score
 from sklearn.feature_extraction.text import CountVectorizer
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.makedirs(f'{ROOT}/data/interim', exist_ok=True)
 G=pd.read_csv(f'{ROOT}/data/interim/segments_k12.csv'); E=np.load(f'{ROOT}/data/interim/segment_emb_bge_m3.npy')
 for c,k in [(8,2),(9,2),(10,3),(11,3),(1,2),(4,2)]:
     idx=np.where(G.cluster==c)[0]; X=E[idx]

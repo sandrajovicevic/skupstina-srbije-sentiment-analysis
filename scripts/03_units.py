@@ -3,6 +3,7 @@ import json, re, os
 import pandas as pd
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.makedirs(f'{ROOT}/data/interim', exist_ok=True)
 df = pd.read_csv(f'{ROOT}/data/interim/paragraphs.csv')
 votes = json.load(open(f'{ROOT}/data/interim/rollcall_president.json', encoding='utf-8'))
 

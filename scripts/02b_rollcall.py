@@ -7,6 +7,7 @@ u kojem predsedavajuća saopštava rezultate ("Dozvolite mi da saopštim rezulta
 import json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.makedirs(f'{ROOT}/data/interim', exist_ok=True)
 P = json.load(open(f'{ROOT}/data/interim/dan3_paragraphs.json', encoding='utf-8'))
 start = next(i for i, p in enumerate(P) if p.startswith('SRĐAN SMILjANIĆ:'))
 end = next(i for i in range(start, len(P)) if 'saopštim rezultate glasanja' in P[i])

@@ -6,6 +6,7 @@ from sklearn.cluster import KMeans
 from sklearn.metrics import adjusted_rand_score, silhouette_score
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.makedirs(f'{ROOT}/data/interim', exist_ok=True)
 REV = json.load(open(f'{ROOT}/data/models_revisions.json'))
 G = pd.read_csv(f'{ROOT}/data/processed/segments.csv')
 emb_path = f'{ROOT}/data/interim/segment_emb_bge_m3.npy'

@@ -3,6 +3,7 @@ import os, re
 import pandas as pd
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.makedirs(f'{ROOT}/data/interim', exist_ok=True)
 P = pd.read_csv(f'{ROOT}/data/interim/paragraphs.csv')
 S = pd.read_csv(f'{ROOT}/data/processed/sentences.csv')
 spk = pd.read_csv(f'{ROOT}/data/processed/speakers_blocs.csv')

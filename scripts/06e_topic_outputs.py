@@ -1,6 +1,7 @@
 """Korak 5d: izlazi po temi – udeo, blokovi, dani, sentiment, govornici, ko otvara temu, citati."""
 import os, numpy as np, pandas as pd
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.makedirs(f'{ROOT}/data/interim', exist_ok=True)
 G = pd.read_csv(f'{ROOT}/data/processed/segments_topics.csv')
 S = pd.read_csv(f'{ROOT}/data/processed/sentences_sentiment.csv')
 E = np.load(f'{ROOT}/data/interim/segment_emb_bge_m3.npy')

@@ -4,6 +4,7 @@ import numpy as np, pandas as pd
 from sklearn.cluster import KMeans
 from sklearn.feature_extraction.text import CountVectorizer
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.makedirs(f'{ROOT}/data/interim', exist_ok=True)
 K = int(sys.argv[1]) if len(sys.argv) > 1 else 12
 G = pd.read_csv(f'{ROOT}/data/processed/segments.csv')
 E = np.load(f'{ROOT}/data/interim/segment_emb_bge_m3.npy')

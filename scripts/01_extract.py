@@ -4,6 +4,7 @@ from lxml import etree
 W = 'http://schemas.openxmlformats.org/wordprocessingml/2006/main'
 NS = {'w': W}
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.makedirs(f'{ROOT}/data/interim', exist_ok=True)
 out = {}
 for d in (1, 2, 3):
     path = f'{ROOT}/data/raw/dan{d}.docx'
