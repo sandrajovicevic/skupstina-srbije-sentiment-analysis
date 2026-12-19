@@ -4,6 +4,23 @@ Analiza celog teksta stenograma **Prve (konstitutivne) sednice Narodne skupštin
 
 ![Sažetak](deliverables/slajdovi/slajd_01.png)
 
+## Moja uloga
+
+Analiza je nastala u saradnji sa AI asistentom Claude (Anthropic) u okruženju Claude Code. Podela rada:
+
+**Autor analize (moj deo)**
+- Definisanje zadatka: izvori podataka, četiri analize (sentiment, teme, emocije, pokazatelji sukoba), pravila rada (ne izmišljati podatke, svaki broj mora da proizlazi iz podataka, za svaku analizu navesti pouzdanost i način provere, zaustaviti se i pitati pre zamenskog rešenja) i format rezultata.
+- Odobravanje ključnih odluka: mrežni pristup potreban za preuzimanje podataka i modela, obim i način označavanja emocija, izbor referentnog modela.
+- **Ljudska provera:** ručno označeno 100 segmenata za emocije; iz toga potiče κ čovek–model = 0,59.
+- Domensko znanje: potvrda partijske pripadnosti poslanika čiji blok nije mogao da se utvrdi iz glasanja (Tandir, Tasić Knežević, Kamberi).
+
+**Claude (AI asistent)**
+- Pisanje koda, preuzimanje i obrada stenograma, pokretanje modela.
+- Slepe provere sentimenta (400 rečenica) i tema (150 segmenata) i prvi prolaz označavanja emocija.
+- Grafikoni, izveštaj o kontroli kvaliteta i ovaj README.
+
+Zbog toga su ocene tačnosti navedene odvojeno po analizi: samo za emocije postoji provera koju je uradio čovek.
+
 ## Šta je u ovom repozitorijumu
 
 - **9 slajdova** (PNG, 1920×1080, srpska latinica): [`deliverables/slajdovi/`](deliverables/slajdovi/)
@@ -30,7 +47,7 @@ Sentiment meri **ton rečenica**, a ne tačnost tvrdnji niti ko je u pravu.
 3. **Jedinice:** rečenice (sentiment) i segmenti od najviše 5 uzastopnih rečenica istog govornika (teme, emocije).
 4. **Sentiment:** [`classla/xlm-r-parlasent`](https://huggingface.co/classla/xlm-r-parlasent), 3 klase po pragovima iz model card-a; upoređen sa `classla/bcms-bertic-parlasent-bcs-ter`.
 5. **Teme:** vektori `BAAI/bge-m3`, k-means (k = 12, izabran po stabilnosti), zasebno `classla/ParlaCAP-Topic-Classifier` (CAP kategorije).
-6. **Emocije:** označavanje svakog segmenta velikim jezičkim modelom (8 emocija + 3 da/ne oznake), provera na 100 segmenata koje je ljudski označila autorka analize; referentni model `te-sla/serbian-emotion-teslaxlm` (ne slaže se, κ ≈ 0,02).
+6. **Emocije:** označavanje svakog segmenta velikim jezičkim modelom (8 emocija + 3 da/ne oznake), provera na 100 segmenata koje je ljudski označio autor analize; referentni model `te-sla/serbian-emotion-teslaxlm` (ne slaže se, κ ≈ 0,02).
 7. **Pokazatelji sukoba:** upadice, opomene, povrede Poslovnika, replike i scenske napomene brojani su direktno iz teksta, bez modela, uz ručnu proveru obrazaca.
 
 Revizije (commit hash) svih modela su u [`data/models_revisions.json`](data/models_revisions.json) i u izveštaju.

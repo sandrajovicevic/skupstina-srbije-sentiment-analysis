@@ -310,7 +310,7 @@ def hci(d):
     v = d.emotion.isin(['anger', 'contempt']).values.astype(float); bs = v[rng.integers(0, len(v), (3000, len(v)))].mean(1); return np.percentile(bs, [2.5, 97.5])
 ci_av, ci_sl = hci(rowsE[0][1]), hci(rowsE[3][1])
 fig = frame(f'Istraživački deo: ljutnju ili prezir izražava {pct(hostile["AV – Srbija pobeđuje"][0])} segmenata AV i {pct(hostile["Studentska lista"][0])} Studentske liste',
-            'Primarna emocija po segmentu (≤ 5 rečenica), udeo segmenata po bloku. Označio veliki jezički model (čitanje svakog segmenta), proverila korisnica. Desno: stil.',
+            'Primarna emocija po segmentu (≤ 5 rečenica), udeo segmenata po bloku. Označio veliki jezički model (čitanje svakog segmenta); ljudska provera: autor analize. Desno: stil.',
             f'Ljudska provera (100 segmenata): slaganje {HV["agreement"]*100:.0f} %, κ = {f2(HV["kappa"])} (95 % interval {f2(HV["kappa_ci95"][0])}–{f2(HV["kappa_ci95"][1])}), po valenci {f2(HV["kappa_valence"])}; bez predsedavajućih κ = {f2(HV["by_group"]["bez_predsedavajucih"]["kappa"])}. Najčešće neslaganje: ljutnja ↔ prezir; model propušta blage emocije.\n'
             f'Stil: sarkazam κ = {f2(HV["kappa_sarcasm"])}; direktno obraćanje κ = {f2(HV["kappa_direct"])} (model precenjuje: 46 % prema 23 %); uvreda κ ≈ 0 (nepouzdano). SL: samo 10 segmenata u proveri. Referentni model: κ ≈ {f2(EMV["ref_kappa_mapped"])}.')
 fig.patches.append(FancyBboxPatch((0.04, 0.722), 0.31, 0.03, boxstyle='round,pad=0.002,rounding_size=0.006', fc='#fff4d6', ec='#c98500', lw=2, transform=fig.transFigure, figure=fig))
@@ -406,7 +406,7 @@ fig.text(0.04, 0.275, 'Ograničenja', fontsize=14, fontweight='bold', color=INK)
 lims = ['Stenogrami su privremeni (neredigovani, neautorizovani); izmene u autorizovanoj verziji nisu obuhvaćene.',
         'Slepe provere sentimenta (400 rečenica) i tema (150 segmenata) označio je veliki jezički model pre uvida u predviđanja, ne ljudski anotator; mere doslednost. Emocije su proverene ljudski (100 segmenata).',
         'Vučić daje 51 % reči: ukupni udeli bloka AV zapravo opisuju njega; AV bez Vučića je blaži (ljutnja/prezir 59 % umesto 76 %).',
-        'Blok „Manjinske liste“ i „Nepoznato“ su mali (207 i 6 rečenica); blokovi su utvrđeni glasanjem i govorima; Tandira, Tasić Knežević i Kamberija potvrdila je korisnica.']
+        'Blok „Manjinske liste“ i „Nepoznato“ su mali (207 i 6 rečenica); blokovi su utvrđeni glasanjem i govorima; Tandira, Tasić Knežević i Kamberija potvrdio je autor analize.']
 fig.text(0.04, 0.252, '\n'.join('• ' + '\n   '.join(textwrap.wrap(l, 175)) for l in lims), fontsize=11.5, color=INK2, va='top', linespacing=1.35)
 save(fig, 9)
 print('SVE OK')

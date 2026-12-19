@@ -33,14 +33,14 @@ manual = {
     # ime: (blok, dokaz)
     'Balint Pastor': (MIN, 'd1p94: "narodni poslanici Saveza vojvođanskih Mađara podneli…"; d1p17 lista "Savez vojvođanskih Mađara – dr Balint Pastor"; glasao za Čupića'),
     'Usame Zukorlić': (MIN, 'd2p356: "Stranka pravde i pomirenja donela odluku da podrži kandidata Studentske liste"; d2p…: "sa moje liste nije ušla"; glasao za Čupića'),
-    'Šaip Kamberi': (MIN, 'potvrdila korisnica: predsednik Partije za demokratsko delovanje (PDD, albanska manjinska stranka); prozivka: uzdržan; d2p488–492 govori o položaju Albanaca u Preševskoj dolini'),
+    'Šaip Kamberi': (MIN, 'potvrdio autor analize: predsednik Partije za demokratsko delovanje (PDD, albanska manjinska stranka); prozivka: uzdržan; d2p488–492 govori o položaju Albanaca u Preševskoj dolini'),
     'Ana Brnabić': (AV, 'odsutna pri prozivci; d1p485–486 govori o "nama" sa liste AV – Ujedinjena Srbija nasuprot "vi sa Studentske liste"; d2p340 "šefa naše poslaničke grupe" (Vučić)'),
     'Milenko Jovanov': (AV, 'odsutan pri prozivci; d1p83 zamenik predsednika poslaničke grupe "Aleksandar Vučić – Srbija pobeđuje"; d1p539 govori u ime te grupe'),
     'Miloš Vučević': (AV, 'odsutan pri prozivci; d2p186 "mi sa liste Aleksandar Vučić – Srbija pobeđuje"; kandidat te liste za potpredsednika (d3p731)'),
     'Petar Mitov': (SL, 'odsutan pri prozivci; d3p23 predsedavajući: "pripadaju ovoj opciji Studenti pobeđuju – Petar Mitov, Zoran Đajić, Dražen Drašković…"'),
     'Adem Mavrić': (SL, 'd3p730 "Adem Mavrić, izabran sa Izborne liste Studentska lista"; glasao za Čupića'),
-    'Nataša Tasić Knežević': (AV, 'glasala za Radenovića; d3p1740 brani "1.700.000 ljudi koji su glasali za Aleksandra Vučića"; pripadnica SNS (potvrdila korisnica)'),
-    'Samir Tandir': (AV, 'glasao za Radenovića; podrška TV Informer, kritika SL; pripadnik SNS (potvrdila korisnica)'),
+    'Nataša Tasić Knežević': (AV, 'glasala za Radenovića; d3p1740 brani "1.700.000 ljudi koji su glasali za Aleksandra Vučića"; pripadnica SNS (potvrdio autor analize)'),
+    'Samir Tandir': (AV, 'glasao za Radenovića; podrška TV Informer, kritika SL; pripadnik SNS (potvrdio autor analize)'),
     'Sara El Sarag': (SL, 'prozivka 19.11: "El Sarag Sarah – Aleksandar Čupić" (ime u prozivci napisano Sarah)'),
     'Nepoznat poslanik': (UNK, 'upadica "(Narodni poslanik: …)" bez imena'),
 }
