@@ -4,6 +4,20 @@ Analiza celog teksta stenograma **Prve (konstitutivne) sednice Narodne skupštin
 
 ![Sažetak](deliverables/slajdovi/slajd_01.png)
 
+## English summary
+
+**Tone and conflict at the constitutive session of the Serbian National Assembly (17–19 November 2026).** This project analyses the full provisional transcripts of the first (constitutive) session of the 15th National Assembly: 8,494 sentences from 53 named speakers over three days. It combines sentiment analysis, topic discovery, emotion labelling and conflict indicators (interjections, admonitions, points of order) that are counted directly from the text.
+
+Key findings, with caveats:
+- 54 % of sentences are negative in tone: 63 % for the AV – Srbija pobeđuje bloc, 40 % for Studentska lista and 24 % for the presiding officers. Differences between the three days are within model error.
+- One speaker (A. Vučić) delivers 51 % of all words, so figures for his bloc largely describe him.
+- All 22 sanctions by the presiding officer (8 admonitions, 14 warnings) were issued on day 3, after the Speaker was elected. There were 107 interjections and 37 points of order.
+- Emotions (exploratory): anger or contempt in 76 % of AV segments and 36 % of Studentska lista segments.
+
+Reliability: negative sentiment is reliable (accuracy 64 %, macro-F1 0.58 on 400 sentences labelled blind); positive sentiment is not (the model overestimates it). Topics are approximate (agreement 49 %, κ = 0.42). Emotions were checked against 100 segments labelled by a human (κ = 0.59, moderate); the style flags (sarcasm, insult, direct address) are unreliable. The sentiment and topic checks were labelled by a large language model, not by a human annotator. Sentiment measures the tone of sentences, not their accuracy or who is right.
+
+How it was made: the idea, the design of the task, the rules and the human validation are mine; the code, model runs, blind checks and charts were produced together with the AI assistant Claude (Anthropic) in Claude Code (see "Moja uloga" below). Everything is reproducible from `scripts/` and `fraze/`. The quality-control report (in Serbian) is [`deliverables/izvestaj_kontrola_kvaliteta.md`](deliverables/izvestaj_kontrola_kvaliteta.md). All rights reserved (see [`LICENSE`](LICENSE)); the transcripts are public documents of the National Assembly.
+
 ## Šta je u ovom repozitorijumu
 
 - **9 slajdova** (PNG, 1920×1080, srpska latinica): [`deliverables/slajdovi/`](deliverables/slajdovi/)
@@ -30,7 +44,7 @@ Sentiment meri **ton rečenica**, a ne tačnost tvrdnji niti ko je u pravu.
 Analiza je nastala u saradnji sa AI asistentom Claude (Anthropic) u okruženju Claude Code. Podela rada:
 
 **Autor analize (moj deo)**
-- Definisanje zadatka: izvori podataka, četiri analize (sentiment, teme, emocije, pokazatelji sukoba), pravila rada (ne izmišljati podatke, svaki broj mora da proizlazi iz podataka, za svaku analizu navesti pouzdanost i način provere, zaustaviti se i pitati pre zamenskog rešenja) i format rezultata.
+- Idejno rešenje i definisanje zadatka: izvori podataka, četiri analize (sentiment, teme, emocije, pokazatelji sukoba), pravila rada (ne izmišljati podatke, svaki broj mora da proizlazi iz podataka, za svaku analizu navesti pouzdanost i način provere, zaustaviti se i pitati pre zamenskog rešenja) i format rezultata.
 - Odobravanje ključnih odluka: mrežni pristup potreban za preuzimanje podataka i modela, obim i način označavanja emocija, izbor referentnog modela.
 - **Ljudska provera:** ručno označeno 100 segmenata za emocije; iz toga potiče κ čovek–model = 0,59.
 - Domensko znanje: potvrda partijske pripadnosti poslanika čiji blok nije mogao da se utvrdi iz glasanja (Tandir, Tasić Knežević, Kamberi).

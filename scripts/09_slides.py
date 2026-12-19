@@ -288,7 +288,7 @@ fig.text(0.72, 0.185, '\n'.join(textwrap.wrap('Najčešće: ' + ', '.join(f'{k} 
 save(fig, 8)
 print('OK')
 
-# ================= slajd 7: emocije i stil (istraživački deo, nevalidirano) =================
+# ================= slajd 7: emocije i stil (istraživački deo, delimično validirano) =================
 import textwrap
 EM = pd.read_csv(f'{D}/segments_emotions.csv')
 EMV = json.load(open(f'{ROOT}/data/validation/emotion_validation_metrics.json'))
