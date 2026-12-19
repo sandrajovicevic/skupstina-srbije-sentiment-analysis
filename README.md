@@ -10,6 +10,7 @@ Analiza celog teksta stenograma **Prve (konstitutivne) sednice Narodne skupštin
 - **Izveštaj o kontroli kvaliteta** (hešovi dokumenata, revizije modela, validacije, ispravke imena, mapiranje govornika u blokove, šta nije urađeno): [`deliverables/izvestaj_kontrola_kvaliteta.md`](deliverables/izvestaj_kontrola_kvaliteta.md)
 - **Svi rezultati u CSV formatu**, da svako može sam da proveri: [`data/processed/`](data/processed/) i [`data/validation/`](data/validation/)
 - **Skripte** koje prave sve od preuzimanja do slajdova: [`scripts/`](scripts/)
+- **Dodatak: ponavljane fraze i motivi** (zasebna analiza, 4 slajda): [`fraze/`](fraze/)
 - **Dodatak: ponavljane fraze i motivi** (4 slajda, skripte i podaci): [`fraze/`](fraze/)
 
 ## Glavni nalazi (sa ogradama)
@@ -38,6 +39,7 @@ Analiza je nastala u saradnji sa AI asistentom Claude (Anthropic) u okruženju C
 - Pisanje koda, preuzimanje i obrada stenograma, pokretanje modela.
 - Slepe provere sentimenta (400 rečenica) i tema (150 segmenata) i prvi prolaz označavanja emocija.
 - Grafikoni, izveštaj o kontroli kvaliteta i ovaj README.
+- Dodatak [`fraze/`](fraze/) nastao je u posebnoj sesiji istim načinom rada: izbor izraza i regularni izrazi nastali su uz pomoć AI asistenta i nisu ljudski provereni red po redu (vidi `fraze/README.md`).
 
 Zbog toga su ocene tačnosti navedene odvojeno po analizi: samo za emocije postoji provera koju je uradio čovek.
 
@@ -52,6 +54,12 @@ Zbog toga su ocene tačnosti navedene odvojeno po analizi: samo za emocije posto
 7. **Pokazatelji sukoba:** upadice, opomene, povrede Poslovnika, replike i scenske napomene brojani su direktno iz teksta, bez modela, uz ručnu proveru obrazaca.
 
 Revizije (commit hash) svih modela su u [`data/models_revisions.json`](data/models_revisions.json) i u izveštaju; putanje do lokalnog keša se određuju pri pokretanju (`scripts/model_utils.py`).
+
+## Dodatak: ponavljane fraze i motivi
+
+Zasebna analiza u [`fraze/`](fraze/): koje su fraze i motive govornici najčešće ponavljali. Najčešće Vučićeve fraze su „da vam kažem“ (42), „… i sve drugo“ (34) i „siguran sam“ (32); najčešći motiv je laž (106 pominjanja). Najviše ponavljaju predsedavajući, ali su to formule za vođenje sednice („molim vas“, „idemo dalje“). Koristi iste podatke i iste blokove kao glavni deo; brojke nisu svedene na dužinu govora (Vučić izgovara oko polovine svih reči). Detalji, metod i ograničenja: [`fraze/README.md`](fraze/README.md).
+
+![Vučićeve ponavljane fraze](fraze/slajdovi/slajd_1_vucic_fraze.png)
 
 ## Ograničenja
 
@@ -92,6 +100,7 @@ python3 scripts/08_conflict.py               # pokazatelji sukoba
 python3 scripts/10_emotion_ref_model.py      # referentni model emocija
 python3 scripts/11_emotion_merge.py          # spajanje oznaka emocija, κ
 python3 scripts/09_slides.py                 # slajdovi
+bash fraze/pokreni.sh                        # dodatak: ponavljane fraze (za PNG je potreban Node.js + playwright)
 ```
 
 Međufajlovi (`data/interim/` i dva velika CSV-a u `data/processed/`) nisu u repozitorijumu; skripte ih same prave.
@@ -108,6 +117,7 @@ Većina fajlova nastaje skriptama. Sledeći su **ručno napravljeni ili ručno p
 | `data/validation/topics_sample_150_manual_vs_model.csv` | slepe oznake tema za 150 segmenata (isto) |
 | `data/validation/emotion_human_labels_raw.csv`, `emotion_human_vs_model.csv` | ljudske oznake 100 segmenata |
 | `data/processed/conflict/sanctions_manual.csv`, `replies_manual.csv`, `rules_breach_claims_final.csv`, `rules_breach_candidates_checked.csv` | opomene, replike i prijave povrede Poslovnika, ručno potvrđeno iz teksta |
+| `fraze/podaci/spec_*.json` | ručno izabrani i grupisani izrazi (regularni izrazi) za brojanje fraza i motiva |
 | `data/emotion/out/*.jsonl` | oznake emocija po serijama (čitanje segmenata, ne skripta) |
 
 ## Licenca

@@ -9,3 +9,7 @@ data/emotion/quarantine/
 # Python
 __pycache__/
 *.pyc
+
+# ulaz analize fraza se generiše skriptom fraze/skripte/build_input.py
+fraze/podaci/sentences_fraze.jsonl
+fraze/izlaz/

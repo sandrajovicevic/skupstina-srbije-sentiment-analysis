@@ -24,6 +24,7 @@
    ]
   ],
   "samples": [
+   "[17] …Idemo dalje.…",
    "[17] …Idemo dalje.…"
   ]
  },
@@ -44,7 +45,8 @@
    ]
   ],
   "samples": [
-   "[17] …Dajem reč poslaniku gospodinu Aleksandru Vučiću.…"
+   "[17] …Dajem reč poslaniku gospodinu Aleksandru Vučiću.…",
+   "[17] …Dajem reč Željku Hubaču, povreda Poslovnika.…"
   ]
  },
  {
@@ -54,8 +56,8 @@
   "rx": "\\bmolim vas\\b",
   "d17": 0,
   "d18": 0,
-  "d19": 48,
-  "total": 48,
+  "d19": 49,
+  "total": 49,
   "others": 51,
   "others_top": [
    [
@@ -72,7 +74,8 @@
    ]
   ],
   "samples": [
-   "[19] …Molim vas.…"
+   "[19] …Molim vas.…",
+   "[19] …Po kom osnovu samo, molim vas?…"
   ]
  },
  {
@@ -100,7 +103,8 @@
    ]
   ],
   "samples": [
-   "[19] …Gospodin iza Arna Gujona, ja se izvinjavam, ali ne znam vaše ime i prezime.…"
+   "[19] …Gospodin iza Arna Gujona, ja se izvinjavam, ali ne znam vaše ime i prezime.…",
+   "[19] …Ja se izvinjavam.…"
   ]
  },
  {
@@ -120,6 +124,7 @@
    ]
   ],
   "samples": [
+   "[17] …Najlepše vam hvala.…",
    "[17] …Najlepše vam hvala.…"
   ]
  },
@@ -135,7 +140,8 @@
   "others": 0,
   "others_top": [],
   "samples": [
-   "[17] …Dakle, sada vas najljubaznije molim da se izjasnite o ovom Poslovniku.…"
+   "[17] …Dakle, sada vas najljubaznije molim da se izjasnite o ovom Poslovniku.…",
+   "[17] …Hvala vam, uvaženi predsedavajući na ovom elaboriranju, ali vas najljubaznije molim zaista po Poslovniku da se izrazite i da date svoj stav o t…"
   ]
  },
  {
@@ -159,7 +165,8 @@
    ]
   ],
   "samples": [
-   "[18] …Dakle, taj čovek je nešto učinio na planu kulture dijaloga.…"
+   "[18] …Dakle, taj čovek je nešto učinio na planu kulture dijaloga.…",
+   "[18] …Znate, kultura dijaloga, kako kažu, je skup vrednosti, pravila i načina komuniciran…"
   ]
  },
  {
@@ -174,7 +181,8 @@
   "others": 0,
   "others_top": [],
   "samples": [
-   "[17] …m u vezi, ovo je jasan stav da to što se jutros dogodilo gospođici ili gospođi Vučićević, oprostite ako grešim, nije ono što predstavlja vrednosti koje baštini „St…"
+   "[17] …m u vezi, ovo je jasan stav da to što se jutros dogodilo gospođici ili gospođi Vučićević, oprostite ako grešim, nije ono što predstavlja vrednosti koje baštini „St…",
+   "[17] …Oprostite ako sam malo vikao, tražili ste da budem malo glasniji.…"
   ]
  },
  {
@@ -194,7 +202,8 @@
    ]
   ],
   "samples": [
-   "[19] …ublike Srbije, kao čoveku koji voli ovu zemlju, koji nema drugu domovinu osim ove zemlje, zanima me vaš stav kao vršioca dužnosti predsednika Republike, i pred…"
+   "[19] …ublike Srbije, kao čoveku koji voli ovu zemlju, koji nema drugu domovinu osim ove zemlje, zanima me vaš stav kao vršioca dužnosti predsednika Republike, i pred…",
+   "[19] …Da, da, ovo je tema, zanima me i stav kandidata...…"
   ]
  },
  {
@@ -214,7 +223,8 @@
    ]
   ],
   "samples": [
-   "[19] …Zanima me šta je stav kandidata za potpredsednike?…"
+   "[19] …Zanima me šta je stav kandidata za potpredsednike?…",
+   "[19] …Šta je vaš stav o tom slučaju?…"
   ]
  },
  {
@@ -242,7 +252,8 @@
    ]
   ],
   "samples": [
-   "[19] …Poštovani predsedniče Narodne skupštine, koleginice i kolege narodni poslanici, građanke i građani.…"
+   "[19] …Poštovani predsedniče Narodne skupštine, koleginice i kolege narodni poslanici, građanke i građani.…",
+   "[19] …Šta je vaš stav, da čuju građanke i građani i Srbi i Bošnjaci i svi koji vole ovu zemlju kada pripadnic…"
   ]
  },
  {
@@ -262,7 +273,8 @@
    ]
   ],
   "samples": [
-   "[19] …Pod jedan, vi ste slagali u vašem govoru da njega vodi moralni imperativ.…"
+   "[19] …Pod jedan, vi ste slagali u vašem govoru da njega vodi moralni imperativ.…",
+   "[19] …Moralni imperativ bi ga naterao da kada je izašao tamo da drži onu konferenci…"
   ]
  },
  {
@@ -277,7 +289,8 @@
   "others": 0,
   "others_top": [],
   "samples": [
-   "[17] …Poštovani predsedavajući, hvala vam na prilici da ukažem na povredu Poslovnika.…"
+   "[17] …Poštovani predsedavajući, hvala vam na prilici da ukažem na povredu Poslovnika.…",
+   "[18] …Poštovani predsedavajući, hvala vam na prilici da ukažem na povredu Poslovnika.…"
   ]
  },
  {
@@ -292,7 +305,8 @@
   "others": 0,
   "others_top": [],
   "samples": [
-   "[17] …Istakao bih da sam se za istu prijavio pre 30 minuta, ne znam zašto je …"
+   "[17] …Istakao bih da sam se za istu prijavio pre 30 minuta, ne znam zašto je …",
+   "[18] …Istakao bih da sam se za istu javio u 10 časova i 10 minuta kada ste tr…"
   ]
  },
  {
@@ -307,7 +321,8 @@
   "others": 0,
   "others_top": [],
   "samples": [
-   "[17] …Predlažem da izreknete upozorenje vašem predlagaču, a ukoliko to ne uradite tražim da se glasa o povredi Poslovnika.…"
+   "[17] …Predlažem da izreknete upozorenje vašem predlagaču, a ukoliko to ne uradite tražim da se glasa o povredi Poslovnika.…",
+   "[18] …Tražim da se glasa, jer znam da nećete obrazložiti.…"
   ]
  },
  {
@@ -322,7 +337,8 @@
   "others": 0,
   "others_top": [],
   "samples": [
-   "[18] …i komandant, itd., da nam kaže odakle mu kapital, odakle novac, kako je to sazidao, da li je plaćao porez ili nije plaćao porez?…"
+   "[18] …i komandant, itd., da nam kaže odakle mu kapital, odakle novac, kako je to sazidao, da li je plaćao porez ili nije plaćao porez?…",
+   "[19] …Ko je plaćao, sa kog računa, na koji račun, ko je to davao novac, ko vam…"
   ]
  },
  {
@@ -337,7 +353,8 @@
   "others": 0,
   "others_top": [],
   "samples": [
-   "[19] …Predsedniče, loše ste krenuli.…"
+   "[19] …Predsedniče, loše ste krenuli.…",
+   "[19] …Čestitao bih vam što ste izabrani za predsednika, ali jako loše ste krenuli, ovo je katastrofa.…"
   ]
  },
  {
@@ -378,7 +395,8 @@
    ]
   ],
   "samples": [
-   "[19] …Javlja se advokat režima organizovanog kriminala.…"
+   "[19] …Javlja se advokat režima organizovanog kriminala.…",
+   "[19] …A sećamo se advokata režima organizovanog kriminala kada dolazi u sud ne može da potrefi vrata, ne može jer nij…"
   ]
  },
  {
@@ -393,7 +411,8 @@
   "others": 0,
   "others_top": [],
   "samples": [
-   "[19] …Godine 2013, dok su oneme čije ime ne pominjemo vikali nešto o seksualnoj orijentaciji na jugu Partizanovog…"
+   "[19] …Godine 2013, dok su oneme čije ime ne pominjemo vikali nešto o seksualnoj orijentaciji na jugu Partizanovog…",
+   "[19] …Kazao je čovek čije ime ne pominjemo da Milana prvo nije znao, a onda je kasnije rekao da Radoji…"
   ]
  },
  {
@@ -436,7 +455,8 @@
    ]
   ],
   "samples": [
-   "[19] …Tu je ispred mene i Arno Gujon kome su vaše pristalice govorile da je fašista.…"
+   "[19] …Tu je ispred mene i Arno Gujon kome su vaše pristalice govorile da je fašista.…",
+   "[19] …Njemu su vaše pristalice govorile da je fašista.…"
   ]
  },
  {
@@ -451,7 +471,8 @@
   "others": 0,
   "others_top": [],
   "samples": [
-   "[19] …Da li je kriminalac moj dragi kolega Miloš Pavlović?…"
+   "[19] …Da li je kriminalac moj dragi kolega Miloš Pavlović?…",
+   "[19] …Da li je kriminalac moj dragi kolega Luka Lalošević?…"
   ]
  },
  {
@@ -466,7 +487,8 @@
   "others": 0,
   "others_top": [],
   "samples": [
-   "[19] …lege poslanici, na našoj listi za kandidata za potpredsednika Narodne skupštine se nalazi moja draga koleginica Marija Stanković, devojka koja se kroz dve godine, koliko t…"
+   "[19] …lege poslanici, na našoj listi za kandidata za potpredsednika Narodne skupštine se nalazi moja draga koleginica Marija Stanković, devojka koja se kroz dve godine, koliko t…",
+   "[19] …Ono što hoću da kažem je da je moja draga koleginica, kao i mi svi ovde studenti koji se nalazimo u ovom domu, p…"
   ]
  },
  {
@@ -481,7 +503,8 @@
   "others": 0,
   "others_top": [],
   "samples": [
-   "[19] …I je li to vaša borba protiv kriminala i korupcije?…"
+   "[19] …I je li to vaša borba protiv kriminala i korupcije?…",
+   "[19] …rom Vučićem, pobedili vas iz bivšeg režima i krenuli smo s jednom efikasnom borbom protiv kriminala i korupcije, koja je dala ozbiljan rezultat ovih 14 godina, a sada kada…"
   ]
  },
  {
@@ -509,7 +532,8 @@
    ]
   ],
   "samples": [
-   "[18] …A znam, profesore Radenoviću i tu muku, ali o tome neću da pričam sada, to je…"
+   "[18] …A znam, profesore Radenoviću i tu muku, ali o tome neću da pričam sada, to je…",
+   "[18] …te i da ste bili za drugi nivo i vid dogovora i razgovora, o svemu što muči i vaše kolege profesore i istraživače i sve studente, bez obzira na njihova politič…"
   ]
  },
  {
@@ -524,7 +548,8 @@
   "others": 0,
   "others_top": [],
   "samples": [
-   "[18] …Vi ste moj izbor i naš zato što ste moj i naš, zato što niste tuđi.…"
+   "[18] …Vi ste moj izbor i naš zato što ste moj i naš, zato što niste tuđi.…",
+   "[18] …Vi ste moj izbor zato što vas znam kao čoveka i zato što znam da biste…"
   ]
  },
  {
@@ -544,7 +569,8 @@
    ]
   ],
   "samples": [
-   "[18] …Moje pitanje je – da li je istina da vi možda i zato niste doktorirali, odnosno izabrani u zv…"
+   "[18] …Moje pitanje je – da li je istina da vi možda i zato niste doktorirali, odnosno izabrani u zv…",
+   "[18] …Da li je istina da je vaš stan broj 2, stan broj 3, stan broj 8, stan broj …"
   ]
  },
  {
@@ -564,7 +590,8 @@
    ]
   ],
   "samples": [
-   "[19] … a prihvatate da vam šef poslaničke grupe bude onaj koji se ruga vladiki Nikolaju, Svetom ocu Justinu i svemu onome……"
+   "[19] … a prihvatate da vam šef poslaničke grupe bude onaj koji se ruga vladiki Nikolaju, Svetom ocu Justinu i svemu onome……",
+   "[19] …e poziva na pevnice, da se poziva na Sveto jevanđelje, da se poziva na vladiku Nikolaja i oca Justina u kampanji, a onda mirne savesti prihvatite da vam šef posl…"
   ]
  },
  {
@@ -579,7 +606,8 @@
   "others": 0,
   "others_top": [],
   "samples": [
-   "[19] …istoriji je postojao jedan vladar Aleksandar Obrenović, kako god mislili o njemu, ušao je u istoriju po tome što je spasio našu najveću svetinju manastir Hilandar od bu…"
+   "[19] …istoriji je postojao jedan vladar Aleksandar Obrenović, kako god mislili o njemu, ušao je u istoriju po tome što je spasio našu najveću svetinju manastir Hilandar od bu…",
+   "[19] …šef Aleksandar Vučić, sve i da ništa nije uradio, a uradio je puno za Srbiju, koji će ući u istoriju po tome što je inicirao prvi Zakon o Hilandaru u istoriji Srbije i …"
   ]
  },
  {
@@ -607,7 +635,8 @@
    ]
   ],
   "samples": [
-   "[18] …Ja želim svim građanima Republike Srbije, svim zajednicama, da u narednom periodu osete pravdu i pomirenje.…"
+   "[18] …Ja želim svim građanima Republike Srbije, svim zajednicama, da u narednom periodu osete pravdu i pomirenje.…",
+   "[18] …Takođe, u narednom periodu voleo bih da vidim bolje odnose između dve države Republike…"
   ]
  },
  {
@@ -622,7 +651,8 @@
   "others": 0,
   "others_top": [],
   "samples": [
-   "[18] …ću vas u skladu sa mojom tradicijom, u skladu sa tradicijom bošnjačkog naroda i muslimana u ovoj državi sa As-salamu alejkum – „Mir vama“.…"
+   "[18] …ću vas u skladu sa mojom tradicijom, u skladu sa tradicijom bošnjačkog naroda i muslimana u ovoj državi sa As-salamu alejkum – „Mir vama“.…",
+   "[18] …, infrastrukturnom, ravnomernom razvoju Republike Srbije i stvaranju uslova da naši mladi u ovoj državi ostanu.…"
   ]
  },
  {
@@ -642,7 +672,8 @@
    ]
   ],
   "samples": [
-   "[18] …Gospodin Čupić je nesumnjivo član DS i član Upravnog odbora Fondacije DS „Ljuba Davidović“ i za …"
+   "[18] …Gospodin Čupić je nesumnjivo član DS i član Upravnog odbora Fondacije DS „Ljuba Davidović“ i za …",
+   "[18] …Naravno, on nikada neće priznati da je član DS jer je u poslednje vreme nepopularno da bilo ko prizna, osi…"
   ]
  },
  {
@@ -666,7 +697,8 @@
    ]
   ],
   "samples": [
-   "[18] … je izuzetno neobično i mi ćemo sigurno kao parlament dobiti opomenu od Evropskog suda za ljudska prava.…"
+   "[18] … je izuzetno neobično i mi ćemo sigurno kao parlament dobiti opomenu od Evropskog suda za ljudska prava.…",
+   "[18] …To što su oni potpisali direktno krši stavove Evropskog suda za ljudska prava.…"
   ]
  },
  {
@@ -681,7 +713,8 @@
   "others": 0,
   "others_top": [],
   "samples": [
-   "[19] …Dakle, protivim se izboru ovih šest kandidata koje sam naveo zbog toga što nisu osudili nijedan od 1.000 napada na prostorije SNS tokom 2025. i 202…"
+   "[19] …Dakle, protivim se izboru ovih šest kandidata koje sam naveo zbog toga što nisu osudili nijedan od 1.000 napada na prostorije SNS tokom 2025. i 202…",
+   "[19] …Nisu osudili upucavanje i teško ranjavanje Milana Bogdanovića, člana SNS…"
   ]
  },
  {
@@ -709,7 +742,8 @@
    ]
   ],
   "samples": [
-   "[17] …lamentu Studenske liste dobijali informaciju da se oni obraćaju putem zvaničnih kanala na društvenim mrežama.…"
+   "[17] …lamentu Studenske liste dobijali informaciju da se oni obraćaju putem zvaničnih kanala na društvenim mrežama.…",
+   "[17] …Na zvaničnom kanalu na društvenim mrežama juče je upućen poziv da se svi okupe, da se njihove pristal…"
   ]
  },
  {
@@ -729,7 +763,8 @@
    ]
   ],
   "samples": [
-   "[17] …Ovo je prvi put da je neko organizovao linč rulju i toplog zeca za poslanik…"
+   "[17] …Ovo je prvi put da je neko organizovao linč rulju i toplog zeca za poslanik…",
+   "[17] …Ovo je prvi put da imamo konstitutivnu sednicu na kojoj je potpuno isključe…"
   ]
  },
  {
@@ -749,7 +784,8 @@
    ]
   ],
   "samples": [
-   "[19] …Poštovani gospodine predsedniče, niste odgovorili na pitanje sa kim ste imali konsultacije, pošto sa nama niste imali konsultacije, a rekli ste da je …"
+   "[19] …Poštovani gospodine predsedniče, niste odgovorili na pitanje sa kim ste imali konsultacije, pošto sa nama niste imali konsultacije, a rekli ste da je …",
+   "[19] …Pošto u ovoj sali ima dve poslaničke grupe, a sa našom niste imali konsultacije, da li to onda znači da ste imali konsultacije samo sa svoj…"
   ]
  },
  {
@@ -769,7 +805,8 @@
    ]
   ],
   "samples": [
-   "[19] …Naš nacionalni interes nije interes koji se brani u Zagrebu, Ljubljani, itd. Ako s…"
+   "[19] …Naš nacionalni interes nije interes koji se brani u Zagrebu, Ljubljani, itd.…",
+   "[19] …Ako se tamo brani, to je njihov nacionalni interes, a ne naš.…"
   ]
  },
  {
@@ -784,7 +821,8 @@
   "others": 0,
   "others_top": [],
   "samples": [
-   "[19] …Mi smo čudna ekipa lopova.…"
+   "[19] …Mi smo čudna ekipa lopova.…",
+   "[19] …Mi smo čudna ekipa.…"
   ]
  },
  {
@@ -799,7 +837,8 @@
   "others": 0,
   "others_top": [],
   "samples": [
-   "[19] … prosečnu ocenu 9,24, koja je završila medicinsku školu „Dr Aleksa Savić“ u Prokuplju kao đak generacije, koja je osnovnu školu završila kao đak generacije.…"
+   "[19] … prosečnu ocenu 9,24, koja je završila medicinsku školu „Dr Aleksa Savić“ u Prokuplju kao đak generacije, koja je osnovnu školu završila kao đak generacije.…",
+   "[19] …Je l' imate stručnijeg studenta ovde koji ima veću prosečnu ocenu od nje, koji je bio đak generacije u srednjoj školi, koji je bio đak generacije u osnovnoj ško…"
   ]
  },
  {
@@ -827,7 +866,8 @@
    ]
   ],
   "samples": [
-   "[19] …ali moramo da se poštujemo i pre svega da pokušamo da razumemo i da vidimo iskreno, srcem jedni druge.…"
+   "[19] …ali moramo da se poštujemo i pre svega da pokušamo da razumemo i da vidimo iskreno, srcem jedni druge.…",
+   "[19] … skupštinu ako u njoj nemamo vremena da čujemo, ali i da vidimo i da, pre svega, razumemo jedni druge?…"
   ]
  },
  {
@@ -835,10 +875,10 @@
   "speaker": "Balint Pastor",
   "label": "„nacionalne manjine“",
   "rx": "\\bnacionaln\\w* manjin\\w*",
-  "d17": 3,
+  "d17": 4,
   "d18": 7,
   "d19": 11,
-  "total": 21,
+  "total": 22,
   "others": 22,
   "others_top": [
    [
@@ -855,7 +895,8 @@
    ]
   ],
   "samples": [
-   "[17] …ina tog našeg predloga jeste da se dozvoli narodnim poslanicima koji su izabrani sa lista nacionalnih manjina da obrazuju poslaničku grupu i sa najmanje tri narodna posl…"
+   "[17] …ina tog našeg predloga jeste da se dozvoli narodnim poslanicima koji su izabrani sa lista nacionalnih manjina da obrazuju poslaničku grupu i sa najmanje tri narodna posl…",
+   "[17] …Mislim da je to sasvim logično jer, bez obzira kako to groteskno zvučalo, predstavnici nacionalnih manjina u ovom sazivu Narodne skupštine jesu snaga broj tri i misli…"
   ]
  },
  {
@@ -883,7 +924,8 @@
    ]
   ],
   "samples": [
-   "[18] …Hvala poštovani predsedavajući, poštovane koleginice i kolege narodni poslanici, poštovani građani Srbije, ja sam bio u prilici da u ovoj sali, parlamentu i p…"
+   "[18] …Hvala poštovani predsedavajući, poštovane koleginice i kolege narodni poslanici, poštovani građani Srbije, ja sam bio u prilici da u ovoj sali, parlamentu i p…",
+   "[18] …Nisu imali, poštovani građani Srbije, nije bilo dovoljno mesta u skupštinskom restoranu, …"
   ]
  },
  {
@@ -903,7 +945,8 @@
    ]
   ],
   "samples": [
-   "[18] …Posebno želim da se obratim koleginicama i kolegama koji u ovaj parlament ulaze sa novom političkom energijom, očekivanjima i ambicij…"
+   "[18] …Posebno želim da se obratim koleginicama i kolegama koji u ovaj parlament ulaze sa novom političkom energijom, očekivanjima i ambicij…",
+   "[18] …Mi u ovaj parlament ne dolazimo sa novim političkim zahtevima.…"
   ]
  },
  {

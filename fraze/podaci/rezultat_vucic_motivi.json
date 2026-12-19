@@ -20,7 +20,8 @@
    ]
   ],
   "samples": [
-   "[17] …Kod vas je – satri sve što stigneš, jaši, dinstaj, peci, okreći na ražnju, teraj ga da pliva, i sve …"
+   "[17] …Kod vas je – satri sve što stigneš, jaši, dinstaj, peci, okreći na ražnju, teraj ga da pliva, i sve …",
+   "[17] … uprave Čačak i urlao – tražim Miloša Stevanića, današnjeg vašeg kolegu, poslanika, da ga jašem.…"
   ]
  },
  {
@@ -48,7 +49,8 @@
    ]
   ],
   "samples": [
-   "[17] …I šta je tu tako smešno?…"
+   "[17] …I šta je tu tako smešno?…",
+   "[17] …Nešto im je mnogo smešno, nešto im je mnogo zanimljivo.…"
   ]
  },
  {
@@ -76,7 +78,8 @@
    ]
   ],
   "samples": [
-   "[18] …Ovo što su smislili da odgovorim, oni svi kašlju, taj genijalni izum ljudi koji nemaju šta da ponude najbolj…"
+   "[18] …Ovo što su smislili da odgovorim, oni svi kašlju, taj genijalni izum ljudi koji nemaju šta da ponude najbolj…",
+   "[18] …Od ovolikog kašljanja nisam čuo.…"
   ]
  },
  {
@@ -104,7 +107,8 @@
    ]
   ],
   "samples": [
-   "[17] …I kaže ta stručnjakinja, kaže – zvali ga neki iz Evropske unije.…"
+   "[17] …I kaže ta stručnjakinja, kaže – zvali ga neki iz Evropske unije.…",
+   "[17] …Pazite sad stručnjaka.…"
   ]
  },
  {
@@ -119,7 +123,8 @@
   "others": 0,
   "others_top": [],
   "samples": [
-   "[18] …Sekiru poneo.…"
+   "[18] …Sekiru poneo.…",
+   "[18] … je metafora, odlično ste vi razumeli, nisam ja siledžija, nisam ni jogurt koristio, a ne sekire, dakle vi koristite.…"
   ]
  },
  {
@@ -147,7 +152,8 @@
    ]
   ],
   "samples": [
-   "[17] … mestu, u svakom slučaju, Lidiju Vukićević su čupali, potezali za struk i na kraju polili jogurtom.…"
+   "[17] … mestu, u svakom slučaju, Lidiju Vukićević su čupali, potezali za struk i na kraju polili jogurtom.…",
+   "[17] …ali naše škole i fakultete, što nam deca ništa nisu učila, pa imamo pravo da vas polivamo jogurtom i da vas polivamo čim god hoćemo.…"
   ]
  },
  {
@@ -167,7 +173,8 @@
    ]
   ],
   "samples": [
-   "[18] …da biste sa sekirom smeli nešto, ovako bez sekire slaba vajda, je li, a od obrazovanja ni mali odmor nema, a kamoli veliki.…"
+   "[18] …da biste sa sekirom smeli nešto, ovako bez sekire slaba vajda, je li, a od obrazovanja ni mali odmor nema, a kamoli veliki.…",
+   "[18] …I to će da postignu sa ovim stručnjakom odavde što mi šalje poljupce i što ima od škole mali odmor, ali nije baš ceo mali odmor iskoristio za to, i odatle je …"
   ]
  },
  {
@@ -191,7 +198,8 @@
    ]
   ],
   "samples": [
-   "[17] …Što se tiče ovih stalnih držanja pridika kako će sve da bude drugačije, ja sam zadovoljan i bolja je…"
+   "[17] …Što se tiče ovih stalnih držanja pridika kako će sve da bude drugačije, ja sam zadovoljan i bolja je…",
+   "[17] …Samo vas pitam, kome držite pridike?…"
   ]
  },
  {
@@ -215,7 +223,8 @@
    ]
   ],
   "samples": [
-   "[18] …pobedu da vam ne bi došao na vlast šef režimske poslaničke grupe koji naziva svoje kolege ljudskom bedom.…"
+   "[18] …pobedu da vam ne bi došao na vlast šef režimske poslaničke grupe koji naziva svoje kolege ljudskom bedom.…",
+   "[18] …Neću vas nazvati ljudskom bedom jer sam pristojan čovek, pristojan čovek.…"
   ]
  },
  {
@@ -235,7 +244,8 @@
    ]
   ],
   "samples": [
-   "[17] …Kod nas neslobodara, autokrata, diktatora i svega drugog imali su i po pet odbora, sa sve predsednici…"
+   "[17] …Kod nas neslobodara, autokrata, diktatora i svega drugog imali su i po pet odbora, sa sve predsednici…",
+   "[17] …Deset godina slušam kako sam diktator i autokrata, a za to vreme diktature svi vi mogli ste da go…"
   ]
  },
  {
@@ -250,13 +260,14 @@
   "others": 0,
   "others_top": [],
   "samples": [
-   "[19] …Pa niste vi to radili što vam je potrebno šest potpredsednika, nego da imate šest limuzina, da možete da se vozikate, da imate tinu-ninu.…"
+   "[19] …Pa niste vi to radili što vam je potrebno šest potpredsednika, nego da imate šest limuzina, da možete da se vozikate, da imate tinu-ninu.…",
+   "[19] …Zamisli sad, još samo da ste stavili i Kokanović na listu pa da može tinu-ninu da se vozika.…"
   ]
  },
  {
   "group": "V-motivi",
   "speaker": "Aleksandar Vučić",
-  "label": "„ukinuti kiseonik“ (citat iz Danasa)",
+  "label": "„ukinuti kiseonik“",
   "rx": "\\bkiseonik\\w*",
   "d17": 0,
   "d18": 0,
@@ -270,7 +281,8 @@
    ]
   ],
   "samples": [
-   "[19] …om listu „Danas“, kažu stručnjaci, ti si video Balint to, kažu – Vučiću moramo da ukinemo kiseonik.…"
+   "[19] …om listu „Danas“, kažu stručnjaci, ti si video Balint to, kažu – Vučiću moramo da ukinemo kiseonik.…",
+   "[19] …Hajde da ukinete slobodu, da ukinite život, da ukinete ovako, onako, nego da ukinete kiseonik, ne sme da diše, ne sme da govori.…"
   ]
  },
  {
@@ -285,7 +297,8 @@
   "others": 0,
   "others_top": [],
   "samples": [
-   "[17] …ji su nas birali, u ime građana Srbije i za nas ne postoji nevidljiva ruka, ne postoje ni Kominterna, ni Centralni komitet, ni plenumi, niti bilo ko drugi.…"
+   "[17] …ji su nas birali, u ime građana Srbije i za nas ne postoji nevidljiva ruka, ne postoje ni Kominterna, ni Centralni komitet, ni plenumi, niti bilo ko drugi.…",
+   "[17] …lo ni do kolena mu nije, da razmislite i da donesete drugačiju odluku od onoga šta vam je Kominterna naredila, ova moderna Kominterna.…"
   ]
  },
  {
@@ -300,7 +313,8 @@
   "others": 0,
   "others_top": [],
   "samples": [
-   "[17] …Pričali narodu o institucijama, nosili Ustav pod miškom, a okačili, bacili Ustav u kontejner prvog dana i počeli iz…"
+   "[17] …Pričali narodu o institucijama, nosili Ustav pod miškom, a okačili, bacili Ustav u kontejner prvog dana i počeli iz…",
+   "[17] …tskog pokreta i da je od tog dana on direktor, sve onako institucionalno i sa sve Ustavom pod miškom i vladavinom prava o kojoj govorite.…"
   ]
  },
  {
@@ -315,7 +329,8 @@
   "others": 0,
   "others_top": [],
   "samples": [
-   "[19] …ebno šest potpredsednika, nego da imate šest limuzina, da možete da se vozikate, da imate tinu-ninu.…"
+   "[19] …ebno šest potpredsednika, nego da imate šest limuzina, da možete da se vozikate, da imate tinu-ninu.…",
+   "[19] …Zamisli sad, još samo da ste stavili i Kokanović na listu pa da može tinu-ninu da se vozika.…"
   ]
  },
  {
@@ -330,7 +345,8 @@
   "others": 0,
   "others_top": [],
   "samples": [
-   "[17] …A na drugoj strani su stoičko strpljenje i kod nas sila bez zazora.…"
+   "[17] …A na drugoj strani su stoičko strpljenje i kod nas sila bez zazora.…",
+   "[17] …Kod nas sila bez zazora?…"
   ]
  },
  {
@@ -358,7 +374,8 @@
    ]
   ],
   "samples": [
-   "[17] …Na Ubu blokaderi su palicama napali naše aktiviste i teško povredili jednog.…"
+   "[17] …Na Ubu blokaderi su palicama napali naše aktiviste i teško povredili jednog.…",
+   "[17] …Tačno je, naneli su i određene povrede napadačima blokaderima.…"
   ]
  },
  {
@@ -386,24 +403,21 @@
    ]
   ],
   "samples": [
-   "[17] …ađu na glasanje, a onda svi za Beograd, kako bi izazivali nerede, i baš vas briga što ste lagali.…"
+   "[17] …ađu na glasanje, a onda svi za Beograd, kako bi izazivali nerede, i baš vas briga što ste lagali.…",
+   "[17] …Ovo sam samo rekao na jednom primeru da biste dobro razumeli kakve su laži, ne samo RTS, već i svih snishodljivih i poltronskih medija…"
   ]
  },
  {
   "group": "V-motivi",
   "speaker": "Aleksandar Vučić",
-  "label": "Lidija Vukićević (pominjanje imena)",
+  "label": "Lidija Vukićević (ime)",
   "rx": "\\blidij\\w*|\\bvukićevi\\w*",
   "d17": 27,
   "d18": 17,
   "d19": 10,
   "total": 54,
-  "others": 69,
+  "others": 51,
   "others_top": [
-   [
-    "Ana Brnabić",
-    20
-   ],
    [
     "Aleksandar Čupić (predsednik NS)",
     19
@@ -411,10 +425,15 @@
    [
     "Petar Mitov",
     6
+   ],
+   [
+    "Aleksandra Štimac",
+    3
    ]
   ],
   "samples": [
-   "[17] …o danas moderno kaže, ja taj novogovor još ne mogu sasvim da prihvatim, narodnu poslanicu Lidiju Vukićević, koja je kriva zato što je došla valjda na glavni…"
+   "[17] …o danas moderno kaže, ja taj novogovor još ne mogu sasvim da prihvatim, narodnu poslanicu Lidiju Vukićević, koja je kriva zato što je došla valjda na glavni…",
+   "[17] …proglašavali za neprijatelje i one koje treba žigosati na svakom mestu, u svakom slučaju, Lidiju Vukićević su čupali, potezali za struk i na kraju polili jo…"
   ]
  }
 ]

@@ -125,8 +125,8 @@ opp = [n for n in by if bloc(n) == AVSP]
 rest = [n for n in by if bloc(n) != AVSP]
 max_opp = max(r['total'] for n in opp for r in by[n])
 s3 = f"""
-<div class="kicker">Ponavljane fraze · ostali poslanici opozicionog bloka (Aleksandar Vučić – Srbija pobeđuje) · {KICK}</div>
-<h1>Kod ostalih opozicionih poslanika nijedna fraza nema više od {max_opp} ponavljanja</h1>
+<div class="kicker">Ponavljane fraze · ostali poslanici bloka AV – Srbija pobeđuje · {KICK}</div>
+<h1>Kod ostalih poslanika bloka AV – Srbija pobeđuje nijedna fraza nema više od {max_opp} ponavljanja</h1>
 <div style="margin-top:16px">{legend_days()}</div>
 {grid(opp, 4)}
 <div class="foot"><span>Prikazane su fraze sa najmanje 4 ponavljanja. Boje pokazuju dan; dužina trake je na skali ovog slajda.</span>{SRC}</div>
