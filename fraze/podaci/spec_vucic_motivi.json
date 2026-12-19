@@ -1,0 +1,116 @@
+[
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "jahanje („šta bi sa jahanjem?“)",
+  "rx": "(?<![\\wčćžšđ])(?:za|uz|po|pro|do|iz|od|u|pre|nad|ob|raz|pri)?(?:jah[a-zčćžšđ]*|jaš(?:em|eš|e|emo|ete|u|i|imo|ite|ući)?)(?![\\wčćžšđ])"
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "smeh („smešno“, „smejete se“)",
+  "rx": "\\bsmešn\\w*|\\bsmeje\\w*|\\bsmeju\\b|\\bsmejal\\w*|\\bsmeh\\w*"
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "kašalj, kašljanje u sali",
+  "rx": "\\bkašl?j\\w*|\\bkašal\\w*"
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "„stručnjak“ (ironično)",
+  "rx": "\\bstručnja\\w*"
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "sekira, „sekirdžija“",
+  "rx": "\\bsekir(?:e|i|u|om|ama)\\b|\\bsekird\\w*|\\bsekirč\\w*|(?<!se )(?<!ne )\\bsekira\\b"
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "jogurt (Lidija Vukićević)",
+  "rx": "\\bjog[ou]rt\\w*"
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "„mali odmor (od škole)“",
+  "rx": "\\bmali odmor\\w*"
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "„držite pridike“",
+  "rx": "\\bpridik\\w*"
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "„ljudska beda“",
+  "rx": "\\bljudsk\\w* bed\\w*"
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "„diktator“",
+  "rx": "\\bdiktator\\w*"
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "limuzine, „vozikanje“",
+  "rx": "\\blimuzin\\w*|\\bvozika\\w*"
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "„ukinuti kiseonik“",
+  "rx": "\\bkiseonik\\w*"
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "Kominterna",
+  "rx": "\\bkominter\\w*"
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Ustav pod miškom“",
+  "rx": "\\bpod miškom\\b"
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "„tinu-ninu“",
+  "rx": "\\btinu[\\s\\-–]*ninu\\b"
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "„sila bez zazora“",
+  "rx": "\\bbez zazora\\b"
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "blokaderi",
+  "rx": "\\bblokader\\w*"
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "laž, „lažete“",
+  "rx": "\\blaž(?:i|u|e|ete|emo|eš|ima|ni\\w*|ov\\w*|no\\w*)?\\b|\\blag(?:ali|ala|ao|ati|ale|alo)\\b|\\blaže\\b"
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "Lidija Vukićević (ime)",
+  "rx": "\\blidij\\w*|\\bvukićevi\\w*"
+ }
+]

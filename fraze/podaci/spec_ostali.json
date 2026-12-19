@@ -1,0 +1,278 @@
+[
+ {
+  "group": "chair",
+  "speaker": "Stojan Radenović (predsedavajući)",
+  "label": "„Idemo dalje“",
+  "rx": "\\bidemo dalje\\b"
+ },
+ {
+  "group": "chair",
+  "speaker": "Stojan Radenović (predsedavajući)",
+  "label": "„Dajem reč …“",
+  "rx": "\\bdajem reč\\b"
+ },
+ {
+  "group": "chair",
+  "speaker": "Aleksandar Čupić (predsednik NS)",
+  "label": "„Molim vas“",
+  "rx": "\\bmolim vas\\b"
+ },
+ {
+  "group": "chair",
+  "speaker": "Aleksandar Čupić (predsednik NS)",
+  "label": "„Ja se izvinjavam“",
+  "rx": "\\b(?:ja )?se izvinjavam\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Željko Hubač",
+  "label": "„Najlepše vam hvala“ / „hvala vam najlepše“",
+  "rx": "\\bnajlepše vam hvala\\b|\\bhvala vam najlepše\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Željko Hubač",
+  "label": "„(Vas) najljubaznije molim“",
+  "rx": "\\bnajljubaznije (?:vas )?molim\\b|\\bvas najljubaznije molim\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Željko Hubač",
+  "label": "„kultura dijaloga“",
+  "rx": "\\bkultur\\w* dijalog\\w*"
+ },
+ {
+  "group": "mp",
+  "speaker": "Željko Hubač",
+  "label": "„Oprostite ako (sam) …“",
+  "rx": "\\boprostite ako\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Samir Tandir",
+  "label": "„Zanima me …“",
+  "rx": "\\bzanima me\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Samir Tandir",
+  "label": "„Šta je (vaš) stav …?“",
+  "rx": "\\bšta je (?:vaš )?stav\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Samir Tandir",
+  "label": "„građanke i građani“",
+  "rx": "\\bgrađanke i građani\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Milan Radin",
+  "label": "„moralni imperativ“",
+  "rx": "\\bmoraln\\w* imperativ\\w*"
+ },
+ {
+  "group": "mp",
+  "speaker": "Petar Mitov",
+  "label": "„… hvala vam na prilici da ukažem na povredu Poslovnika“",
+  "rx": "\\bna prilici da ukažem\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Petar Mitov",
+  "label": "„Istakao bih …“",
+  "rx": "\\bistakao bih\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Petar Mitov",
+  "label": "„Tražim da se glasa“",
+  "rx": "\\btražim da se glasa\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Vladimir Đukanović",
+  "label": "„Ko je plaćao …?“",
+  "rx": "\\bje plaćao\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Vladimir Đukanović",
+  "label": "„Loše ste krenuli“",
+  "rx": "\\bloše ste krenuli\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Vladimir Đukanović",
+  "label": "„Borićemo se protiv …“",
+  "rx": "\\borićemo se protiv\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Jovo Bakić",
+  "label": "„(režim) organizovanog kriminala“",
+  "rx": "\\borganizovan\\w* kriminal\\w*"
+ },
+ {
+  "group": "mp",
+  "speaker": "Jovo Bakić",
+  "label": "„(onaj) čije ime ne pominjemo“",
+  "rx": "\\bčije ime ne pominjemo\\b|\\bčije se ime ne pominje\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Jovo Bakić",
+  "label": "„Ne dam Gazivode“",
+  "rx": "\\bne dam gazivode\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Vladimir Balać",
+  "label": "„(vaše) pristalice“",
+  "rx": "\\bpristalic\\w*"
+ },
+ {
+  "group": "mp",
+  "speaker": "Vladimir Balać",
+  "label": "„Da li je kriminalac …?“",
+  "rx": "\\bli je kriminalac\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Vladimir Balać",
+  "label": "„moja draga koleginica“",
+  "rx": "\\bmoja draga koleginica\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Uglješa Mrdić",
+  "label": "„kriminal i korupcija“",
+  "rx": "\\bkriminal\\w* i korupcij\\w*"
+ },
+ {
+  "group": "mp",
+  "speaker": "Marina Raguš",
+  "label": "„profesore …“ (Radenoviću, Čupiću)",
+  "rx": "\\bprofesore\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Marina Raguš",
+  "label": "„(vi) ste moj …“",
+  "rx": "\\bste moj\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Biljana Pantić Pilja",
+  "label": "„Da li je istina …?“",
+  "rx": "\\bda li je istina\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Miloš Stojković",
+  "label": "„otac Justin“",
+  "rx": "\\boca justina\\b|\\botac justin\\b|\\bocu justinu\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Miloš Stojković",
+  "label": "„ući u istoriju po tome …“",
+  "rx": "\\bu istoriju po tome\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Usame Zukorlić",
+  "label": "„u narednom periodu“",
+  "rx": "\\bu narednom periodu\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Usame Zukorlić",
+  "label": "„u ovoj državi“",
+  "rx": "\\bu ovoj državi\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Nebojša Bakarec",
+  "label": "„(bio je) član DS-a“",
+  "rx": "\\bčlan ds\\w*"
+ },
+ {
+  "group": "mp",
+  "speaker": "Nebojša Bakarec",
+  "label": "„ljudska prava“",
+  "rx": "\\bljudsk\\w* prav\\w*"
+ },
+ {
+  "group": "mp",
+  "speaker": "Nebojša Bakarec",
+  "label": "„nisu osudili“",
+  "rx": "\\bnisu osudili\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Milenko Jovanov",
+  "label": "„(na) društvenim mrežama“",
+  "rx": "\\bdruštveni\\w* mrež\\w*"
+ },
+ {
+  "group": "mp",
+  "speaker": "Milenko Jovanov",
+  "label": "„Ovo je prvi put …“",
+  "rx": "\\bovo je prvi put\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Milenko Jovanov",
+  "label": "„(nismo) imali konsultacije“",
+  "rx": "\\bimali konsultacije\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Marijan Rističević",
+  "label": "„nacionalni interes“",
+  "rx": "\\bnacionaln\\w* interes\\w*"
+ },
+ {
+  "group": "mp",
+  "speaker": "Marijan Rističević",
+  "label": "„čudna ekipa“",
+  "rx": "\\bčudn\\w* ekip\\w*"
+ },
+ {
+  "group": "mp",
+  "speaker": "Miroslav Petrašinović",
+  "label": "„đak generacije“",
+  "rx": "\\bđak\\w* generacije\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Nataša Tasić Knežević",
+  "label": "„jedni druge“",
+  "rx": "\\bjedni drug\\w*"
+ },
+ {
+  "group": "mp",
+  "speaker": "Balint Pastor",
+  "label": "„nacionalne manjine“",
+  "rx": "\\bnacionaln\\w* manjin\\w*"
+ },
+ {
+  "group": "mp",
+  "speaker": "Aleksandar Mirković",
+  "label": "„Poštovani građani (Srbije)“",
+  "rx": "\\bpoštovani građani\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Šaip Kamberi",
+  "label": "„(u) ovaj parlament“",
+  "rx": "\\bovaj parlament\\b"
+ },
+ {
+  "group": "mp",
+  "speaker": "Vjerica Radeta",
+  "label": "„Džabe vam …“",
+  "rx": "\\bdžabe vam\\b"
+ }
+]

@@ -1,0 +1,420 @@
+[
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "jahanje („šta bi sa jahanjem?“)",
+  "rx": "(?<![\\wčćžšđ])(?:za|uz|po|pro|do|iz|od|u|pre|nad|ob|raz|pri)?(?:jah[a-zčćžšđ]*|jaš(?:em|eš|e|emo|ete|u|i|imo|ite|ući)?)(?![\\wčćžšđ])",
+  "d17": 25,
+  "d18": 11,
+  "d19": 2,
+  "total": 38,
+  "others": 2,
+  "others_top": [
+   [
+    "Biljana Pantić Pilja",
+    1
+   ],
+   [
+    "Nebojša Bakarec",
+    1
+   ]
+  ],
+  "samples": [
+   "[17] …Kod vas je – satri sve što stigneš, jaši, dinstaj, peci, okreći na ražnju, teraj ga da pliva, i sve …"
+  ]
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "smeh („smešno“, „smejete se“)",
+  "rx": "\\bsmešn\\w*|\\bsmeje\\w*|\\bsmeju\\b|\\bsmejal\\w*|\\bsmeh\\w*",
+  "d17": 30,
+  "d18": 42,
+  "d19": 14,
+  "total": 86,
+  "others": 15,
+  "others_top": [
+   [
+    "Ana Brnabić",
+    8
+   ],
+   [
+    "Stojan Radenović (predsedavajući)",
+    2
+   ],
+   [
+    "Milenko Jovanov",
+    1
+   ]
+  ],
+  "samples": [
+   "[17] …I šta je tu tako smešno?…"
+  ]
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "kašalj, kašljanje u sali",
+  "rx": "\\bkašl?j\\w*|\\bkašal\\w*",
+  "d17": 0,
+  "d18": 8,
+  "d19": 21,
+  "total": 29,
+  "others": 6,
+  "others_top": [
+   [
+    "Aleksandar Mirković",
+    3
+   ],
+   [
+    "Aleksandar Čupić (predsednik NS)",
+    2
+   ],
+   [
+    "Nikola Vukelić",
+    1
+   ]
+  ],
+  "samples": [
+   "[18] …Ovo što su smislili da odgovorim, oni svi kašlju, taj genijalni izum ljudi koji nemaju šta da ponude najbolj…"
+  ]
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "„stručnjak“ (ironično)",
+  "rx": "\\bstručnja\\w*",
+  "d17": 7,
+  "d18": 12,
+  "d19": 9,
+  "total": 28,
+  "others": 5,
+  "others_top": [
+   [
+    "Milenko Jovanov",
+    2
+   ],
+   [
+    "Aleksandra Štimac",
+    2
+   ],
+   [
+    "Jugoslav Gašić",
+    1
+   ]
+  ],
+  "samples": [
+   "[17] …I kaže ta stručnjakinja, kaže – zvali ga neki iz Evropske unije.…"
+  ]
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "sekira, „sekirdžija“",
+  "rx": "\\bsekir(?:e|i|u|om|ama)\\b|\\bsekird\\w*|\\bsekirč\\w*|(?<!se )(?<!ne )\\bsekira\\b",
+  "d17": 0,
+  "d18": 22,
+  "d19": 2,
+  "total": 24,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[18] …Sekiru poneo.…"
+  ]
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "jogurt (Lidija Vukićević)",
+  "rx": "\\bjog[ou]rt\\w*",
+  "d17": 10,
+  "d18": 9,
+  "d19": 1,
+  "total": 20,
+  "others": 7,
+  "others_top": [
+   [
+    "Milenko Jovanov",
+    2
+   ],
+   [
+    "Stojan Radenović (predsedavajući)",
+    1
+   ],
+   [
+    "Ana Brnabić",
+    1
+   ]
+  ],
+  "samples": [
+   "[17] … mestu, u svakom slučaju, Lidiju Vukićević su čupali, potezali za struk i na kraju polili jogurtom.…"
+  ]
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "„mali odmor (od škole)“",
+  "rx": "\\bmali odmor\\w*",
+  "d17": 0,
+  "d18": 13,
+  "d19": 5,
+  "total": 18,
+  "others": 2,
+  "others_top": [
+   [
+    "Aleksandar Čupić (predsednik NS)",
+    2
+   ]
+  ],
+  "samples": [
+   "[18] …da biste sa sekirom smeli nešto, ovako bez sekire slaba vajda, je li, a od obrazovanja ni mali odmor nema, a kamoli veliki.…"
+  ]
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "„držite pridike“",
+  "rx": "\\bpridik\\w*",
+  "d17": 2,
+  "d18": 13,
+  "d19": 4,
+  "total": 19,
+  "others": 3,
+  "others_top": [
+   [
+    "Ana Brnabić",
+    2
+   ],
+   [
+    "Stojan Radenović (predsedavajući)",
+    1
+   ]
+  ],
+  "samples": [
+   "[17] …Što se tiče ovih stalnih držanja pridika kako će sve da bude drugačije, ja sam zadovoljan i bolja je…"
+  ]
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "„ljudska beda“",
+  "rx": "\\bljudsk\\w* bed\\w*",
+  "d17": 0,
+  "d18": 12,
+  "d19": 3,
+  "total": 15,
+  "others": 2,
+  "others_top": [
+   [
+    "Vladimir Balać",
+    1
+   ],
+   [
+    "Risto Kostov",
+    1
+   ]
+  ],
+  "samples": [
+   "[18] …pobedu da vam ne bi došao na vlast šef režimske poslaničke grupe koji naziva svoje kolege ljudskom bedom.…"
+  ]
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "„diktator“",
+  "rx": "\\bdiktator\\w*",
+  "d17": 2,
+  "d18": 4,
+  "d19": 9,
+  "total": 15,
+  "others": 1,
+  "others_top": [
+   [
+    "Vladimir Đukanović",
+    1
+   ]
+  ],
+  "samples": [
+   "[17] …Kod nas neslobodara, autokrata, diktatora i svega drugog imali su i po pet odbora, sa sve predsednici…"
+  ]
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "limuzine, „vozikanje“",
+  "rx": "\\blimuzin\\w*|\\bvozika\\w*",
+  "d17": 0,
+  "d18": 0,
+  "d19": 13,
+  "total": 13,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[19] …Pa niste vi to radili što vam je potrebno šest potpredsednika, nego da imate šest limuzina, da možete da se vozikate, da imate tinu-ninu.…"
+  ]
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "„ukinuti kiseonik“ (citat iz Danasa)",
+  "rx": "\\bkiseonik\\w*",
+  "d17": 0,
+  "d18": 0,
+  "d19": 12,
+  "total": 12,
+  "others": 1,
+  "others_top": [
+   [
+    "Uglješa Mrdić",
+    1
+   ]
+  ],
+  "samples": [
+   "[19] …om listu „Danas“, kažu stručnjaci, ti si video Balint to, kažu – Vučiću moramo da ukinemo kiseonik.…"
+  ]
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "Kominterna",
+  "rx": "\\bkominter\\w*",
+  "d17": 9,
+  "d18": 1,
+  "d19": 0,
+  "total": 10,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[17] …ji su nas birali, u ime građana Srbije i za nas ne postoji nevidljiva ruka, ne postoje ni Kominterna, ni Centralni komitet, ni plenumi, niti bilo ko drugi.…"
+  ]
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "„Ustav pod miškom“",
+  "rx": "\\bpod miškom\\b",
+  "d17": 3,
+  "d18": 3,
+  "d19": 3,
+  "total": 9,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[17] …Pričali narodu o institucijama, nosili Ustav pod miškom, a okačili, bacili Ustav u kontejner prvog dana i počeli iz…"
+  ]
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "„tinu-ninu“",
+  "rx": "\\btinu[\\s\\-–]*ninu\\b",
+  "d17": 0,
+  "d18": 0,
+  "d19": 8,
+  "total": 8,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[19] …ebno šest potpredsednika, nego da imate šest limuzina, da možete da se vozikate, da imate tinu-ninu.…"
+  ]
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "„sila bez zazora“",
+  "rx": "\\bbez zazora\\b",
+  "d17": 6,
+  "d18": 0,
+  "d19": 2,
+  "total": 8,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[17] …A na drugoj strani su stoičko strpljenje i kod nas sila bez zazora.…"
+  ]
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "blokaderi",
+  "rx": "\\bblokader\\w*",
+  "d17": 7,
+  "d18": 1,
+  "d19": 3,
+  "total": 11,
+  "others": 5,
+  "others_top": [
+   [
+    "Sanja Fric",
+    2
+   ],
+   [
+    "Uglješa Mrdić",
+    1
+   ],
+   [
+    "Vjerica Radeta",
+    1
+   ]
+  ],
+  "samples": [
+   "[17] …Na Ubu blokaderi su palicama napali naše aktiviste i teško povredili jednog.…"
+  ]
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "laž, „lažete“",
+  "rx": "\\blaž(?:i|u|e|ete|emo|eš|ima|ni\\w*|ov\\w*|no\\w*)?\\b|\\blag(?:ali|ala|ao|ati|ale|alo)\\b|\\blaže\\b",
+  "d17": 18,
+  "d18": 61,
+  "d19": 27,
+  "total": 106,
+  "others": 37,
+  "others_top": [
+   [
+    "Ana Brnabić",
+    9
+   ],
+   [
+    "Aleksandar Mirković",
+    7
+   ],
+   [
+    "Željko Hubač",
+    4
+   ]
+  ],
+  "samples": [
+   "[17] …ađu na glasanje, a onda svi za Beograd, kako bi izazivali nerede, i baš vas briga što ste lagali.…"
+  ]
+ },
+ {
+  "group": "V-motivi",
+  "speaker": "Aleksandar Vučić",
+  "label": "Lidija Vukićević (pominjanje imena)",
+  "rx": "\\blidij\\w*|\\bvukićevi\\w*",
+  "d17": 27,
+  "d18": 17,
+  "d19": 10,
+  "total": 54,
+  "others": 69,
+  "others_top": [
+   [
+    "Ana Brnabić",
+    20
+   ],
+   [
+    "Aleksandar Čupić (predsednik NS)",
+    19
+   ],
+   [
+    "Petar Mitov",
+    6
+   ]
+  ],
+  "samples": [
+   "[17] …o danas moderno kaže, ja taj novogovor još ne mogu sasvim da prihvatim, narodnu poslanicu Lidiju Vukićević, koja je kriva zato što je došla valjda na glavni…"
+  ]
+ }
+]

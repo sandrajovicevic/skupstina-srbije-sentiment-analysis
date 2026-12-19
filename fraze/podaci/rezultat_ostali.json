@@ -1,0 +1,924 @@
+[
+ {
+  "group": "chair",
+  "speaker": "Stojan Radenović (predsedavajući)",
+  "label": "„Idemo dalje“",
+  "rx": "\\bidemo dalje\\b",
+  "d17": 5,
+  "d18": 30,
+  "d19": 8,
+  "total": 43,
+  "others": 10,
+  "others_top": [
+   [
+    "Milenko Jovanov",
+    3
+   ],
+   [
+    "Aleksandar Čupić (predsednik NS)",
+    3
+   ],
+   [
+    "Jovo Bakić",
+    2
+   ]
+  ],
+  "samples": [
+   "[17] …Idemo dalje.…"
+  ]
+ },
+ {
+  "group": "chair",
+  "speaker": "Stojan Radenović (predsedavajući)",
+  "label": "„Dajem reč …“",
+  "rx": "\\bdajem reč\\b",
+  "d17": 5,
+  "d18": 9,
+  "d19": 3,
+  "total": 17,
+  "others": 1,
+  "others_top": [
+   [
+    "Aleksandar Čupić (predsednik NS)",
+    1
+   ]
+  ],
+  "samples": [
+   "[17] …Dajem reč poslaniku gospodinu Aleksandru Vučiću.…"
+  ]
+ },
+ {
+  "group": "chair",
+  "speaker": "Aleksandar Čupić (predsednik NS)",
+  "label": "„Molim vas“",
+  "rx": "\\bmolim vas\\b",
+  "d17": 0,
+  "d18": 0,
+  "d19": 48,
+  "total": 48,
+  "others": 51,
+  "others_top": [
+   [
+    "Aleksandar Vučić",
+    30
+   ],
+   [
+    "Željko Hubač",
+    5
+   ],
+   [
+    "Milenko Jovanov",
+    3
+   ]
+  ],
+  "samples": [
+   "[19] …Molim vas.…"
+  ]
+ },
+ {
+  "group": "chair",
+  "speaker": "Aleksandar Čupić (predsednik NS)",
+  "label": "„Ja se izvinjavam“",
+  "rx": "\\b(?:ja )?se izvinjavam\\b",
+  "d17": 0,
+  "d18": 0,
+  "d19": 17,
+  "total": 17,
+  "others": 5,
+  "others_top": [
+   [
+    "Aleksandar Vučić",
+    2
+   ],
+   [
+    "Aleksandra Štimac",
+    1
+   ],
+   [
+    "Vladimir Đukanović",
+    1
+   ]
+  ],
+  "samples": [
+   "[19] …Gospodin iza Arna Gujona, ja se izvinjavam, ali ne znam vaše ime i prezime.…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Željko Hubač",
+  "label": "„Najlepše vam hvala“ / „hvala vam najlepše“",
+  "rx": "\\bnajlepše vam hvala\\b|\\bhvala vam najlepše\\b",
+  "d17": 4,
+  "d18": 6,
+  "d19": 1,
+  "total": 11,
+  "others": 26,
+  "others_top": [
+   [
+    "Aleksandar Vučić",
+    26
+   ]
+  ],
+  "samples": [
+   "[17] …Najlepše vam hvala.…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Željko Hubač",
+  "label": "„(Vas) najljubaznije molim“",
+  "rx": "\\bnajljubaznije (?:vas )?molim\\b|\\bvas najljubaznije molim\\b",
+  "d17": 8,
+  "d18": 0,
+  "d19": 0,
+  "total": 8,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[17] …Dakle, sada vas najljubaznije molim da se izjasnite o ovom Poslovniku.…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Željko Hubač",
+  "label": "„kultura dijaloga“",
+  "rx": "\\bkultur\\w* dijalog\\w*",
+  "d17": 0,
+  "d18": 8,
+  "d19": 0,
+  "total": 8,
+  "others": 3,
+  "others_top": [
+   [
+    "Samir Tandir",
+    2
+   ],
+   [
+    "Aleksandar Vučić",
+    1
+   ]
+  ],
+  "samples": [
+   "[18] …Dakle, taj čovek je nešto učinio na planu kulture dijaloga.…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Željko Hubač",
+  "label": "„Oprostite ako (sam) …“",
+  "rx": "\\boprostite ako\\b",
+  "d17": 2,
+  "d18": 1,
+  "d19": 1,
+  "total": 4,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[17] …m u vezi, ovo je jasan stav da to što se jutros dogodilo gospođici ili gospođi Vučićević, oprostite ako grešim, nije ono što predstavlja vrednosti koje baštini „St…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Samir Tandir",
+  "label": "„Zanima me …“",
+  "rx": "\\bzanima me\\b",
+  "d17": 0,
+  "d18": 0,
+  "d19": 8,
+  "total": 8,
+  "others": 4,
+  "others_top": [
+   [
+    "Aleksandar Vučić",
+    4
+   ]
+  ],
+  "samples": [
+   "[19] …ublike Srbije, kao čoveku koji voli ovu zemlju, koji nema drugu domovinu osim ove zemlje, zanima me vaš stav kao vršioca dužnosti predsednika Republike, i pred…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Samir Tandir",
+  "label": "„Šta je (vaš) stav …?“",
+  "rx": "\\bšta je (?:vaš )?stav\\b",
+  "d17": 0,
+  "d18": 0,
+  "d19": 11,
+  "total": 11,
+  "others": 5,
+  "others_top": [
+   [
+    "Aleksandar Vučić",
+    5
+   ]
+  ],
+  "samples": [
+   "[19] …Zanima me šta je stav kandidata za potpredsednike?…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Samir Tandir",
+  "label": "„građanke i građani“",
+  "rx": "\\bgrađanke i građani\\b",
+  "d17": 0,
+  "d18": 0,
+  "d19": 6,
+  "total": 6,
+  "others": 5,
+  "others_top": [
+   [
+    "Jugoslav Gašić",
+    1
+   ],
+   [
+    "Sanja Belić",
+    1
+   ],
+   [
+    "Milica Vasiljević Blagojević",
+    1
+   ]
+  ],
+  "samples": [
+   "[19] …Poštovani predsedniče Narodne skupštine, koleginice i kolege narodni poslanici, građanke i građani.…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Milan Radin",
+  "label": "„moralni imperativ“",
+  "rx": "\\bmoraln\\w* imperativ\\w*",
+  "d17": 0,
+  "d18": 0,
+  "d19": 6,
+  "total": 6,
+  "others": 1,
+  "others_top": [
+   [
+    "Jugoslav Gašić",
+    1
+   ]
+  ],
+  "samples": [
+   "[19] …Pod jedan, vi ste slagali u vašem govoru da njega vodi moralni imperativ.…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Petar Mitov",
+  "label": "„… hvala vam na prilici da ukažem na povredu Poslovnika“",
+  "rx": "\\bna prilici da ukažem\\b",
+  "d17": 1,
+  "d18": 3,
+  "d19": 0,
+  "total": 4,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[17] …Poštovani predsedavajući, hvala vam na prilici da ukažem na povredu Poslovnika.…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Petar Mitov",
+  "label": "„Istakao bih …“",
+  "rx": "\\bistakao bih\\b",
+  "d17": 1,
+  "d18": 3,
+  "d19": 1,
+  "total": 5,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[17] …Istakao bih da sam se za istu prijavio pre 30 minuta, ne znam zašto je …"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Petar Mitov",
+  "label": "„Tražim da se glasa“",
+  "rx": "\\btražim da se glasa\\b",
+  "d17": 1,
+  "d18": 1,
+  "d19": 1,
+  "total": 3,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[17] …Predlažem da izreknete upozorenje vašem predlagaču, a ukoliko to ne uradite tražim da se glasa o povredi Poslovnika.…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Vladimir Đukanović",
+  "label": "„Ko je plaćao …?“",
+  "rx": "\\bje plaćao\\b",
+  "d17": 0,
+  "d18": 1,
+  "d19": 5,
+  "total": 6,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[18] …i komandant, itd., da nam kaže odakle mu kapital, odakle novac, kako je to sazidao, da li je plaćao porez ili nije plaćao porez?…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Vladimir Đukanović",
+  "label": "„Loše ste krenuli“",
+  "rx": "\\bloše ste krenuli\\b",
+  "d17": 0,
+  "d18": 0,
+  "d19": 3,
+  "total": 3,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[19] …Predsedniče, loše ste krenuli.…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Vladimir Đukanović",
+  "label": "„Borićemo se protiv …“",
+  "rx": "\\borićemo se protiv\\b",
+  "d17": 0,
+  "d18": 0,
+  "d19": 0,
+  "total": 0,
+  "others": 0,
+  "others_top": [],
+  "samples": []
+ },
+ {
+  "group": "mp",
+  "speaker": "Jovo Bakić",
+  "label": "„(režim) organizovanog kriminala“",
+  "rx": "\\borganizovan\\w* kriminal\\w*",
+  "d17": 0,
+  "d18": 0,
+  "d19": 8,
+  "total": 8,
+  "others": 13,
+  "others_top": [
+   [
+    "Aleksandar Vučić",
+    5
+   ],
+   [
+    "Miloš Vučević",
+    3
+   ],
+   [
+    "Milovan Drecun",
+    2
+   ]
+  ],
+  "samples": [
+   "[19] …Javlja se advokat režima organizovanog kriminala.…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Jovo Bakić",
+  "label": "„(onaj) čije ime ne pominjemo“",
+  "rx": "\\bčije ime ne pominjemo\\b|\\bčije se ime ne pominje\\b",
+  "d17": 0,
+  "d18": 0,
+  "d19": 3,
+  "total": 3,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[19] …Godine 2013, dok su oneme čije ime ne pominjemo vikali nešto o seksualnoj orijentaciji na jugu Partizanovog…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Jovo Bakić",
+  "label": "„Ne dam Gazivode“",
+  "rx": "\\bne dam gazivode\\b",
+  "d17": 0,
+  "d18": 0,
+  "d19": 3,
+  "total": 3,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[19] …I onaj koji je govorio teatralnim tonom – ne dam Gazivode, ne dam Gazivode, neka me ubiju, ne dam Gazivode!…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Vladimir Balać",
+  "label": "„(vaše) pristalice“",
+  "rx": "\\bpristalic\\w*",
+  "d17": 0,
+  "d18": 0,
+  "d19": 12,
+  "total": 12,
+  "others": 20,
+  "others_top": [
+   [
+    "Aleksandar Vučić",
+    11
+   ],
+   [
+    "Ana Brnabić",
+    4
+   ],
+   [
+    "Biljana Pantić Pilja",
+    2
+   ]
+  ],
+  "samples": [
+   "[19] …Tu je ispred mene i Arno Gujon kome su vaše pristalice govorile da je fašista.…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Vladimir Balać",
+  "label": "„Da li je kriminalac …?“",
+  "rx": "\\bli je kriminalac\\b",
+  "d17": 0,
+  "d18": 0,
+  "d19": 4,
+  "total": 4,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[19] …Da li je kriminalac moj dragi kolega Miloš Pavlović?…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Vladimir Balać",
+  "label": "„moja draga koleginica“",
+  "rx": "\\bmoja draga koleginica\\b",
+  "d17": 0,
+  "d18": 0,
+  "d19": 4,
+  "total": 4,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[19] …lege poslanici, na našoj listi za kandidata za potpredsednika Narodne skupštine se nalazi moja draga koleginica Marija Stanković, devojka koja se kroz dve godine, koliko t…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Uglješa Mrdić",
+  "label": "„kriminal i korupcija“",
+  "rx": "\\bkriminal\\w* i korupcij\\w*",
+  "d17": 0,
+  "d18": 0,
+  "d19": 4,
+  "total": 4,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[19] …I je li to vaša borba protiv kriminala i korupcije?…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Marina Raguš",
+  "label": "„profesore …“ (Radenoviću, Čupiću)",
+  "rx": "\\bprofesore\\b",
+  "d17": 0,
+  "d18": 10,
+  "d19": 0,
+  "total": 10,
+  "others": 19,
+  "others_top": [
+   [
+    "Aleksandar Vučić",
+    6
+   ],
+   [
+    "Miloš Vučević",
+    2
+   ],
+   [
+    "Željko Hubač",
+    2
+   ]
+  ],
+  "samples": [
+   "[18] …A znam, profesore Radenoviću i tu muku, ali o tome neću da pričam sada, to je…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Marina Raguš",
+  "label": "„(vi) ste moj …“",
+  "rx": "\\bste moj\\b",
+  "d17": 0,
+  "d18": 5,
+  "d19": 0,
+  "total": 5,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[18] …Vi ste moj izbor i naš zato što ste moj i naš, zato što niste tuđi.…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Biljana Pantić Pilja",
+  "label": "„Da li je istina …?“",
+  "rx": "\\bda li je istina\\b",
+  "d17": 0,
+  "d18": 5,
+  "d19": 0,
+  "total": 5,
+  "others": 2,
+  "others_top": [
+   [
+    "Aleksandar Vučić",
+    2
+   ]
+  ],
+  "samples": [
+   "[18] …Moje pitanje je – da li je istina da vi možda i zato niste doktorirali, odnosno izabrani u zv…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Miloš Stojković",
+  "label": "„otac Justin“",
+  "rx": "\\boca justina\\b|\\botac justin\\b|\\bocu justinu\\b",
+  "d17": 0,
+  "d18": 0,
+  "d19": 7,
+  "total": 7,
+  "others": 1,
+  "others_top": [
+   [
+    "Aleksandar Vučić",
+    1
+   ]
+  ],
+  "samples": [
+   "[19] … a prihvatate da vam šef poslaničke grupe bude onaj koji se ruga vladiki Nikolaju, Svetom ocu Justinu i svemu onome……"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Miloš Stojković",
+  "label": "„ući u istoriju po tome …“",
+  "rx": "\\bu istoriju po tome\\b",
+  "d17": 0,
+  "d18": 0,
+  "d19": 3,
+  "total": 3,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[19] …istoriji je postojao jedan vladar Aleksandar Obrenović, kako god mislili o njemu, ušao je u istoriju po tome što je spasio našu najveću svetinju manastir Hilandar od bu…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Usame Zukorlić",
+  "label": "„u narednom periodu“",
+  "rx": "\\bu narednom periodu\\b",
+  "d17": 0,
+  "d18": 4,
+  "d19": 1,
+  "total": 5,
+  "others": 5,
+  "others_top": [
+   [
+    "Milenko Jovanov",
+    1
+   ],
+   [
+    "Aleksandar Vučić",
+    1
+   ],
+   [
+    "Stefan Krkobabić",
+    1
+   ]
+  ],
+  "samples": [
+   "[18] …Ja želim svim građanima Republike Srbije, svim zajednicama, da u narednom periodu osete pravdu i pomirenje.…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Usame Zukorlić",
+  "label": "„u ovoj državi“",
+  "rx": "\\bu ovoj državi\\b",
+  "d17": 0,
+  "d18": 4,
+  "d19": 0,
+  "total": 4,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[18] …ću vas u skladu sa mojom tradicijom, u skladu sa tradicijom bošnjačkog naroda i muslimana u ovoj državi sa As-salamu alejkum – „Mir vama“.…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Nebojša Bakarec",
+  "label": "„(bio je) član DS-a“",
+  "rx": "\\bčlan ds\\w*",
+  "d17": 0,
+  "d18": 6,
+  "d19": 0,
+  "total": 6,
+  "others": 1,
+  "others_top": [
+   [
+    "Aleksandar Vučić",
+    1
+   ]
+  ],
+  "samples": [
+   "[18] …Gospodin Čupić je nesumnjivo član DS i član Upravnog odbora Fondacije DS „Ljuba Davidović“ i za …"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Nebojša Bakarec",
+  "label": "„ljudska prava“",
+  "rx": "\\bljudsk\\w* prav\\w*",
+  "d17": 0,
+  "d18": 3,
+  "d19": 4,
+  "total": 7,
+  "others": 2,
+  "others_top": [
+   [
+    "Aleksandar Vučić",
+    1
+   ],
+   [
+    "Šaip Kamberi",
+    1
+   ]
+  ],
+  "samples": [
+   "[18] … je izuzetno neobično i mi ćemo sigurno kao parlament dobiti opomenu od Evropskog suda za ljudska prava.…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Nebojša Bakarec",
+  "label": "„nisu osudili“",
+  "rx": "\\bnisu osudili\\b",
+  "d17": 0,
+  "d18": 0,
+  "d19": 5,
+  "total": 5,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[19] …Dakle, protivim se izboru ovih šest kandidata koje sam naveo zbog toga što nisu osudili nijedan od 1.000 napada na prostorije SNS tokom 2025. i 202…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Milenko Jovanov",
+  "label": "„(na) društvenim mrežama“",
+  "rx": "\\bdruštveni\\w* mrež\\w*",
+  "d17": 7,
+  "d18": 0,
+  "d19": 0,
+  "total": 7,
+  "others": 9,
+  "others_top": [
+   [
+    "Aleksandar Vučić",
+    4
+   ],
+   [
+    "Nikola Vukelić",
+    2
+   ],
+   [
+    "Biljana Pantić Pilja",
+    1
+   ]
+  ],
+  "samples": [
+   "[17] …lamentu Studenske liste dobijali informaciju da se oni obraćaju putem zvaničnih kanala na društvenim mrežama.…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Milenko Jovanov",
+  "label": "„Ovo je prvi put …“",
+  "rx": "\\bovo je prvi put\\b",
+  "d17": 5,
+  "d18": 0,
+  "d19": 0,
+  "total": 5,
+  "others": 1,
+  "others_top": [
+   [
+    "Aleksandar Vučić",
+    1
+   ]
+  ],
+  "samples": [
+   "[17] …Ovo je prvi put da je neko organizovao linč rulju i toplog zeca za poslanik…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Milenko Jovanov",
+  "label": "„(nismo) imali konsultacije“",
+  "rx": "\\bimali konsultacije\\b",
+  "d17": 0,
+  "d18": 0,
+  "d19": 5,
+  "total": 5,
+  "others": 1,
+  "others_top": [
+   [
+    "Risto Kostov",
+    1
+   ]
+  ],
+  "samples": [
+   "[19] …Poštovani gospodine predsedniče, niste odgovorili na pitanje sa kim ste imali konsultacije, pošto sa nama niste imali konsultacije, a rekli ste da je …"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Marijan Rističević",
+  "label": "„nacionalni interes“",
+  "rx": "\\bnacionaln\\w* interes\\w*",
+  "d17": 0,
+  "d18": 0,
+  "d19": 4,
+  "total": 4,
+  "others": 1,
+  "others_top": [
+   [
+    "Vjerica Radeta",
+    1
+   ]
+  ],
+  "samples": [
+   "[19] …Naš nacionalni interes nije interes koji se brani u Zagrebu, Ljubljani, itd. Ako s…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Marijan Rističević",
+  "label": "„čudna ekipa“",
+  "rx": "\\bčudn\\w* ekip\\w*",
+  "d17": 0,
+  "d18": 0,
+  "d19": 3,
+  "total": 3,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[19] …Mi smo čudna ekipa lopova.…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Miroslav Petrašinović",
+  "label": "„đak generacije“",
+  "rx": "\\bđak\\w* generacije\\b",
+  "d17": 0,
+  "d18": 0,
+  "d19": 4,
+  "total": 4,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[19] … prosečnu ocenu 9,24, koja je završila medicinsku školu „Dr Aleksa Savić“ u Prokuplju kao đak generacije, koja je osnovnu školu završila kao đak generacije.…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Nataša Tasić Knežević",
+  "label": "„jedni druge“",
+  "rx": "\\bjedni drug\\w*",
+  "d17": 0,
+  "d18": 0,
+  "d19": 7,
+  "total": 7,
+  "others": 5,
+  "others_top": [
+   [
+    "Aleksandar Vučić",
+    3
+   ],
+   [
+    "Milica Vasiljević Blagojević",
+    1
+   ],
+   [
+    "Stojan Radenović (predsedavajući)",
+    1
+   ]
+  ],
+  "samples": [
+   "[19] …ali moramo da se poštujemo i pre svega da pokušamo da razumemo i da vidimo iskreno, srcem jedni druge.…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Balint Pastor",
+  "label": "„nacionalne manjine“",
+  "rx": "\\bnacionaln\\w* manjin\\w*",
+  "d17": 3,
+  "d18": 7,
+  "d19": 11,
+  "total": 21,
+  "others": 22,
+  "others_top": [
+   [
+    "Aleksandra Štimac",
+    4
+   ],
+   [
+    "Marijan Rističević",
+    4
+   ],
+   [
+    "Nataša Tasić Knežević",
+    4
+   ]
+  ],
+  "samples": [
+   "[17] …ina tog našeg predloga jeste da se dozvoli narodnim poslanicima koji su izabrani sa lista nacionalnih manjina da obrazuju poslaničku grupu i sa najmanje tri narodna posl…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Aleksandar Mirković",
+  "label": "„Poštovani građani (Srbije)“",
+  "rx": "\\bpoštovani građani\\b",
+  "d17": 0,
+  "d18": 3,
+  "d19": 2,
+  "total": 5,
+  "others": 25,
+  "others_top": [
+   [
+    "Aleksandar Vučić",
+    7
+   ],
+   [
+    "Milenko Jovanov",
+    3
+   ],
+   [
+    "Ana Brnabić",
+    3
+   ]
+  ],
+  "samples": [
+   "[18] …Hvala poštovani predsedavajući, poštovane koleginice i kolege narodni poslanici, poštovani građani Srbije, ja sam bio u prilici da u ovoj sali, parlamentu i p…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Šaip Kamberi",
+  "label": "„(u) ovaj parlament“",
+  "rx": "\\bovaj parlament\\b",
+  "d17": 0,
+  "d18": 4,
+  "d19": 0,
+  "total": 4,
+  "others": 1,
+  "others_top": [
+   [
+    "Miroslav Petrašinović",
+    1
+   ]
+  ],
+  "samples": [
+   "[18] …Posebno želim da se obratim koleginicama i kolegama koji u ovaj parlament ulaze sa novom političkom energijom, očekivanjima i ambicij…"
+  ]
+ },
+ {
+  "group": "mp",
+  "speaker": "Vjerica Radeta",
+  "label": "„Džabe vam …“",
+  "rx": "\\bdžabe vam\\b",
+  "d17": 0,
+  "d18": 0,
+  "d19": 3,
+  "total": 3,
+  "others": 0,
+  "others_top": [],
+  "samples": [
+   "[19] …Džabe vam pretnje, džabe vam kazne, džabe vam sve.…"
+  ]
+ }
+]
