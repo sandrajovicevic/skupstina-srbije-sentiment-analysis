@@ -9,6 +9,7 @@ bcms-bertic-parlasent-bcs-ter: klasifikator sa 3 klase (id2label iz config-a).
 import os, json, time
 import numpy as np, pandas as pd, torch
 from transformers import AutoTokenizer, AutoModelForSequenceClassification
+from model_utils import model_path
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REV = json.load(open(f'{ROOT}/data/models_revisions.json'))
@@ -17,7 +18,7 @@ S = pd.read_csv(f'{ROOT}/data/processed/sentences.csv')
 texts = S.text.astype(str).tolist()
 
 def run(model_id, bs=32):
-    p = REV[model_id]['path']
+    p = model_path(model_id)
     tok = AutoTokenizer.from_pretrained(p)
     m = AutoModelForSequenceClassification.from_pretrained(p).eval()
     order = np.argsort([len(t) for t in texts])

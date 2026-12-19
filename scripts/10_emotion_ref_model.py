@@ -4,9 +4,10 @@ Prag po oznaci iz thresholds.json (izabran na validaciji autora modela). Ovo je 
 import os, json
 import numpy as np, pandas as pd, torch
 from transformers import AutoTokenizer, AutoModelForSequenceClassification
+from model_utils import model_path
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REV = json.load(open(f'{ROOT}/data/models_revisions.json'))['te-sla/serbian-emotion-teslaxlm']
-p = REV['path']; thr = json.load(open(f'{p}/thresholds.json')); L = thr['labels']; T = np.array(thr['thresholds'])
+p = model_path('te-sla/serbian-emotion-teslaxlm'); thr = json.load(open(f'{p}/thresholds.json')); L = thr['labels']; T = np.array(thr['thresholds'])
 S = pd.read_csv(f'{ROOT}/data/processed/sentences.csv')
 tok = AutoTokenizer.from_pretrained(p); m = AutoModelForSequenceClassification.from_pretrained(p).eval()
 torch.set_num_threads(os.cpu_count())

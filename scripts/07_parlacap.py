@@ -3,6 +3,7 @@ Prema model card-u: predviđanja sa pouzdanošću < 0.60 označavaju se kao "Mix
 import os, json
 import numpy as np, pandas as pd, torch
 from transformers import AutoTokenizer, AutoModelForSequenceClassification
+from model_utils import model_path
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REV = json.load(open(f'{ROOT}/data/models_revisions.json'))
@@ -10,7 +11,7 @@ S = pd.read_csv(f'{ROOT}/data/processed/sentences.csv')
 S = S[S.kind == 'govor']
 T = S.groupby(['day', 'turn']).agg(speaker=('speaker', 'first'), bloc=('bloc', 'first'), para=('para', 'first'),
                                     n_words=('n_words', 'sum'), text=('text', ' '.join)).reset_index()
-p = REV['classla/ParlaCAP-Topic-Classifier']['path']
+p = model_path('classla/ParlaCAP-Topic-Classifier')
 tok = AutoTokenizer.from_pretrained(p); m = AutoModelForSequenceClassification.from_pretrained(p).eval()
 torch.set_num_threads(os.cpu_count())
 probs = []

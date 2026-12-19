@@ -1,10 +1,11 @@
 """Korak 6b (provera robusnosti): ParlaCAP na segmentima (≤5 rečenica) jer 84% reči leži u izlaganjima > 512 tokena."""
 import os, json, numpy as np, pandas as pd, torch
 from transformers import AutoTokenizer, AutoModelForSequenceClassification
+from model_utils import model_path
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REV = json.load(open(f'{ROOT}/data/models_revisions.json'))
 G = pd.read_csv(f'{ROOT}/data/processed/segments_topics.csv')
-p = REV['classla/ParlaCAP-Topic-Classifier']['path']
+p = model_path('classla/ParlaCAP-Topic-Classifier')
 tok = AutoTokenizer.from_pretrained(p); m = AutoModelForSequenceClassification.from_pretrained(p).eval()
 torch.set_num_threads(os.cpu_count())
 texts = G.text.astype(str).tolist(); order = np.argsort([len(t) for t in texts]); out = [None] * len(texts)

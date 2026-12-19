@@ -37,4 +37,4 @@ Na kraju proveri brojem redova da je broj oznaka jednak broju segmenata u ulazu 
 ## Dodatna pravila rada (obavezno, posle greške u prvom pokušaju)
 - Paralelno radi još agenata. NE koristi /tmp, NE deli skripte. Sve pomoćne datoteke piši ISKLJUČIVO u svoj direktorijum `work_<k>/` (k = broj tvoje serije) i piši SAMO u svoju izlaznu datoteku.
 - Oznake upisuj tako da je uz svaku eksplicitno naveden `id` segmenta (npr. `g00123 contempt s d`), nikako po rednom broju u nizu. Skripta koja ih upisuje u JSONL sme samo da prevodi tvoje ručne unose u JSON.
-- Pre nego što završiš: pokreni `python3 /home/user/skupstina-srbije-sentiment-analysis/data/emotion/check_out.py <k>` (isto k) i ispravi sve što prijavi.
+- Pre nego što završiš: pokreni `python3 data/emotion/check_out.py <k>` (iz korena repozitorijuma) (isto k) i ispravi sve što prijavi.
