@@ -14,7 +14,7 @@ Key findings, with caveats:
 - All 22 sanctions by the presiding officer (8 admonitions, 14 warnings) were issued on day 3, after the Speaker was elected. There were 107 interjections and 37 points of order.
 - Emotions (exploratory): anger or contempt in 76 % of AV segments and 36 % of Studentska lista segments.
 
-Reliability: negative sentiment is reliable (accuracy 64 %, macro-F1 0.58 on 400 sentences labelled blind); positive sentiment is not (the model overestimates it). Topics are approximate (agreement 49 %, κ = 0.42). Emotions were checked against 100 segments labelled by a human (κ = 0.59, moderate); the style flags (sarcasm, insult, direct address) are unreliable. The sentiment and topic checks were labelled by a large language model, not by a human annotator. Sentiment measures the tone of sentences, not their accuracy or who is right.
+Reliability, on 400 sentences labelled blind: negative sentiment is fairly reliable. 77 % of the sentences the model called negative were labelled negative, and it found 82 % of the negative ones. Positive sentiment is not reliable: only 25 % of the sentences it called positive were. Overall accuracy is 64 % (macro-F1 0.58). Topics are approximate (agreement 49 %, κ = 0.42). Emotions were checked against 100 segments labelled by a human (κ = 0.59, moderate); the style flags (sarcasm, insult, direct address) are unreliable. The sentiment and topic checks were labelled by a large language model, not by a human annotator. Sentiment measures the tone of sentences, not their accuracy or who is right.
 
 How it was made: the idea, the design of the task, the rules and the human validation are mine; the code, model runs, blind checks and charts were produced together with the AI assistant Claude (Anthropic) in Claude Code (see "Moja uloga" below). Everything is reproducible from `scripts/` and `fraze/`. The quality-control report (in Serbian) is [`deliverables/izvestaj_kontrola_kvaliteta.md`](deliverables/izvestaj_kontrola_kvaliteta.md). All rights reserved (see [`LICENSE`](LICENSE)); the transcripts are public documents of the National Assembly.
 
@@ -31,7 +31,7 @@ How it was made: the idea, the design of the task, the rules and the human valid
 
 | Nalaz | Pouzdanost |
 |---|---|
-| 54 % od 8.494 rečenice je negativnog tona. AV – Srbija pobeđuje: **63 %**, Studentska lista: **40 %**, predsedavajući: 24 %. Razlika među danima nije prikazana kao nalaz (unutar greške modela). | Negativan ton je pouzdan (tačnost 64 %, macro-F1 0,58 na 400 rečenica). **Pozitivan ton nije pouzdan**: model ga precenjuje. |
+| 54 % od 8.494 rečenice je negativnog tona. AV – Srbija pobeđuje: **63 %**, Studentska lista: **40 %**, predsedavajući: 24 %. Razlika među danima nije prikazana kao nalaz (unutar greške modela). | Negativan ton je prilično pouzdan: od rečenica koje je model označio kao negativne, 77 % je negativno i u proveri, a pronašao je 82 % negativnih (400 rečenica; ukupna tačnost 64 %, macro-F1 0,58). **Pozitivan ton nije pouzdan**: model ga precenjuje. |
 | Jedan govornik (A. Vučić) izgovara **51 % svih reči**, pa brojke za blok AV velikim delom opisuju njega. | Direktno iz teksta. |
 | Najveća tema je „demokratija i uloga parlamenta“ (20 % reči); najnegativnije su napadi na SNS, kriminal i pravosuđe i mediji. | Umereno: slaganje sa slepom podelom 49 %, κ = 0,42. Teme su okvirne. |
 | Svih **22 sankcije** predsedavajućeg (8 opomena, 14 upozorenja) izrečeno je 3. dana, posle izbora predsednika Skupštine; 107 upadica, 37 prijava povrede Poslovnika. | Ručno provereno. |
